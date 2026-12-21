@@ -1,0 +1,955 @@
+{
+ "id": "english-mothers-day",
+ "subject": "english",
+ "book": "Snapshots",
+ "title": "Mother's Day",
+ "by": "J.B. Priestley",
+ "added": "2026-12-22",
+ "summary": "A tired mother swaps personalities with her bold neighbour, and her selfish family learns to respect her.",
+ "smart": {
+  "minutes": 30,
+  "line": "A mother who does everything for her family gets no thanks. Her bold neighbour swaps personalities with her by magic, shocks the family, and Mother finally gets respect.",
+  "trick": "After the swap, the book still uses the name of the body. So the \"Mrs Pearson\" who smokes, refuses and insults is really Mrs Fitzgerald inside. Write \"Mrs Fitzgerald in Mrs Pearson's body\" in your answers.",
+  "story": [
+   {
+    "t": "The problem",
+    "cue": "Cards, tea, a tired mother",
+    "a": "Mrs Fitzgerald tells Mrs Pearson's fortune with cards. Mrs Pearson's family is selfish and treats her like a servant. Mrs Fitzgerald says: be the boss. But Mrs Pearson is too gentle to begin.",
+    "pic": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Worried Mrs Pearson and firm Mrs Fitzgerald at a table with fortune cards\"><rect width=\"360\" height=\"200\" fill=\"#ffb8a0\"/><rect y=\"150\" width=\"360\" height=\"50\" fill=\"#1a1033\" opacity=\".18\"/><rect x=\"20\" y=\"18\" width=\"58\" height=\"62\" rx=\"5\" fill=\"#fff\"/><path d=\"M25 23h22v24h-22zM51 23h22v24h-22zM25 51h22v24h-22zM51 51h22v24h-22z\" fill=\"#8fd3ff\"/><g transform=\"translate(96 92) scale(1.0)\"><circle cx=\"0\" cy=\"-36\" r=\"12\" fill=\"#6b3f22\"/><path d=\"M-36 92v-24q0 -30 36 -30t36 30v24z\" fill=\"#e0457b\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-27 -2q-2 -28 27 -28t27 28q-10 -16 -27 -16t-27 16z\" fill=\"#6b3f22\"/><path d=\"M-10 40l10 10 10 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M-16 -7l10 -4M16 -7l-10 -4\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-9 16q9 -9 18 0\" fill=\"none\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><rect x=\"130\" y=\"138\" width=\"100\" height=\"10\" rx=\"4\" fill=\"#8a5a33\"/><path d=\"M142 148v26M218 148v26\" stroke=\"#8a5a33\" stroke-width=\"8\"/><g transform=\"translate(180 128)\"><rect x=\"-26\" y=\"-14\" width=\"17\" height=\"24\" rx=\"3\" fill=\"#fff\" transform=\"rotate(-10)\"/><rect x=\"-8\" y=\"-16\" width=\"17\" height=\"24\" rx=\"3\" fill=\"#fff\"/><rect x=\"10\" y=\"-14\" width=\"17\" height=\"24\" rx=\"3\" fill=\"#fff\" transform=\"rotate(10)\"/><path d=\"M0 -8l5 5 -5 6 -5 -6z\" fill=\"#d92d3a\"/></g><g transform=\"translate(270 90) scale(1.0)\"><circle r=\"33\" cy=\"-5\" fill=\"#8d8d9b\"/><path d=\"M-48 92v-24q0 -30 48 -30t48 30v24z\" fill=\"#5b21b6\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-26 -4q2 -24 26 -24t26 24q-12 -12 -26 -12t-26 12z\" fill=\"#8d8d9b\"/><path d=\"M-20 42q20 16 40 0\" fill=\"none\" stroke=\"#ffc726\" stroke-width=\"5\" stroke-dasharray=\"1 8\" stroke-linecap=\"round\"/><path d=\"M-16 -10l10 4M16 -10l-10 4\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-9 13h18\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><rect x=\"176\" y=\"8\" width=\"168\" height=\"34\" rx=\"12\" fill=\"#fff\"/><path d=\"M250 41l12 0 -8 13z\" fill=\"#fff\"/><text x=\"260.0\" y=\"31.0\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"16\" fill=\"#1a1033\">Be the boss!</text><rect y=\"172\" width=\"360\" height=\"28\" fill=\"#1a1033\"/><text x=\"96\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" fill=\"#fff\">Mrs Pearson</text><text x=\"270\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" fill=\"#fff\">Mrs Fitzgerald</text></svg>"
+   },
+   {
+    "t": "The magic swap",
+    "cue": "Hold hands, magic words",
+    "a": "Mrs Fitzgerald learned magic in the East. They hold hands, she says the words, and their personalities change places. Mrs Pearson is now bold. Mrs Fitzgerald is now nervous and leaves.",
+    "pic": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"The two women hold hands and their personalities swap\"><rect width=\"360\" height=\"200\" fill=\"#4c1d95\"/><rect y=\"150\" width=\"360\" height=\"50\" fill=\"#1a1033\" opacity=\".18\"/><g fill=\"none\" stroke=\"#ffc726\" stroke-width=\"5\" stroke-linecap=\"round\"><path d=\"M132 40q48 -34 96 0M228 40l-4 -15M228 40l-16 1M228 66q-48 32 -96 0M132 66l4 15M132 66l16 -1\"/></g><g fill=\"#ffc726\"><circle cx=\"30\" cy=\"36\" r=\"4\"/><circle cx=\"334\" cy=\"44\" r=\"5\"/><circle cx=\"20\" cy=\"110\" r=\"5\"/><circle cx=\"180\" cy=\"18\" r=\"3\"/></g><g transform=\"translate(84 88) scale(1.0)\"><circle cx=\"0\" cy=\"-36\" r=\"12\" fill=\"#6b3f22\"/><path d=\"M-36 92v-24q0 -30 36 -30t36 30v24z\" fill=\"#e0457b\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-27 -2q-2 -28 27 -28t27 28q-10 -16 -27 -16t-27 16z\" fill=\"#6b3f22\"/><path d=\"M-10 40l10 10 10 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M-16 -10l10 4M16 -10l-10 4\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-9 13h18\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><g transform=\"translate(276 88) scale(1.0)\"><circle r=\"33\" cy=\"-5\" fill=\"#8d8d9b\"/><path d=\"M-48 92v-24q0 -30 48 -30t48 30v24z\" fill=\"#5b21b6\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-26 -4q2 -24 26 -24t26 24q-12 -12 -26 -12t-26 12z\" fill=\"#8d8d9b\"/><path d=\"M-20 42q20 16 40 0\" fill=\"none\" stroke=\"#ffc726\" stroke-width=\"5\" stroke-dasharray=\"1 8\" stroke-linecap=\"round\"/><path d=\"M-16 -7l10 -4M16 -7l-10 -4\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-9 16q9 -9 18 0\" fill=\"none\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><path d=\"M116 150q64 -26 126 0\" stroke=\"#f6c9a4\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"round\"/><rect y=\"172\" width=\"360\" height=\"28\" fill=\"#1a1033\"/><text x=\"84\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" fill=\"#fff\">now BOLD</text><text x=\"276\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" fill=\"#fff\">now NERVOUS</text></svg>"
+   },
+   {
+    "t": "Lesson 1: Doris",
+    "cue": "Yellow silk, Charlie Spence",
+    "a": "Doris orders her mother to iron her yellow silk. Mother refuses, and says she works twice as long with no wages and no thanks. She also makes fun of Charlie Spence. Doris runs out almost in tears.",
+    "pic": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Mrs Pearson refuses to iron the yellow silk dress and Doris cries\"><rect width=\"360\" height=\"200\" fill=\"#a7e3c4\"/><rect y=\"150\" width=\"360\" height=\"50\" fill=\"#1a1033\" opacity=\".18\"/><path d=\"M302 70q13 14 26 0l9 4 -8 30 22 60h-72l22 -60 -8 -30z\" fill=\"#fbbf24\" stroke=\"#c98a06\" stroke-width=\"3\"/><g transform=\"translate(80 92) scale(1.0)\"><circle cx=\"0\" cy=\"-36\" r=\"12\" fill=\"#6b3f22\"/><path d=\"M-36 92v-24q0 -30 36 -30t36 30v24z\" fill=\"#e0457b\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-27 -2q-2 -28 27 -28t27 28q-10 -16 -27 -16t-27 16z\" fill=\"#6b3f22\"/><path d=\"M-10 40l10 10 10 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M-16 -10l10 4M16 -10l-10 4\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-9 13h18\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><g transform=\"translate(208 92) scale(1.0)\"><path d=\"M-29 -4q0 -34 29 -34t29 34v32h-58z\" fill=\"#d9962e\"/><path d=\"M-33 92v-24q0 -30 33 -30t33 30v24z\" fill=\"#fbbf24\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-27 0q-1 -29 27 -29t27 29q-8 -18 -30 -18q-16 2 -24 18z\" fill=\"#d9962e\"/><path d=\"M-16 -7l10 -4M16 -7l-10 -4\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-9 16q9 -9 18 0\" fill=\"none\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M-12 5q-5 8 0 10q5 -2 0 -10zM12 5q-5 8 0 10q5 -2 0 -10z\" fill=\"#38a3f5\"/></g><rect x=\"8\" y=\"6\" width=\"152\" height=\"34\" rx=\"12\" fill=\"#fff\"/><path d=\"M92 39l12 0 -8 13z\" fill=\"#fff\"/><text x=\"84.0\" y=\"29.0\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"16\" fill=\"#1a1033\">Iron it yourself!</text><rect y=\"172\" width=\"360\" height=\"28\" fill=\"#1a1033\"/><text x=\"80\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" fill=\"#fff\">Mrs Pearson</text><text x=\"208\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" fill=\"#fff\">Doris</text><text x=\"315\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" fill=\"#fff\">yellow silk</text></svg>"
+   },
+   {
+    "t": "Lesson 2: Cyril",
+    "cue": "Tea, mending",
+    "a": "Cyril asks for tea and his mended clothes. Mother says she could not bother and does not like mending. She tells him he wastes time and money on races and shows.",
+    "pic": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Cyril asks for tea and Mrs Pearson says no\"><rect width=\"360\" height=\"200\" fill=\"#a9d3ff\"/><rect y=\"150\" width=\"360\" height=\"50\" fill=\"#1a1033\" opacity=\".18\"/><g transform=\"translate(96 92) scale(1.0)\"><circle cx=\"0\" cy=\"-36\" r=\"12\" fill=\"#6b3f22\"/><path d=\"M-36 92v-24q0 -30 36 -30t36 30v24z\" fill=\"#e0457b\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-27 -2q-2 -28 27 -28t27 28q-10 -16 -27 -16t-27 16z\" fill=\"#6b3f22\"/><path d=\"M-10 40l10 10 10 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M-16 -10l10 4M16 -10l-10 4\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-9 13h18\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 92) scale(1.0)\"><path d=\"M-37 92v-24q0 -30 37 -30t37 30v24z\" fill=\"#1d6fd1\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-27 -3q-2 -29 29 -28q26 2 25 28q-6 -13 -16 -14q-22 2 -38 14z\" fill=\"#3b2a1a\"/><path d=\"M-16 -13h9M16 -13h-9\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><ellipse cx=\"0\" cy=\"14\" rx=\"6\" ry=\"8\" fill=\"#5b1a1a\"/></g><rect x=\"204\" y=\"6\" width=\"140\" height=\"34\" rx=\"12\" fill=\"#fff\"/><path d=\"M262 39l12 0 -8 13z\" fill=\"#fff\"/><text x=\"274.0\" y=\"29.0\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"16\" fill=\"#1a1033\">Tea ready?</text><rect x=\"16\" y=\"6\" width=\"140\" height=\"34\" rx=\"12\" fill=\"#fff\"/><path d=\"M100 39l12 0 -8 13z\" fill=\"#fff\"/><text x=\"86.0\" y=\"29.0\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"16\" fill=\"#1a1033\">No!</text><rect y=\"172\" width=\"360\" height=\"28\" fill=\"#1a1033\"/><text x=\"96\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" fill=\"#fff\">Mrs Pearson</text><text x=\"268\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" fill=\"#fff\">Cyril</text></svg>"
+   },
+   {
+    "t": "The new rules",
+    "cue": "Forty hours, weekend off",
+    "a": "The children think she has hit her head. She announces a forty-hour week and two days off. She will help at the weekend only if they ask nicely and thank her.",
+    "pic": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Mrs Pearson announces a forty hour week to shocked Doris and Cyril\"><rect width=\"360\" height=\"200\" fill=\"#ffd9f0\"/><rect y=\"150\" width=\"360\" height=\"50\" fill=\"#1a1033\" opacity=\".18\"/><g transform=\"translate(180 34)\"><rect x=\"-104\" y=\"-26\" width=\"208\" height=\"54\" rx=\"9\" fill=\"#0b7a55\"/><text text-anchor=\"middle\" y=\"-3\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"20\" fill=\"#fff\">40-hour week</text><text text-anchor=\"middle\" y=\"18\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"16\" fill=\"#ffc726\">2 days off for Mother</text></g><g transform=\"translate(62 102) scale(0.9)\"><path d=\"M-29 -4q0 -34 29 -34t29 34v32h-58z\" fill=\"#d9962e\"/><path d=\"M-33 92v-24q0 -30 33 -30t33 30v24z\" fill=\"#fbbf24\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-27 0q-1 -29 27 -29t27 29q-8 -18 -30 -18q-16 2 -24 18z\" fill=\"#d9962e\"/><path d=\"M-16 -13h9M16 -13h-9\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><ellipse cx=\"0\" cy=\"14\" rx=\"6\" ry=\"8\" fill=\"#5b1a1a\"/></g><g transform=\"translate(180 108) scale(0.9)\"><circle cx=\"0\" cy=\"-36\" r=\"12\" fill=\"#6b3f22\"/><path d=\"M-36 92v-24q0 -30 36 -30t36 30v24z\" fill=\"#e0457b\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-27 -2q-2 -28 27 -28t27 28q-10 -16 -27 -16t-27 16z\" fill=\"#6b3f22\"/><path d=\"M-10 40l10 10 10 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M-16 -10l10 4M16 -10l-10 4\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-9 13h18\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><g transform=\"translate(298 102) scale(0.9)\"><path d=\"M-37 92v-24q0 -30 37 -30t37 30v24z\" fill=\"#1d6fd1\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-27 -3q-2 -29 29 -28q26 2 25 28q-6 -13 -16 -14q-22 2 -38 14z\" fill=\"#3b2a1a\"/><path d=\"M-16 -13h9M16 -13h-9\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><ellipse cx=\"0\" cy=\"14\" rx=\"6\" ry=\"8\" fill=\"#5b1a1a\"/></g><rect y=\"172\" width=\"360\" height=\"28\" fill=\"#1a1033\"/><text x=\"62\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" fill=\"#fff\">Doris</text><text x=\"180\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" fill=\"#fff\">Mrs Pearson</text><text x=\"298\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" fill=\"#fff\">Cyril</text></svg>"
+   },
+   {
+    "t": "Lesson 3: George",
+    "cue": "Club, snooker, nickname",
+    "a": "George complains that there is no tea, though he does not want any. She tells him that his club laughs at him and calls him Pompy-ompy Pearson. Cyril says it is true. George is crushed.",
+    "pic": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Mrs Pearson tells shocked George about his nickname\"><rect width=\"360\" height=\"200\" fill=\"#ffd36b\"/><rect y=\"150\" width=\"360\" height=\"50\" fill=\"#1a1033\" opacity=\".18\"/><g transform=\"translate(84 92) scale(1.0)\"><circle cx=\"0\" cy=\"-36\" r=\"12\" fill=\"#6b3f22\"/><path d=\"M-36 92v-24q0 -30 36 -30t36 30v24z\" fill=\"#e0457b\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-27 -2q-2 -28 27 -28t27 28q-10 -16 -27 -16t-27 16z\" fill=\"#6b3f22\"/><path d=\"M-10 40l10 10 10 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M-16 -10l10 4M16 -10l-10 4\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-9 13h18\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><g transform=\"translate(268 92) scale(1.0)\"><path d=\"M-50 92v-24q0 -30 50 -30t50 30v24z\" fill=\"#6b4a2f\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-27 2q-4 -14 3 -18v18zM27 2q4 -14 -3 -18v18z\" fill=\"#7a7a7a\"/><path d=\"M-9 40h18l-9 34z\" fill=\"#fff\"/><path d=\"M-3 44h6l3 22 -6 6 -6 -6z\" fill=\"#c0186b\"/><path d=\"M-16 -13h9M16 -13h-9\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-13 10q13 -9 26 0q-13 5 -26 0z\" fill=\"#7a7a7a\"/><ellipse cx=\"0\" cy=\"18\" rx=\"6\" ry=\"8\" fill=\"#5b1a1a\"/></g><rect x=\"8\" y=\"4\" width=\"206\" height=\"34\" rx=\"12\" fill=\"#fff\"/><path d=\"M92 37l12 0 -8 13z\" fill=\"#fff\"/><text x=\"111.0\" y=\"27.0\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"15\" fill=\"#1a1033\">They call you Pompy-ompy!</text><rect y=\"172\" width=\"360\" height=\"28\" fill=\"#1a1033\"/><text x=\"84\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" fill=\"#fff\">Mrs Pearson</text><text x=\"268\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" fill=\"#fff\">George</text></svg>"
+   },
+   {
+    "t": "Time to change back",
+    "cue": "A worried neighbour",
+    "a": "The real Mrs Pearson, in Mrs Fitzgerald's body, comes in and sees everyone upset. George shouts and is threatened with a slap. She begs to change back. Left alone, they repeat the magic.",
+    "pic": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Nervous Mrs Fitzgerald asks to change back while George is angry\"><rect width=\"360\" height=\"200\" fill=\"#c9bcff\"/><rect y=\"150\" width=\"360\" height=\"50\" fill=\"#1a1033\" opacity=\".18\"/><g transform=\"translate(64 98) scale(0.92)\"><circle r=\"33\" cy=\"-5\" fill=\"#8d8d9b\"/><path d=\"M-48 92v-24q0 -30 48 -30t48 30v24z\" fill=\"#5b21b6\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-26 -4q2 -24 26 -24t26 24q-12 -12 -26 -12t-26 12z\" fill=\"#8d8d9b\"/><path d=\"M-20 42q20 16 40 0\" fill=\"none\" stroke=\"#ffc726\" stroke-width=\"5\" stroke-dasharray=\"1 8\" stroke-linecap=\"round\"/><path d=\"M-16 -7l10 -4M16 -7l-10 -4\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-9 16q9 -9 18 0\" fill=\"none\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><g transform=\"translate(182 98) scale(0.92)\"><circle cx=\"0\" cy=\"-36\" r=\"12\" fill=\"#6b3f22\"/><path d=\"M-36 92v-24q0 -30 36 -30t36 30v24z\" fill=\"#e0457b\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-27 -2q-2 -28 27 -28t27 28q-10 -16 -27 -16t-27 16z\" fill=\"#6b3f22\"/><path d=\"M-10 40l10 10 10 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M-16 -10l10 4M16 -10l-10 4\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-9 13h18\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><g transform=\"translate(300 98) scale(0.92)\"><path d=\"M-50 92v-24q0 -30 50 -30t50 30v24z\" fill=\"#6b4a2f\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-27 2q-4 -14 3 -18v18zM27 2q4 -14 -3 -18v18z\" fill=\"#7a7a7a\"/><path d=\"M-9 40h18l-9 34z\" fill=\"#fff\"/><path d=\"M-3 44h6l3 22 -6 6 -6 -6z\" fill=\"#c0186b\"/><path d=\"M-16 -13h9M16 -13h-9\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-13 10q13 -9 26 0q-13 5 -26 0z\" fill=\"#7a7a7a\"/><ellipse cx=\"0\" cy=\"18\" rx=\"6\" ry=\"8\" fill=\"#5b1a1a\"/></g><rect x=\"8\" y=\"4\" width=\"176\" height=\"32\" rx=\"12\" fill=\"#fff\"/><path d=\"M58 35l12 0 -8 13z\" fill=\"#fff\"/><text x=\"96.0\" y=\"26.0\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"15\" fill=\"#1a1033\">Please change back!</text><rect y=\"172\" width=\"360\" height=\"28\" fill=\"#1a1033\"/><text x=\"64\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" fill=\"#fff\">Mrs Fitzgerald</text><text x=\"182\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" fill=\"#fff\">Mrs Pearson</text><text x=\"300\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" fill=\"#fff\">George</text></svg>"
+   },
+   {
+    "t": "A new beginning",
+    "cue": "Firm hand, rummy, supper",
+    "a": "Mrs Fitzgerald's advice: do not go soft, explain or apologise. Mother asks the family to stay at home, play rummy and make supper. They all agree and gather round her.",
+    "pic": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"The family smiles and plays rummy together\"><rect width=\"360\" height=\"200\" fill=\"#ffe08a\"/><rect y=\"150\" width=\"360\" height=\"50\" fill=\"#1a1033\" opacity=\".18\"/><g transform=\"translate(46 92) scale(0.86)\"><path d=\"M-29 -4q0 -34 29 -34t29 34v32h-58z\" fill=\"#d9962e\"/><path d=\"M-33 92v-24q0 -30 33 -30t33 30v24z\" fill=\"#fbbf24\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-27 0q-1 -29 27 -29t27 29q-8 -18 -30 -18q-16 2 -24 18z\" fill=\"#d9962e\"/><path d=\"M-16 -10q5 -4 10 0M16 -10q-5 -4 -10 0\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-9 11q9 9 18 0\" fill=\"none\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><g transform=\"translate(138 84) scale(0.86)\"><circle cx=\"0\" cy=\"-36\" r=\"12\" fill=\"#6b3f22\"/><path d=\"M-36 92v-24q0 -30 36 -30t36 30v24z\" fill=\"#e0457b\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-27 -2q-2 -28 27 -28t27 28q-10 -16 -27 -16t-27 16z\" fill=\"#6b3f22\"/><path d=\"M-10 40l10 10 10 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M-16 -10q5 -4 10 0M16 -10q-5 -4 -10 0\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-9 11q9 9 18 0\" fill=\"none\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><g transform=\"translate(228 90) scale(0.86)\"><path d=\"M-50 92v-24q0 -30 50 -30t50 30v24z\" fill=\"#6b4a2f\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-27 2q-4 -14 3 -18v18zM27 2q4 -14 -3 -18v18z\" fill=\"#7a7a7a\"/><path d=\"M-9 40h18l-9 34z\" fill=\"#fff\"/><path d=\"M-3 44h6l3 22 -6 6 -6 -6z\" fill=\"#c0186b\"/><path d=\"M-16 -10q5 -4 10 0M16 -10q-5 -4 -10 0\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-13 10q13 -9 26 0q-13 5 -26 0z\" fill=\"#7a7a7a\"/><path d=\"M-6 15q6 6 12 0\" fill=\"none\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><g transform=\"translate(316 92) scale(0.86)\"><path d=\"M-37 92v-24q0 -30 37 -30t37 30v24z\" fill=\"#1d6fd1\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-27 -3q-2 -29 29 -28q26 2 25 28q-6 -13 -16 -14q-22 2 -38 14z\" fill=\"#3b2a1a\"/><path d=\"M-16 -10q5 -4 10 0M16 -10q-5 -4 -10 0\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-9 11q9 9 18 0\" fill=\"none\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><rect x=\"60\" y=\"152\" width=\"240\" height=\"11\" rx=\"4\" fill=\"#8a5a33\"/><g transform=\"translate(0 22)\"><g transform=\"translate(180 128)\"><rect x=\"-26\" y=\"-14\" width=\"17\" height=\"24\" rx=\"3\" fill=\"#fff\" transform=\"rotate(-10)\"/><rect x=\"-8\" y=\"-16\" width=\"17\" height=\"24\" rx=\"3\" fill=\"#fff\"/><rect x=\"10\" y=\"-14\" width=\"17\" height=\"24\" rx=\"3\" fill=\"#fff\" transform=\"rotate(10)\"/><path d=\"M0 -8l5 5 -5 6 -5 -6z\" fill=\"#d92d3a\"/></g></g><rect y=\"172\" width=\"360\" height=\"28\" fill=\"#1a1033\"/><text x=\"46\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" fill=\"#fff\">Doris</text><text x=\"138\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" fill=\"#fff\">Mother</text><text x=\"228\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" fill=\"#fff\">George</text><text x=\"316\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" fill=\"#fff\">Cyril</text></svg>"
+   }
+  ],
+  "change": [
+   {
+    "n": "Mother",
+    "b": "Does everything, says nothing",
+    "f": "Smiles, but gives the orders"
+   },
+   {
+    "n": "Doris",
+    "b": "\"Iron my dress\"",
+    "f": "Will help to make supper"
+   },
+   {
+    "n": "Cyril",
+    "b": "\"Is my tea ready?\"",
+    "f": "Agrees to help at once"
+   },
+   {
+    "n": "George",
+    "b": "At the club every evening",
+    "f": "Stays at home and listens to her"
+   }
+  ],
+  "characters": [
+   {
+    "n": "Mrs Annie Pearson",
+    "r": "The mother",
+    "w": [
+     "Loving",
+     "Hard-working",
+     "Timid",
+     "Learns to be firm"
+    ],
+    "p": [
+     "Does all the housework without thanks",
+     "Hates unpleasantness and cannot begin a serious talk",
+     "Cannot bear to see her family hurt",
+     "Finally makes them stay at home and help"
+    ],
+    "a": "Mrs Pearson is a pleasant but worried woman in her forties. She is loving and hard-working, but so timid that her family treats her like a servant. She cannot bear to hurt them. By the end, she learns that love needs firmness, and she wins their respect.",
+    "pic": "<svg viewBox=\"0 0 120 120\" aria-hidden=\"true\"><rect width=\"120\" height=\"120\" fill=\"#ffd0e0\"/><g transform=\"translate(60 50) scale(1.0)\"><circle cx=\"0\" cy=\"-36\" r=\"12\" fill=\"#6b3f22\"/><path d=\"M-36 92v-24q0 -30 36 -30t36 30v24z\" fill=\"#e0457b\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-27 -2q-2 -28 27 -28t27 28q-10 -16 -27 -16t-27 16z\" fill=\"#6b3f22\"/><path d=\"M-10 40l10 10 10 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M-16 -10q5 -4 10 0M16 -10q-5 -4 -10 0\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-9 11q9 9 18 0\" fill=\"none\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g></svg>"
+   },
+   {
+    "n": "Mrs Fitzgerald",
+    "r": "The neighbour",
+    "w": [
+     "Bold",
+     "Dominating",
+     "Practical",
+     "Helpful"
+    ],
+    "p": [
+     "Tells Mrs Pearson to be the boss of her house",
+     "Uses magic that she learned in the East",
+     "Speaks bluntly and fears nobody",
+     "Warns her not to go soft again"
+    ],
+    "a": "Mrs Fitzgerald is an older, heavier woman with a strong personality. She is bold, blunt and practical. She sees her friend suffering and uses magic to help her. Her words are harsh, but her aim is good. She brings the change in the Pearson family.",
+    "pic": "<svg viewBox=\"0 0 120 120\" aria-hidden=\"true\"><rect width=\"120\" height=\"120\" fill=\"#ddd0ff\"/><g transform=\"translate(60 50) scale(1.0)\"><circle r=\"33\" cy=\"-5\" fill=\"#8d8d9b\"/><path d=\"M-48 92v-24q0 -30 48 -30t48 30v24z\" fill=\"#5b21b6\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-26 -4q2 -24 26 -24t26 24q-12 -12 -26 -12t-26 12z\" fill=\"#8d8d9b\"/><path d=\"M-20 42q20 16 40 0\" fill=\"none\" stroke=\"#ffc726\" stroke-width=\"5\" stroke-dasharray=\"1 8\" stroke-linecap=\"round\"/><path d=\"M-16 -10l10 4M16 -10l-10 4\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-9 13h18\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g></svg>"
+   },
+   {
+    "n": "George Pearson",
+    "r": "The husband",
+    "w": [
+     "Pompous",
+     "Self-important",
+     "Careless",
+     "Decent at heart"
+    ],
+    "p": [
+     "Leaves his wife alone and goes to the club",
+     "Grumbles about tea that he does not want",
+     "Is shocked by his club nickname",
+     "Agrees humbly at the end"
+    ],
+    "a": "George is about fifty, slow, solemn and pompous. He neglects his wife and spends his evenings at the club, where people secretly laugh at him. He grumbles over small things. Still, he is decent at heart, because he accepts his mistake and stays at home.",
+    "pic": "<svg viewBox=\"0 0 120 120\" aria-hidden=\"true\"><rect width=\"120\" height=\"120\" fill=\"#ffe3a3\"/><g transform=\"translate(60 50) scale(1.0)\"><path d=\"M-50 92v-24q0 -30 50 -30t50 30v24z\" fill=\"#6b4a2f\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-27 2q-4 -14 3 -18v18zM27 2q4 -14 -3 -18v18z\" fill=\"#7a7a7a\"/><path d=\"M-9 40h18l-9 34z\" fill=\"#fff\"/><path d=\"M-3 44h6l3 22 -6 6 -6 -6z\" fill=\"#c0186b\"/><path d=\"M-16 -10l10 4M16 -10l-10 4\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-13 10q13 -9 26 0q-13 5 -26 0z\" fill=\"#7a7a7a\"/><path d=\"M-6 17h12\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g></svg>"
+   },
+   {
+    "n": "Doris Pearson",
+    "r": "The daughter",
+    "w": [
+     "Pretty",
+     "Spoilt",
+     "Bossy",
+     "Sensitive"
+    ],
+    "p": [
+     "Orders her mother to iron her dress",
+     "Never offers to help",
+     "Is rude to the neighbour",
+     "Cries when she is criticised"
+    ],
+    "a": "Doris is a pretty girl in her early twenties, spoilt by her mother's love. She gives orders, never helps and never says thank you. But she cannot take criticism and is soon close to tears. At the end, she agrees to help with supper.",
+    "pic": "<svg viewBox=\"0 0 120 120\" aria-hidden=\"true\"><rect width=\"120\" height=\"120\" fill=\"#c9f0dc\"/><g transform=\"translate(60 50) scale(1.0)\"><path d=\"M-29 -4q0 -34 29 -34t29 34v32h-58z\" fill=\"#d9962e\"/><path d=\"M-33 92v-24q0 -30 33 -30t33 30v24z\" fill=\"#fbbf24\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-27 0q-1 -29 27 -29t27 29q-8 -18 -30 -18q-16 2 -24 18z\" fill=\"#d9962e\"/><path d=\"M-16 -10q5 -4 10 0M16 -10q-5 -4 -10 0\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-9 11q9 9 18 0\" fill=\"none\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g></svg>"
+   },
+   {
+    "n": "Cyril Pearson",
+    "r": "The son",
+    "w": [
+     "Demanding",
+     "Careless with money",
+     "Rude",
+     "Honest"
+    ],
+    "p": [
+     "Asks for tea as soon as he enters",
+     "Expects his mother to mend his clothes",
+     "Calls the neighbour a silly old bag",
+     "Tells his father the truth about the nickname"
+    ],
+    "a": "Cyril is as spoilt as his sister. He expects tea and mended clothes to be ready for him, and he wastes money on races and shows. He is rude about the neighbour. But he feels sorry for his father and agrees to help at the end.",
+    "pic": "<svg viewBox=\"0 0 120 120\" aria-hidden=\"true\"><rect width=\"120\" height=\"120\" fill=\"#cfe5ff\"/><g transform=\"translate(60 50) scale(1.0)\"><path d=\"M-37 92v-24q0 -30 37 -30t37 30v24z\" fill=\"#1d6fd1\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#e8b48c\"/><circle r=\"26\" fill=\"#f6c9a4\"/><path d=\"M-27 -3q-2 -29 29 -28q26 2 25 28q-6 -13 -16 -14q-22 2 -38 14z\" fill=\"#3b2a1a\"/><path d=\"M-16 -10q5 -4 10 0M16 -10q-5 -4 -10 0\" fill=\"none\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-9 11q9 9 18 0\" fill=\"none\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g></svg>"
+   }
+  ],
+  "theme": [
+   {
+    "t": "Main theme",
+    "a": "A mother is a person, not a servant. Her work deserves respect, thanks and help."
+   },
+   {
+    "t": "Message",
+    "a": "Love your family, but be firm. If you never speak up, people take you for granted."
+   },
+   {
+    "t": "Why the title?",
+    "a": "It is ironic. Mother's Day should honour a mother, but this mother is ignored. After the swap, the day truly becomes hers."
+   },
+   {
+    "t": "Satire",
+    "a": "Priestley makes us laugh at the selfish Pearsons, so that we notice the same faults in our own homes."
+   },
+   {
+    "t": "Humour",
+    "a": "The magic swap, a mother asking for a forty-hour week, and the name Pompy-ompy Pearson."
+   },
+   {
+    "t": "Dramatic irony",
+    "a": "We know about the swap, but the family does not. That is why George is shocked when the \"neighbour\" calls him by his first name."
+   }
+  ],
+  "master": [
+   "Mother works all day without wages or thanks",
+   "The family takes her for granted",
+   "A magic swap of personalities",
+   "She refuses: ironing, tea, mending",
+   "She demands a forty-hour week",
+   "George learns that his club laughs at him",
+   "A firm hand wins respect",
+   "Family time: rummy and supper"
+  ],
+  "short": [
+   {
+    "q": "Why is Mrs Pearson unhappy with her family?",
+    "points": [
+     "Selfish",
+     "Like a servant",
+     "Left alone"
+    ],
+    "a": "Mrs Pearson does all the housework, but nobody thanks her. Her husband and children are thoughtless and selfish. They give orders, treat her like a servant, and then go out to enjoy themselves while she stays at home alone. She loves them, but she feels ignored."
+   },
+   {
+    "q": "Why does Mrs Pearson not speak to her family herself?",
+    "points": [
+     "Hates unpleasantness",
+     "Does not know how to begin"
+    ],
+    "a": "Mrs Pearson is gentle and timid. She hates any kind of unpleasantness and loves her family too much to hurt them. She also does not know how to begin such a talk. So Mrs Fitzgerald offers to do it for her by exchanging their personalities."
+   },
+   {
+    "q": "How do the two women exchange their personalities?",
+    "points": [
+     "Magic from the East",
+     "Hold hands",
+     "Magic words"
+    ],
+    "a": "Mrs Fitzgerald had learned some magic during her twelve years in the East. The two women hold hands across the table and look at each other while she says the magic words. Both go limp and then wake up, each with the other's personality in her own body."
+   },
+   {
+    "q": "Why is Doris upset with her mother?",
+    "points": [
+     "Dress not ironed",
+     "Charlie Spence insulted"
+    ],
+    "a": "Doris expects her mother to iron her yellow silk, but Mrs Pearson refuses. She says that she works longer than Doris without wages or thanks. Then she makes fun of Charlie Spence, calling him buck-toothed and half-witted. Doris is not used to this and leaves almost in tears."
+   },
+   {
+    "q": "How does Mrs Pearson treat Cyril when he asks for tea?",
+    "points": [
+     "Refuses",
+     "Mending",
+     "Wasted money"
+    ],
+    "a": "She tells Cyril that tea is not ready because she could not bother to make it. She has not put out his things either, and says she does not like mending. She also scolds him for wasting time and money on greyhound races, dirt tracks and ice shows."
+   },
+   {
+    "q": "What does Mrs Pearson mean by a forty-hour week?",
+    "points": [
+     "Worker's rights",
+     "Two days off",
+     "Ask nicely"
+    ],
+    "a": "She means that a mother should have fixed working hours like any other worker. She will work forty hours and take the weekend off. She may still do a little cooking on those days, but only if the family asks nicely and thanks her."
+   },
+   {
+    "q": "Why do the members of the club laugh at George?",
+    "points": [
+     "Pompous",
+     "Nickname",
+     "Cyril confirms"
+    ],
+    "a": "George is slow, solemn and self-important, so the club members make fun of him behind his back. They call him Pompy-ompy Pearson. He learns this from his wife, and Cyril confirms it. George is shocked, because he often leaves his wife alone for that very club."
+   },
+   {
+    "q": "Why does the real Mrs Pearson want to change back?",
+    "points": [
+     "Family is upset",
+     "Too harsh",
+     "Loves them"
+    ],
+    "a": "When she comes back in Mrs Fitzgerald's body, she finds Doris upset and George hurt and angry. She thinks that the lesson has become too harsh. She loves her family and cannot bear to see them suffer, so she asks to have her own body back."
+   },
+   {
+    "q": "What advice does Mrs Fitzgerald give at the end?",
+    "points": [
+     "Do not go soft",
+     "No apology",
+     "Firm hand"
+    ],
+    "a": "She warns Mrs Pearson not to go soft again, because then the whole lesson would be wasted. She must not explain or apologise for what happened. She should use a firm hand and sometimes give the family a tough look or tone, so that they remember."
+   },
+   {
+    "q": "Is the title Mother's Day suitable?",
+    "points": [
+     "Ironic",
+     "Mother ignored",
+     "Day becomes hers"
+    ],
+    "a": "Yes, the title is suitable and ironic. Mother's Day is meant to honour a mother, but Mrs Pearson is ignored and overworked. After the swap, the family finally listens to her, stays at home and makes supper. So this day truly becomes her day."
+   }
+  ]
+ },
+ "parts": [
+  {
+   "title": "Part 1: Two neighbours and a plan",
+   "qa": [
+    {
+     "q": "Where does the play take place?",
+     "a": "In the living room of the Pearsons' small house in a London suburb."
+    },
+    {
+     "q": "At what time of day and year does it open?",
+     "a": "On an afternoon in early autumn."
+    },
+    {
+     "q": "Who are the two women on the stage at the start?",
+     "a": "Mrs Annie Pearson and her neighbour, Mrs Fitzgerald."
+    },
+    {
+     "q": "What are they doing?",
+     "a": "They are at a small table with tea-cups. Mrs Fitzgerald has been telling Mrs Pearson's fortune with cards."
+    },
+    {
+     "q": "What kind of person is Mrs Pearson?",
+     "a": "A pleasant but worried-looking woman in her forties. She is gentle and nervous."
+    },
+    {
+     "q": "How is Mrs Fitzgerald different from her?",
+     "a": "She is older, heavier and has a strong, sinister personality. She is bold and firm."
+    },
+    {
+     "q": "What does Mrs Fitzgerald say about the fortune in the cards?",
+     "a": "It could be good or bad. It all depends on Mrs Pearson herself now."
+    },
+    {
+     "q": "What does she advise Mrs Pearson to do?",
+     "a": "To put her foot down and become the boss of her own family."
+    },
+    {
+     "q": "What is wrong with the way the family treats Mrs Pearson?",
+     "a": "They are thoughtless and selfish. They treat her like a servant and go out to enjoy themselves while she stays at home."
+    },
+    {
+     "q": "Does Mrs Pearson still love them?",
+     "a": "Yes. She loves them, but she feels they do not value her."
+    },
+    {
+     "q": "Why does she not speak to them herself?",
+     "a": "She hates unpleasantness and does not know how to begin."
+    },
+    {
+     "q": "Why does Mrs Fitzgerald offer to help?",
+     "a": "She sees that Mrs Pearson is too soft to teach the family a lesson herself."
+    }
+   ]
+  },
+  {
+   "title": "Part 2: The magic swap",
+   "qa": [
+    {
+     "q": "What strange idea does Mrs Fitzgerald suggest?",
+     "a": "That they change places, or really, change bodies."
+    },
+    {
+     "q": "Where did she learn this magic?",
+     "a": "In the East, where she lived for twelve years."
+    },
+    {
+     "q": "Why had she lived there?",
+     "a": "Her husband was an army quartermaster posted there."
+    },
+    {
+     "q": "How is the spell done?",
+     "a": "They hold hands across the table, look at each other, and Mrs Fitzgerald says some magic words."
+    },
+    {
+     "q": "What happens to them during the spell?",
+     "a": "Both go limp, and then come to life with each other's personality."
+    },
+    {
+     "q": "What exactly is exchanged?",
+     "a": "Their personalities. Each woman's bold or nervous nature is now in the other's body."
+    },
+    {
+     "q": "How is Mrs Pearson different after the swap?",
+     "a": "She is bold, firm and dominating."
+    },
+    {
+     "q": "How is Mrs Fitzgerald different after the swap?",
+     "a": "She is nervous and fluttering."
+    },
+    {
+     "q": "How can the audience tell that they have changed?",
+     "a": "From their voices and manners, which are now the opposite of before."
+    },
+    {
+     "q": "What frightens the real Mrs Pearson most?",
+     "a": "That they may not be able to change back."
+    },
+    {
+     "q": "How is she calmed?",
+     "a": "She is told that the magic can be reversed easily, whenever they like."
+    },
+    {
+     "q": "What does the bold Mrs Pearson do while waiting for the family?",
+     "a": "She smokes and plays patience, a card game for one person."
+    }
+   ]
+  },
+  {
+   "title": "Part 3: Doris gets a shock",
+   "qa": [
+    {
+     "q": "Who comes home first?",
+     "a": "Doris, the daughter."
+    },
+    {
+     "q": "Describe Doris.",
+     "a": "She is a pretty girl in her early twenties, but she is spoilt."
+    },
+    {
+     "q": "What is her first demand?",
+     "a": "That her mother iron her yellow silk dress, which she wants to wear that night."
+    },
+    {
+     "q": "What surprises Doris about her mother?",
+     "a": "Her mother is smoking and playing cards instead of working."
+    },
+    {
+     "q": "What answer does she get about tea?",
+     "a": "It is not ready. Her mother has already had all the tea she wants."
+    },
+    {
+     "q": "How does Mrs Pearson compare her work with Doris's work?",
+     "a": "She says she works twice as many hours as Doris, and gets no wages and no thanks."
+    },
+    {
+     "q": "Where does Mrs Pearson say she might go for a meal?",
+     "a": "To the Clarendon, for a proper square meal."
+    },
+    {
+     "q": "With whom is Doris going out?",
+     "a": "Charlie Spence."
+    },
+    {
+     "q": "What does Mrs Pearson say about him?",
+     "a": "That he has buck teeth and is half-witted, and she would not be seen dead with him."
+    },
+    {
+     "q": "How does this scene end for Doris?",
+     "a": "She is hurt and runs out almost in tears."
+    },
+    {
+     "q": "What does this scene show about Doris?",
+     "a": "She gives orders to her mother but never helps or thanks her."
+    }
+   ]
+  },
+  {
+   "title": "Part 4: Cyril and the new rules",
+   "qa": [
+    {
+     "q": "Who enters after Doris?",
+     "a": "Cyril, her brother."
+    },
+    {
+     "q": "How does the play describe him?",
+     "a": "As the masculine counterpart of Doris. He is just as spoilt and demanding."
+    },
+    {
+     "q": "What does he ask first?",
+     "a": "Whether his tea is ready."
+    },
+    {
+     "q": "What reason does his mother give for not making it?",
+     "a": "She could not bother."
+    },
+    {
+     "q": "What does she say when he asks if she is unwell?",
+     "a": "That she has never felt better in her life. She only wants a change."
+    },
+    {
+     "q": "What else had Cyril expected her to do?",
+     "a": "Put his things out and do his mending."
+    },
+    {
+     "q": "What does she say about mending?",
+     "a": "That she has decided she does not like it."
+    },
+    {
+     "q": "Why does she talk about a union?",
+     "a": "Workers use a union to refuse work they do not want, so she also has the right to refuse."
+    },
+    {
+     "q": "On what does Cyril waste time and money, according to her?",
+     "a": "Greyhound races, dirt tracks and ice shows."
+    },
+    {
+     "q": "What does Mrs Pearson bring from the kitchen?",
+     "a": "A bottle of stout, which is a strong dark beer, and a half-filled glass."
+    },
+    {
+     "q": "How do Doris and Cyril explain her behaviour?",
+     "a": "They think she may have hit her head and got concussion."
+    },
+    {
+     "q": "What are they giggling about?",
+     "a": "How shocked their father will be when he comes home and sees her."
+    },
+    {
+     "q": "What does she tell them when she finds them laughing?",
+     "a": "To behave like grown-ups for once."
+    },
+    {
+     "q": "What working hours does she announce?",
+     "a": "A forty-hour week, just like other workers."
+    },
+    {
+     "q": "What will she do at the weekend?",
+     "a": "Take two days off. She may make a bed or cook a little, but only as a favour."
+    },
+    {
+     "q": "On what conditions will she do even that?",
+     "a": "She must be asked nicely and thanked for it."
+    },
+    {
+     "q": "What idea shocks Doris most?",
+     "a": "That her mother may go away for the weekend."
+    }
+   ]
+  },
+  {
+   "title": "Part 5: George and the club",
+   "qa": [
+    {
+     "q": "Who is George Pearson?",
+     "a": "Mrs Pearson's husband, a man of about fifty."
+    },
+    {
+     "q": "What kind of man is he?",
+     "a": "Decent at heart, but slow, solemn, self-important and pompous."
+    },
+    {
+     "q": "What amazes him when he comes in?",
+     "a": "His wife is drinking stout at that time of day."
+    },
+    {
+     "q": "Why does he not want tea that evening?",
+     "a": "He has a special snooker match at the club and will have supper there."
+    },
+    {
+     "q": "Why is he still annoyed?",
+     "a": "Because no tea has been made, although he does not want any."
+    },
+    {
+     "q": "How does Mrs Pearson show that this is foolish?",
+     "a": "She says it is like grumbling at the club because they have not poured a beer he did not order."
+    },
+    {
+     "q": "What do people at the club call George?",
+     "a": "Pompy-ompy Pearson."
+    },
+    {
+     "q": "Why do they call him that?",
+     "a": "They laugh at how slow and pompous he is."
+    },
+    {
+     "q": "Who confirms this to George?",
+     "a": "His son, Cyril."
+    },
+    {
+     "q": "How does George react?",
+     "a": "He is staggered. He walks out slowly, as if he has been hit on the head."
+    },
+    {
+     "q": "What does Cyril tell his mother after that?",
+     "a": "That it was unfair to tell his father, and that she has hurt his feelings."
+    },
+    {
+     "q": "Why is this scene important?",
+     "a": "George learns that the club he leaves his wife for every night does not respect him."
+    }
+   ]
+  },
+  {
+   "title": "Part 6: Changing back and a new start",
+   "qa": [
+    {
+     "q": "Who comes to the door while the family is upset?",
+     "a": "Mrs Fitzgerald, who has the real Mrs Pearson inside her."
+    },
+    {
+     "q": "How does Cyril announce her?",
+     "a": "As a silly old bag from next door."
+    },
+    {
+     "q": "How does Mrs Pearson correct him?",
+     "a": "She calls Mrs Fitzgerald a very nice woman who has more sense than he has."
+    },
+    {
+     "q": "Why has she come?",
+     "a": "She is worried and wants to know what is happening in her house."
+    },
+    {
+     "q": "By what name does she call Mr Pearson, and why is he shocked?",
+     "a": "She calls him George. He thinks a neighbour is being too familiar with him."
+    },
+    {
+     "q": "What threat does Mrs Pearson give George?",
+     "a": "That she will slap his big, fat, silly face if he shouts again."
+    },
+    {
+     "q": "What does Doris say when Mrs Fitzgerald asks about Charlie Spence?",
+     "a": "She rudely asks what it has to do with her."
+    },
+    {
+     "q": "Why does the real Mrs Pearson want to change back?",
+     "a": "She cannot bear to see her family so unhappy."
+    },
+    {
+     "q": "How do they change back?",
+     "a": "They are left alone, hold hands across the table and say the same magic words again."
+    },
+    {
+     "q": "How does each woman feel about the adventure?",
+     "a": "Mrs Fitzgerald enjoyed it. Mrs Pearson did not."
+    },
+    {
+     "q": "What warning does Mrs Fitzgerald give her?",
+     "a": "Do not go soft again, and do not explain or apologise."
+    },
+    {
+     "q": "How should she keep the family under control?",
+     "a": "With a firm hand, and with a tough look or tone now and then."
+    },
+    {
+     "q": "How do George, Doris and Cyril come back into the room?",
+     "a": "Nervously. They relax when Mother smiles."
+    },
+    {
+     "q": "What does Mrs Pearson want them to do that evening?",
+     "a": "Stay at home for once."
+    },
+    {
+     "q": "Which game does she suggest?",
+     "a": "A family game of rummy."
+    },
+    {
+     "q": "Who will make supper, and what will Mother do then?",
+     "a": "The children will make supper while she talks to George."
+    },
+    {
+     "q": "How does the family answer her plan?",
+     "a": "They all agree. George says that it suits him."
+    },
+    {
+     "q": "How does the play end?",
+     "a": "Mrs Fitzgerald leaves, and the family gathers round Mother as the curtain falls."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Where is the play set?",
+   "options": [
+    "A living room in a London suburb",
+    "A club in London",
+    "A village in Ireland",
+    "A theatre"
+   ],
+   "answer": 0,
+   "explain": "Everything happens in the Pearsons' living room."
+  },
+  {
+   "q": "What is Mrs Fitzgerald doing at the start?",
+   "options": [
+    "Cooking supper",
+    "Telling fortunes with cards",
+    "Ironing a dress",
+    "Playing snooker"
+   ],
+   "answer": 1,
+   "explain": "She has just read Mrs Pearson's fortune."
+  },
+  {
+   "q": "What do the two women exchange?",
+   "options": [
+    "Their houses",
+    "Their jewellery",
+    "Their personalities",
+    "Their children"
+   ],
+   "answer": 2,
+   "explain": "The bold nature goes into Mrs Pearson, and the nervous nature into Mrs Fitzgerald."
+  },
+  {
+   "q": "Where did Mrs Fitzgerald learn the spell?",
+   "options": [
+    "In Ireland",
+    "At the club",
+    "From a book",
+    "In the East"
+   ],
+   "answer": 3,
+   "explain": "She lived there for twelve years with her husband."
+  },
+  {
+   "q": "What does Doris want ironed?",
+   "options": [
+    "Her yellow silk",
+    "Her blue coat",
+    "Her white shirt",
+    "Her red scarf"
+   ],
+   "answer": 0,
+   "explain": "She wants to wear it that night."
+  },
+  {
+   "q": "Whom is Doris going out with?",
+   "options": [
+    "Cyril",
+    "Charlie Spence",
+    "George",
+    "Mr Fitzgerald"
+   ],
+   "answer": 1,
+   "explain": "Mrs Pearson makes fun of him, and Doris is hurt."
+  },
+  {
+   "q": "What does Cyril ask for first?",
+   "options": [
+    "Some money",
+    "A new shirt",
+    "His tea",
+    "The newspaper"
+   ],
+   "answer": 2,
+   "explain": "He walks in and asks if tea is ready."
+  },
+  {
+   "q": "Which working week does Mrs Pearson demand?",
+   "options": [
+    "Eight hours",
+    "Sixty hours",
+    "Twenty hours",
+    "Forty hours"
+   ],
+   "answer": 3,
+   "explain": "She wants the same rights as other workers."
+  },
+  {
+   "q": "What is George's nickname at the club?",
+   "options": [
+    "Pompy-ompy Pearson",
+    "Silly old bag",
+    "Gorgeous George",
+    "Snooker Pearson"
+   ],
+   "answer": 0,
+   "explain": "They laugh at him for being pompous."
+  },
+  {
+   "q": "Who tells George that the nickname is true?",
+   "options": [
+    "Doris",
+    "Cyril",
+    "Charlie Spence",
+    "Mrs Fitzgerald"
+   ],
+   "answer": 1,
+   "explain": "Cyril admits it, and George is shocked."
+  },
+  {
+   "q": "What does Mrs Pearson drink in front of George?",
+   "options": [
+    "Coffee",
+    "Lemonade",
+    "Stout",
+    "Soup"
+   ],
+   "answer": 2,
+   "explain": "He is amazed to see her drinking at that time of day."
+  },
+  {
+   "q": "What does Mrs Fitzgerald tell Mrs Pearson at the end?",
+   "options": [
+    "To say sorry",
+    "To leave the house",
+    "To change bodies again",
+    "Not to explain or apologise"
+   ],
+   "answer": 3,
+   "explain": "If she goes soft, the lesson will be wasted."
+  },
+  {
+   "q": "What does the family do together at the end?",
+   "options": [
+    "Plan to play rummy",
+    "Go to the club",
+    "Visit the Clarendon",
+    "Watch an ice show"
+   ],
+   "answer": 0,
+   "explain": "Mother wants everyone to stay at home for once."
+  }
+ ],
+ "long": [
+  {
+   "q": "What issues does the play Mother's Day raise? Are they shown in a real or an exaggerated way?",
+   "points": [
+    "Unpaid, unthanked work",
+    "Selfish children and husband",
+    "Mother's silence",
+    "Exaggerated magic, real problem"
+   ],
+   "a": "The play raises the issue of the low status of a mother in her own family. Mrs Pearson cooks, irons and mends all day, but nobody thanks her. Doris wants her dress ironed, Cyril wants his tea, and George spends his evenings at the club. They treat her like a servant and leave her alone every night. The play also shows that a mother's silence makes the problem worse, because the family begins to take her for granted.\n\nThe magic swap and the comic insults are exaggerated to make us laugh. However, the problem behind them is completely real. Even today, housework is often not counted as real work, and mothers rarely get rest or respect. So Priestley uses an unreal event to present a genuine problem. We laugh at the Pearsons, but we also recognise our own homes."
+  },
+  {
+   "q": "How is the problem in the Pearson family solved? Do you agree with this solution?",
+   "points": [
+    "The swap",
+    "Lesson to each member",
+    "Firm hand, no apology",
+    "Your opinion"
+   ],
+   "a": "Mrs Pearson is too gentle to correct her family, so her neighbour Mrs Fitzgerald exchanges personalities with her by magic. In Mrs Pearson's body, she refuses to iron Doris's dress, make Cyril's tea or do his mending. She demands a forty-hour week and tells George that his club laughs at him. All three are shocked. After changing back, Mrs Pearson does not explain or apologise. She asks them to stay at home, play rummy and make supper, and they agree at once.\n\nI agree with the aim of this solution, because the family needed a shock to see its mistake. But I do not agree with every method. Insulting Charlie Spence and threatening to slap George were too harsh. In real life there is no magic, so a mother should speak firmly and politely, and the family should share the work."
+  },
+  {
+   "q": "Compare and contrast the characters of Mrs Pearson and Mrs Fitzgerald.",
+   "points": [
+    "Gentle and nervous",
+    "Bold and firm",
+    "Both care",
+    "Need for balance"
+   ],
+   "a": "Mrs Pearson and Mrs Fitzgerald are neighbours, but their natures are opposite. Mrs Pearson is a pleasant, worried-looking woman in her forties. She loves her family so much that she does everything for them and never complains. She hates unpleasantness and does not know how to begin a serious talk. Mrs Fitzgerald is older, heavier and strong-willed. She speaks directly, believes that a woman should be the boss of her own house, and is not afraid of anyone.\n\nThey also differ in method. Mrs Fitzgerald teaches with harsh words, while Mrs Pearson cannot bear to see her family hurt. Still, both are kind in their own way, since Mrs Fitzgerald does all this only to help a friend. The play suggests that a mother needs both qualities: the love of Mrs Pearson and the firmness of Mrs Fitzgerald."
+  },
+  {
+   "q": "How does Mrs Fitzgerald, in the body of Mrs Pearson, teach a lesson to Doris, Cyril and George?",
+   "points": [
+    "Doris: dress and Charlie",
+    "Cyril: tea and mending",
+    "Both: forty-hour week",
+    "George: club nickname"
+   ],
+   "a": "After the exchange, the bold Mrs Pearson deals with each member separately. Doris comes first and orders her to iron the yellow silk. She refuses, says that she works twice as long as Doris without wages or thanks, and makes fun of Charlie Spence. Doris leaves almost in tears. Next, Cyril asks for his tea and his mending. She says that she could not bother and no longer likes mending. She then tells both children that she will work only forty hours a week and take the weekend off.\n\nGeorge gets the biggest shock. He is annoyed that no tea is ready, although he does not even want it. She tells him that the men at his club laugh at him and call him Pompy-ompy Pearson. Cyril confirms it, and George is crushed. In this way, each one learns how selfish he or she has been."
+  },
+  {
+   "q": "Describe how the Pearson family changes from the beginning to the end of the play.",
+   "points": [
+    "Selfish at first",
+    "Shocked by refusals",
+    "Humble at the end",
+    "Mother gains respect"
+   ],
+   "a": "At the beginning, the Pearsons are a family only in name. Doris and Cyril come home just to ask for things, and George goes to his club every evening. Nobody asks Mrs Pearson how she feels or thanks her for her work. She is a mother in name but a servant in practice.\n\nThe swap breaks this habit. When Mother refuses to iron, cook or mend, the children are confused and even think that she has hit her head. George is hurt to learn that his club laughs at him. For the first time, they have to think about her. At the end, they enter the room nervously and watch her face. When she smiles, they relax. They agree to stay at home, play rummy and get the supper ready. The orders now come from Mother, and the family gathers round her with respect."
+  },
+  {
+   "q": "If you wrote a play today about the status of a mother, what problems and incidents would you include?",
+   "points": [
+    "Working mother, double duty",
+    "Mobile phones at dinner",
+    "Only one-day celebration",
+    "Sharing work"
+   ],
+   "a": "If I wrote such a play today, my main character would be a working mother. She would reach home tired from the office and still cook, clean and help with homework, while the others rested. This double duty is the modern form of Mrs Pearson's problem. In one scene, everyone would sit at dinner looking at mobile phones, and nobody would notice that she had not eaten.\n\nIn another scene, the family would post a loving message for her on Mother's Day and then ask her to cook a special lunch. I would also show relatives saying that housework is only a woman's job. For the solution, I would not use magic. The mother would stop doing everyone's work for one week. The house would fall into disorder, and the family would then divide the work equally. My message would be respect every day, not one day a year."
+  },
+  {
+   "q": "Is drama a good way to give a social message? Answer with reference to Mother's Day.",
+   "points": [
+    "We see and hear it",
+    "Humour softens criticism",
+    "Message through action",
+    "Example from the play"
+   ],
+   "a": "Yes, drama is a very good way to give a social message, because we do not just read about a problem, we see it happening. In Mother's Day, we watch Doris demand her dress and Cyril demand his tea. We hear their tone, and we feel how badly they treat their mother. A speech on the same subject might sound boring, but a scene stays in our mind.\n\nDrama also uses humour, which makes criticism easier to accept. We laugh when George is told that he is called Pompy-ompy Pearson, or when Mother asks for a forty-hour week. While laughing, we begin to think about our own behaviour at home. Priestley never gives a lecture. He lets the characters' actions carry the message that a mother deserves respect, rest and help. So a play can entertain people and change their thinking at the same time."
+  }
+ ],
+ "words": [
+  {
+   "w": "Put your foot down",
+   "m": "Be firm and refuse to accept something"
+  },
+  {
+   "w": "Take for granted",
+   "m": "Not value someone because they are always there"
+  },
+  {
+   "w": "Satire",
+   "m": "Writing that uses humour to criticise something wrong"
+  },
+  {
+   "w": "Role reversal",
+   "m": "When two people take each other's place or behaviour"
+  },
+  {
+   "w": "Dominating",
+   "m": "Controlling others, strong-willed"
+  },
+  {
+   "w": "Fluttering",
+   "m": "Nervous and restless"
+  },
+  {
+   "w": "Pompous",
+   "m": "Showing too much self-importance"
+  },
+  {
+   "w": "Off-colour",
+   "m": "Slightly unwell"
+  },
+  {
+   "w": "Barmy",
+   "m": "Crazy"
+  },
+  {
+   "w": "Tiddly",
+   "m": "Slightly drunk"
+  },
+  {
+   "w": "Stout",
+   "m": "A strong dark beer"
+  },
+  {
+   "w": "Snooker",
+   "m": "A game played with a cue and coloured balls on a table"
+  },
+  {
+   "w": "Square meal",
+   "m": "A full, satisfying meal"
+  },
+  {
+   "w": "Buck teeth",
+   "m": "Upper front teeth that stick out"
+  },
+  {
+   "w": "Concussion",
+   "m": "An injury caused by a hard blow to the head"
+  },
+  {
+   "w": "Apprehensively",
+   "m": "In a worried or nervous way"
+  },
+  {
+   "w": "Rummy",
+   "m": "A card game for a group"
+  },
+  {
+   "w": "Patience",
+   "m": "A card game for one person"
+  }
+ ]
+}

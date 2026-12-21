@@ -1,0 +1,42 @@
+{
+ "title": "Class 11th",
+ "version": 7,
+ "subjects": [
+  {
+   "id": "physics",
+   "name": "Physics",
+   "color": "#2563eb"
+  },
+  {
+   "id": "chemistry",
+   "name": "Chemistry",
+   "color": "#e11d74"
+  },
+  {
+   "id": "maths",
+   "name": "Maths",
+   "color": "#ea580c"
+  },
+  {
+   "id": "english",
+   "name": "English",
+   "color": "#0f9d58"
+  }
+ ],
+ "chapters": [
+  "chapters/english-the-adventure.json",
+  "chapters/english-mothers-day.json",
+  "chapters/english-childhood.json",
+  "chapters/english-grammar-tenses.json",
+  "chapters/english-grammar-clauses.json",
+  "chapters/english-writing-advertisements.json"
+ ],
+ "rev": {
+  "chapters/english-the-adventure.json": 1,
+  "chapters/english-mothers-day.json": 1,
+  "chapters/english-childhood.json": 1,
+  "chapters/english-grammar-tenses.json": 1,
+  "chapters/english-grammar-clauses.json": 1,
+  "chapters/english-writing-advertisements.json": 1
+ }
+}

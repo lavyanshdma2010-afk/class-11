@@ -1,0 +1,849 @@
+{
+ "id": "english-writing-advertisements",
+ "rev": 1,
+ "subject": "english",
+ "book": "Writing skills",
+ "title": "Advertisements",
+ "added": "2026-12-22",
+ "summary": "Classified advertisements: the format, the points for each type, and ready sample answers of up to 50 words.",
+ "smart": {
+  "minutes": 30,
+  "labels": {
+   "steps": [
+    "Method",
+    "8 types",
+    "Rules",
+    "Practice ads",
+    "Exam questions"
+   ],
+   "line": "Advertisements in one line",
+   "hide": "Hide the method and test me",
+   "show": "Show the method",
+   "trick": "Do not mix these up!",
+   "change": "Sentence to ad style",
+   "proof": "What to include",
+   "ask": "Advertisement type",
+   "back": "Back to the method",
+   "exam": "Sample answer (draw a box round it)",
+   "master": "8 checks before you move on",
+   "masterNote": "Run through these checks after you write any advertisement.",
+   "shortNote": "Write each one inside a box, in up to 50 words. The heading is short, so count it too.",
+   "longNote": "These are worded like an exam question. Pick out the details given, add only what is missing, and keep to 50 words."
+  },
+  "line": "A classified advertisement is a short, boxed notice in a newspaper: a heading in capitals, key details in short phrases, and a contact.",
+  "trick": "SITUATION VACANT means a company needs a worker. SITUATION WANTED means a person needs a job. TO LET means the owner is giving a house on rent. ACCOMMODATION WANTED means a person is looking for one.",
+  "story": [
+   {
+    "t": "Draw a box",
+    "cue": "Always",
+    "a": "Draw a box with a ruler and write everything inside it. This is the format the examiner looks for first.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#fff7dc\"/><rect x=\"50\" y=\"30\" width=\"220\" height=\"140\" fill=\"#fff\" stroke=\"#1a1033\" stroke-width=\"8\"/><path d=\"M80 70h160M80 100h160M80 130h100\" stroke=\"#b8aed3\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+   },
+   {
+    "t": "Write the heading",
+    "cue": "In CAPITALS, in the centre",
+    "a": "Choose the right one: SITUATION VACANT, TO LET, FOR SALE, LOST, FOUND and so on.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#fff7dc\"/><rect x=\"30\" y=\"20\" width=\"260\" height=\"160\" fill=\"#fff\" stroke=\"#1a1033\" stroke-width=\"6\"/><rect x=\"60\" y=\"36\" width=\"200\" height=\"46\" rx=\"8\" fill=\"#d92d3a\"/><text x=\"160\" y=\"69\" font-size=\"30\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">TO LET</text><path d=\"M60 110h200M60 140h140\" stroke=\"#b8aed3\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+   },
+   {
+    "t": "Open with a strong word",
+    "cue": "WANTED, AVAILABLE, LOST",
+    "a": "Begin the first line with the main word: WANTED a teacher, AVAILABLE a flat, LOST a bag.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#0b7a55\"/><text x=\"160\" y=\"122\" font-size=\"64\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">WANTED</text></svg>"
+   },
+   {
+    "t": "Add the details",
+    "cue": "Short phrases, no full sentences",
+    "a": "Write only useful facts: size, age, condition, qualification, place, price. Leave out I, we, the and is where you can.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#fff7dc\"/><g fill=\"#0369c9\"><rect x=\"16\" y=\"30\" width=\"138\" height=\"60\" rx=\"14\"/><rect x=\"166\" y=\"30\" width=\"138\" height=\"60\" rx=\"14\"/><rect x=\"16\" y=\"110\" width=\"138\" height=\"60\" rx=\"14\"/><rect x=\"166\" y=\"110\" width=\"138\" height=\"60\" rx=\"14\"/></g><g font-size=\"20\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\"><text x=\"85\" y=\"68\">SIZE</text><text x=\"235\" y=\"68\">PLACE</text><text x=\"85\" y=\"148\">PRICE</text><text x=\"235\" y=\"148\">CONDITION</text></g></svg>"
+   },
+   {
+    "t": "End with a contact",
+    "cue": "Name, address or phone",
+    "a": "Give a name with an address or phone number. If the question gives a name, use it. Never use your own real number.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#fff7dc\"/><rect x=\"115\" y=\"20\" width=\"90\" height=\"160\" rx=\"14\" fill=\"#1a1033\"/><rect x=\"123\" y=\"38\" width=\"74\" height=\"112\" fill=\"#fff\"/><circle cx=\"160\" cy=\"165\" r=\"8\" fill=\"#fff\"/><text x=\"160\" y=\"102\" font-size=\"20\" fill=\"#d92d3a\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">CALL</text></svg>"
+   },
+   {
+    "t": "Count the words",
+    "cue": "Up to 50",
+    "a": "Count quickly. If you are over 50, cut describing words first, never the contact.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#c2410c\"/><text x=\"160\" y=\"122\" font-size=\"64\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">50</text></svg>"
+   }
+  ],
+  "change": [
+   {
+    "n": "Job",
+    "b": "We are looking for a cook who has experience.",
+    "f": "WANTED an experienced cook."
+   },
+   {
+    "n": "House",
+    "b": "I have a flat which I want to give on rent.",
+    "f": "AVAILABLE for rent a 2-bedroom flat."
+   },
+   {
+    "n": "Car",
+    "b": "The car is in a very good condition.",
+    "f": "Excellent condition."
+   },
+   {
+    "n": "Pay",
+    "b": "The salary can be discussed.",
+    "f": "Salary negotiable."
+   },
+   {
+    "n": "Reward",
+    "b": "I will give a reward to the person who finds it.",
+    "f": "Finder will be rewarded."
+   },
+   {
+    "n": "Contact",
+    "b": "You can call me on this number.",
+    "f": "Contact: Rohan, 98XXXXXX01."
+   },
+   {
+    "n": "Time",
+    "b": "He is ready to start working at once.",
+    "f": "Can join immediately."
+   }
+  ],
+  "characters": [
+   {
+    "n": "Situation vacant",
+    "r": "A company or school needs a worker",
+    "w": [
+     "post",
+     "qualification",
+     "experience",
+     "salary",
+     "how to apply"
+    ],
+    "p": [
+     "Start with WANTED or REQUIRED.",
+     "Name the organisation and the place.",
+     "Give the last date to apply."
+    ],
+    "a": "SITUATION VACANT\nWANTED an experienced Mathematics teacher for a reputed school in Noida. Qualification: M.Sc., B.Ed. Minimum 3 years' experience. Fluent English essential. Attractive salary. Apply with resume within 7 days to: The Principal, ABC Public School, Noida.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" fill=\"#7c3aed\"/><rect x=\"14\" y=\"14\" width=\"172\" height=\"172\" rx=\"18\" fill=\"none\" stroke=\"#ffc726\" stroke-width=\"7\"/><text x=\"100\" y=\"124\" font-size=\"66\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">JOB</text></svg>"
+   },
+   {
+    "n": "Situation wanted",
+    "r": "A person needs a job",
+    "w": [
+     "age and qualification",
+     "experience",
+     "skills",
+     "salary expected"
+    ],
+    "p": [
+     "Start by describing yourself: Young, hard-working graduate.",
+     "Say when you can join.",
+     "Do not begin with \"I am\"."
+    ],
+    "a": "SITUATION WANTED\nYoung, hard-working commerce graduate, 24, seeks job as accountant in a reputed firm. Two years' experience. Good knowledge of computers and Tally. Salary negotiable. Can join immediately. Contact: Rohan, Mobile 98XXXXXX01.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" fill=\"#0369c9\"/><rect x=\"14\" y=\"14\" width=\"172\" height=\"172\" rx=\"18\" fill=\"none\" stroke=\"#ffc726\" stroke-width=\"7\"/><text x=\"100\" y=\"118\" font-size=\"49\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">WORK</text></svg>"
+   },
+   {
+    "n": "To let",
+    "r": "A house, flat or shop for rent",
+    "w": [
+     "type and size",
+     "floor and place",
+     "facilities",
+     "rent",
+     "who is preferred"
+    ],
+    "p": [
+     "Start with AVAILABLE.",
+     "Mention water, power, parking and nearby places.",
+     "For the person searching, use ACCOMMODATION WANTED."
+    ],
+    "a": "TO LET\nAVAILABLE for rent, newly built 2-bedroom flat, first floor, Sector 14, Gurugram. Modular kitchen, 2 bathrooms, parking, 24-hour water and power backup. Near metro station and market. Rent ₹18,000 per month. Family preferred. Contact: Mehta, 98XXXXXX02.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" fill=\"#c2410c\"/><rect x=\"14\" y=\"14\" width=\"172\" height=\"172\" rx=\"18\" fill=\"none\" stroke=\"#ffc726\" stroke-width=\"7\"/><text x=\"100\" y=\"112\" font-size=\"33\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">TO LET</text></svg>"
+   },
+   {
+    "n": "For sale",
+    "r": "Vehicle, house or household goods",
+    "w": [
+     "model and year",
+     "condition",
+     "special features",
+     "price"
+    ],
+    "p": [
+     "For a car: colour, distance driven, single owner.",
+     "For a house: size, rooms, direction it faces, place.",
+     "Write \"price negotiable\"."
+    ],
+    "a": "FOR SALE\nAVAILABLE Maruti Swift, 2021 model, white, petrol. Single owner, driven 25,000 km. Excellent condition, new tyres, music system, insurance valid. Expected price ₹4.5 lakh, negotiable. Contact: A. Singh, Civil Lines, Delhi. Mobile 98XXXXXX03.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" fill=\"#c0186b\"/><rect x=\"14\" y=\"14\" width=\"172\" height=\"172\" rx=\"18\" fill=\"none\" stroke=\"#ffc726\" stroke-width=\"7\"/><text x=\"100\" y=\"118\" font-size=\"49\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">SALE</text></svg>"
+   },
+   {
+    "n": "Lost",
+    "r": "You have lost something",
+    "w": [
+     "what, colour, size",
+     "where and when",
+     "what is inside",
+     "reward"
+    ],
+    "p": [
+     "Give marks that help to identify it.",
+     "Give the date, time and exact place.",
+     "Promise a reward."
+    ],
+    "a": "LOST\nLOST a black leather bag at New Delhi Railway Station, Platform 3, on 10 December, around 6 p.m. Contains school certificates, keys and a blue diary. Finder will be suitably rewarded. Contact: Neha, 98XXXXXX04.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" fill=\"#0b7a55\"/><rect x=\"14\" y=\"14\" width=\"172\" height=\"172\" rx=\"18\" fill=\"none\" stroke=\"#ffc726\" stroke-width=\"7\"/><text x=\"100\" y=\"118\" font-size=\"49\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">LOST</text></svg>"
+   },
+   {
+    "n": "Found",
+    "r": "You have found something",
+    "w": [
+     "what, in general",
+     "where and when",
+     "how to collect"
+    ],
+    "p": [
+     "Do NOT give full details such as brand or money inside.",
+     "Ask the owner for proper identification.",
+     "No reward is needed."
+    ],
+    "a": "FOUND\nFOUND a wrist watch near the canteen of City Park, Lucknow, on 5 December evening. Owner may collect it after giving proper identification. Contact: Arjun Verma, 12 Park Road, Lucknow. Mobile 98XXXXXX05.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" fill=\"#7c3aed\"/><rect x=\"14\" y=\"14\" width=\"172\" height=\"172\" rx=\"18\" fill=\"none\" stroke=\"#ffc726\" stroke-width=\"7\"/><text x=\"100\" y=\"114\" font-size=\"39\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">FOUND</text></svg>"
+   },
+   {
+    "n": "Educational",
+    "r": "A school, course or coaching institute",
+    "w": [
+     "name and place",
+     "courses",
+     "facilities",
+     "discount",
+     "starting date"
+    ],
+    "p": [
+     "Start with JOIN or ADMISSIONS OPEN.",
+     "Mention teachers, laboratory and batch size.",
+     "Give the last date."
+    ],
+    "a": "EDUCATIONAL\nJOIN Bright Computer Institute, Karol Bagh. Learn coding, web design and robotics. Experienced teachers, small batches, modern laboratory. Certificate on completion. 20% discount till 31 December. New batch from 5 January. Contact: 98XXXXXX06.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" fill=\"#0369c9\"/><rect x=\"14\" y=\"14\" width=\"172\" height=\"172\" rx=\"18\" fill=\"none\" stroke=\"#ffc726\" stroke-width=\"7\"/><text x=\"100\" y=\"114\" font-size=\"39\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">LEARN</text></svg>"
+   },
+   {
+    "n": "Tours and travels",
+    "r": "A holiday package",
+    "w": [
+     "destination",
+     "days and nights",
+     "price",
+     "what is included"
+    ],
+    "p": [
+     "Start with VISIT or the name of the place.",
+     "Say what the price includes.",
+     "Add a discount or \"limited seats\"."
+    ],
+    "a": "TOURS AND TRAVELS\nVISIT Kashmir with Happy Tours! 5 days, 4 nights at ₹15,000 per person. Includes hotel, meals, sightseeing and travel from Delhi. Special discount for groups and students. Limited seats, book early. Contact: Happy Tours, Connaught Place. Mobile 98XXXXXX07.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" fill=\"#c2410c\"/><rect x=\"14\" y=\"14\" width=\"172\" height=\"172\" rx=\"18\" fill=\"none\" stroke=\"#ffc726\" stroke-width=\"7\"/><text x=\"100\" y=\"118\" font-size=\"49\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">TOUR</text></svg>"
+   }
+  ],
+  "theme": [
+   {
+    "t": "Format",
+    "a": "A box, a heading in capitals, short phrases, and a contact at the end. Many students lose marks here for no reason."
+   },
+   {
+    "t": "Language",
+    "a": "Short and factual. No full stories, no \"Dear Sir\", and no long sentences."
+   },
+   {
+    "t": "Lost or found?",
+    "a": "LOST gives full details so people can recognise the thing. FOUND hides some details so only the real owner can claim it."
+   },
+   {
+    "t": "Who is speaking?",
+    "a": "Before the heading, ask: is this person giving or searching? That decides VACANT or WANTED, and TO LET or ACCOMMODATION WANTED."
+   },
+   {
+    "t": "Using the question",
+    "a": "Use every detail given in the question first. Then add 2 or 3 sensible details of your own."
+   },
+   {
+    "t": "Marks",
+    "a": "Your marks usually come from format, content and expression, so a plain but complete advertisement beats a fancy one."
+   }
+  ],
+  "master": [
+   "Is there a box round the advertisement?",
+   "Is the heading correct and in CAPITALS?",
+   "Does it begin with the key word (WANTED, AVAILABLE, LOST, FOUND)?",
+   "Have I used every detail given in the question?",
+   "Have I removed I, we, and long sentences?",
+   "Is there a price, rent, salary or reward where one is needed?",
+   "Is there a contact name with an address or phone number?",
+   "Is it 50 words or fewer?"
+  ],
+  "short": [
+   {
+    "q": "Situation vacant",
+    "text": "You are the manager of Star Hotel, Jaipur. You need a receptionist.",
+    "points": [
+     "WANTED",
+     "qualification",
+     "experience",
+     "contact"
+    ],
+    "a": "SITUATION VACANT\nWANTED a smart, polite receptionist for Star Hotel, Jaipur. Graduate, below 30 years, fluent in English and Hindi. Computer knowledge and 2 years' experience essential. Attractive salary, free meals. Apply within 10 days to: The Manager, Star Hotel, M.I. Road, Jaipur."
+   },
+   {
+    "q": "To let",
+    "text": "You want to give the ground floor of your house in Chandigarh on rent.",
+    "points": [
+     "size",
+     "facilities",
+     "rent",
+     "family preferred"
+    ],
+    "a": "TO LET\nAVAILABLE for rent, ground floor of an independent house, Sector 22, Chandigarh. 3 bedrooms, 2 bathrooms, kitchen, small garden, car parking. 24-hour water supply. Near school and market. Rent ₹20,000 per month. Family preferred. Contact: R. Sharma, 98XXXXXX08."
+   },
+   {
+    "q": "Accommodation wanted",
+    "text": "You are a student who has moved to Pune and need a room on rent.",
+    "points": [
+     "who you are",
+     "place",
+     "budget",
+     "needs"
+    ],
+    "a": "ACCOMMODATION WANTED\nWANTED a furnished single room with attached bathroom for a college student, near Fergusson College, Pune. Peaceful area, good light, internet facility preferred. Rent up to ₹7,000 per month. Needed from 1 January. Contact: Aman, 98XXXXXX09."
+   },
+   {
+    "q": "For sale: a bicycle",
+    "text": "You want to sell your bicycle because you are leaving the city.",
+    "points": [
+     "model",
+     "condition",
+     "price",
+     "reason"
+    ],
+    "a": "FOR SALE\nAVAILABLE a 21-gear mountain bicycle, red, one year old. Excellent condition, new tyres, front light and lock included. Owner leaving city. Expected price ₹6,000, negotiable. Contact: Kabir, Model Town, Ludhiana. Mobile 98XXXXXX10."
+   },
+   {
+    "q": "Lost: a school bag",
+    "text": "You lost your school bag in a bus.",
+    "points": [
+     "description",
+     "where and when",
+     "contents",
+     "reward"
+    ],
+    "a": "LOST\nLOST a blue school bag with a white stripe in bus number 604, near India Gate, on 12 December, around 3 p.m. Contains Class 11 books, notebooks and a calculator. Finder will be rewarded. Contact: Riya, 98XXXXXX11."
+   },
+   {
+    "q": "Found: a purse",
+    "text": "You found a purse in a market.",
+    "points": [
+     "no full details",
+     "where and when",
+     "identification"
+    ],
+    "a": "FOUND\nFOUND a lady's purse near the bus stop, Main Market, Amritsar, on 8 December, about 5 p.m. Contains some money and papers. Owner may collect it after giving proper identification. Contact: Simran, 98XXXXXX12."
+   },
+   {
+    "q": "Situation wanted",
+    "text": "You are a trained driver looking for a job.",
+    "points": [
+     "age",
+     "experience",
+     "licence",
+     "can join"
+    ],
+    "a": "SITUATION WANTED\nExperienced, honest driver, 30, seeks full-time job with a family or company in Delhi. Valid commercial licence, 8 years' experience, clean record. Knows city roads well. Salary negotiable. Can join immediately. Contact: Suresh, 98XXXXXX13."
+   },
+   {
+    "q": "Sale of property",
+    "text": "You want to sell a plot of land in Dehradun.",
+    "points": [
+     "size",
+     "place",
+     "nearby",
+     "price"
+    ],
+    "a": "FOR SALE\nAVAILABLE a 200-square-yard residential plot in Rajpur Road area, Dehradun. East-facing, wide road, electricity and water connection. Clear title, ready for registration. Near school and hospital. Price negotiable. Dealers excused. Contact: V. Negi, 98XXXXXX14."
+   }
+  ]
+ },
+ "long": [
+  {
+   "q": "A Physics teacher is needed",
+   "text": "You are the Principal of Sunrise Public School, Kanpur. Your school needs a Physics teacher for Classes 11 and 12. Draft an advertisement for the classified columns of a national daily in not more than 50 words.",
+   "points": [
+    "heading: SITUATION VACANT",
+    "use the school name",
+    "qualification",
+    "last date"
+   ],
+   "a": "SITUATION VACANT\nWANTED a Physics teacher for Classes 11 and 12, Sunrise Public School, Kanpur. Qualification: M.Sc. (Physics), B.Ed. Minimum 3 years' experience. Good command of English. Salary as per rules. Send resume by 5 January to: The Principal, Sunrise Public School, Kanpur."
+  },
+  {
+   "q": "Selling household goods",
+   "text": "You are Vikas, of 21 Lake View, Bhopal. You are moving abroad and wish to sell your furniture and refrigerator. Draft a classified advertisement in not more than 50 words.",
+   "points": [
+    "heading: FOR SALE",
+    "list the goods",
+    "condition",
+    "reason and contact"
+   ],
+   "a": "FOR SALE\nAVAILABLE household goods, owner moving abroad. Teak double bed, 5-seater sofa, dining table with 6 chairs, 300-litre refrigerator. All in excellent condition, less than 3 years old. Reasonable prices, negotiable. Contact: Vikas, 21 Lake View, Bhopal. Mobile 98XXXXXX15."
+  },
+  {
+   "q": "A lost pet",
+   "text": "You are Tara, of 5 Green Avenue, Shimla. Your pet dog went missing from the park near your house. Draft an advertisement for the \"Lost and Found\" column in not more than 50 words.",
+   "points": [
+    "breed and colour",
+    "name it answers to",
+    "where and when",
+    "reward"
+   ],
+   "a": "LOST\nLOST a two-year-old male Labrador from Green Avenue park, Shimla, on 14 December evening. Golden brown, red collar, friendly, answers to the name Bruno. Finder will be suitably rewarded. Contact: Tara, 5 Green Avenue, Shimla. Mobile 98XXXXXX16."
+  },
+  {
+   "q": "A coaching institute",
+   "text": "You run Topper's Academy in Patna, which gives coaching for Classes 11 and 12. Draft an advertisement to attract students in not more than 50 words.",
+   "points": [
+    "heading: EDUCATIONAL",
+    "subjects",
+    "special features",
+    "discount and date"
+   ],
+   "a": "EDUCATIONAL\nJOIN Topper's Academy, Boring Road, Patna. Coaching for Classes 11 and 12 in Physics, Chemistry and Mathematics. Experienced teachers, small batches, weekly tests, free doubt classes. 15% discount till 31 December. New batches from 3 January. Contact: 98XXXXXX17."
+  },
+  {
+   "q": "Correct a weak answer",
+   "text": "Rewrite this in the proper form: \"Hello, I am Mohan and I have a shop in the main market of Indore which I want to give on rent. It is quite big and it has electricity. Please call me if you are interested.\"",
+   "points": [
+    "heading",
+    "AVAILABLE",
+    "short phrases",
+    "add size, rent, contact"
+   ],
+   "a": "TO LET\nAVAILABLE for rent, a spacious shop, 300 square feet, ground floor, Main Market, Indore. Electricity and water connection, front parking, busy area. Suitable for a showroom or office. Rent ₹25,000 per month, negotiable. Contact: Mohan, 98XXXXXX18.\n\nWhat changed: a heading, no \"I am\", short phrases, and the missing size, rent and phone number."
+  }
+ ],
+ "parts": [
+  {
+   "title": "Part 1: Format and basics",
+   "qa": [
+    {
+     "q": "What is a classified advertisement?",
+     "a": "A short, low-cost newspaper advertisement placed under a heading such as TO LET or FOR SALE."
+    },
+    {
+     "q": "Why is it called \"classified\"?",
+     "a": "Because such advertisements are arranged in classes, or groups, by subject."
+    },
+    {
+     "q": "What is a display (commercial) advertisement?",
+     "a": "A larger advertisement with pictures, slogans and designs, made to sell a product."
+    },
+    {
+     "q": "What is the word limit for a classified advertisement in the exam?",
+     "a": "Usually 50 words. Follow the limit printed in your question paper."
+    },
+    {
+     "q": "What must be drawn round it?",
+     "a": "A box."
+    },
+    {
+     "q": "How is the heading written?",
+     "a": "In CAPITAL letters, in the centre at the top."
+    },
+    {
+     "q": "Should you write full sentences?",
+     "a": "No. Use short phrases with only the important facts."
+    },
+    {
+     "q": "Can you begin with \"I want to sell\"?",
+     "a": "No. Begin with the key word, such as AVAILABLE or FOR SALE."
+    },
+    {
+     "q": "What must always come at the end?",
+     "a": "The contact: a name with an address or phone number."
+    },
+    {
+     "q": "Should you write your own real phone number?",
+     "a": "No. Use an invented one such as 98XXXXXX01, or the details given in the question."
+    },
+    {
+     "q": "What should you use first when you plan the content?",
+     "a": "Every detail given in the question."
+    },
+    {
+     "q": "What should you cut first if you cross 50 words?",
+     "a": "Extra describing words. Never cut the contact or the main details."
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Choose the heading",
+   "qa": [
+    {
+     "q": "A bank needs a security guard.",
+     "a": "SITUATION VACANT. The bank is giving a job."
+    },
+    {
+     "q": "A nurse is looking for a job.",
+     "a": "SITUATION WANTED. She is searching for work."
+    },
+    {
+     "q": "An owner wants to rent out a flat.",
+     "a": "TO LET."
+    },
+    {
+     "q": "A family is looking for a flat on rent.",
+     "a": "ACCOMMODATION WANTED."
+    },
+    {
+     "q": "A man wants to sell his scooter.",
+     "a": "FOR SALE."
+    },
+    {
+     "q": "A student has left her certificates in a taxi.",
+     "a": "LOST."
+    },
+    {
+     "q": "You picked up a mobile phone in a park.",
+     "a": "FOUND."
+    },
+    {
+     "q": "A dance school is starting a new batch.",
+     "a": "EDUCATIONAL."
+    },
+    {
+     "q": "A company offers a trip to Goa.",
+     "a": "TOURS AND TRAVELS."
+    },
+    {
+     "q": "A child has not returned home since yesterday.",
+     "a": "MISSING. Give age, height, clothes, where last seen, and a contact."
+    }
+   ]
+  },
+  {
+   "title": "Part 3: What details should I give?",
+   "qa": [
+    {
+     "q": "What details does a job advertisement need?",
+     "a": "Post, organisation, qualification, experience, salary, and how and when to apply."
+    },
+    {
+     "q": "What details does a flat for rent need?",
+     "a": "Number of rooms, floor, place, facilities, rent and contact."
+    },
+    {
+     "q": "What details does a car for sale need?",
+     "a": "Model, year, colour, distance driven, condition, price and contact."
+    },
+    {
+     "q": "What details does a lost item need?",
+     "a": "What it is, colour, size, contents, place, date, time, reward and contact."
+    },
+    {
+     "q": "Why should a FOUND advertisement not give every detail?",
+     "a": "So that only the real owner can describe it and claim it."
+    },
+    {
+     "q": "What details does a missing person advertisement need?",
+     "a": "Name, age, height, complexion, clothes, place and date last seen, and contact."
+    },
+    {
+     "q": "What details does a tour package need?",
+     "a": "Destination, days and nights, price, what is included, discount and contact."
+    },
+    {
+     "q": "What does \"Dealers excused\" mean?",
+     "a": "Only direct buyers should call, not agents."
+    }
+   ]
+  },
+  {
+   "title": "Part 4: Make it short",
+   "qa": [
+    {
+     "q": "Shorten: \"We are looking for a cook who has a lot of experience.\"",
+     "a": "WANTED an experienced cook."
+    },
+    {
+     "q": "Shorten: \"The flat is located very close to the metro station.\"",
+     "a": "Near metro station."
+    },
+    {
+     "q": "Shorten: \"The price is not fixed and we can discuss it.\"",
+     "a": "Price negotiable."
+    },
+    {
+     "q": "Shorten: \"The person must be able to speak English fluently.\"",
+     "a": "Fluent English essential."
+    },
+    {
+     "q": "Shorten: \"I can start the job from today itself.\"",
+     "a": "Can join immediately."
+    },
+    {
+     "q": "Shorten: \"Only a family should take this house on rent.\"",
+     "a": "Family preferred."
+    },
+    {
+     "q": "Shorten: \"The car has been used by only one person.\"",
+     "a": "Single owner."
+    },
+    {
+     "q": "Shorten: \"There is water in the house all day and all night.\"",
+     "a": "24-hour water supply."
+    }
+   ]
+  },
+  {
+   "title": "Part 5: Find the mistake",
+   "qa": [
+    {
+     "q": "The heading is written as \"to let\".",
+     "a": "Write it in capitals: TO LET."
+    },
+    {
+     "q": "A school needs a clerk, and the heading is SITUATION WANTED.",
+     "a": "It should be SITUATION VACANT, because the school is offering the job."
+    },
+    {
+     "q": "A LOST advertisement has no date or place.",
+     "a": "Add where and when it was lost, or nobody can connect the item to you."
+    },
+    {
+     "q": "A FOUND advertisement says \"contains ₹2,350 and a gold ring\".",
+     "a": "Do not reveal this. Ask the owner to identify the contents."
+    },
+    {
+     "q": "The advertisement ends without a phone number or address.",
+     "a": "Add a contact. Without it the advertisement is useless."
+    },
+    {
+     "q": "It begins with \"Dear Sir\" and ends with \"Yours faithfully\".",
+     "a": "Those belong to a letter. Remove both."
+    },
+    {
+     "q": "It is written without a box.",
+     "a": "Draw a box. It is part of the format."
+    },
+    {
+     "q": "It is 80 words long.",
+     "a": "Cut it to 50 by removing full sentences and extra describing words."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A company needs an engineer. The heading is",
+   "options": [
+    "SITUATION WANTED",
+    "SITUATION VACANT",
+    "TO LET",
+    "EDUCATIONAL"
+   ],
+   "answer": 1,
+   "explain": "The company is offering the job."
+  },
+  {
+   "q": "Which line suits a classified advertisement?",
+   "options": [
+    "I have a car and I want to sell it.",
+    "Dear buyer, please buy my car.",
+    "AVAILABLE Swift, 2021 model, single owner.",
+    "My car is really very nice and lovely."
+   ],
+   "answer": 2,
+   "explain": "It is short and full of facts."
+  },
+  {
+   "q": "The usual word limit is",
+   "options": [
+    "50 words",
+    "120 words",
+    "200 words",
+    "10 words"
+   ],
+   "answer": 0,
+   "explain": "Classified advertisements are usually up to 50 words."
+  },
+  {
+   "q": "A FOUND advertisement should",
+   "options": [
+    "give every detail",
+    "hide some details",
+    "promise a reward",
+    "ask for money"
+   ],
+   "answer": 1,
+   "explain": "Only the real owner should be able to describe it."
+  },
+  {
+   "q": "\"TO LET\" means",
+   "options": [
+    "for sale",
+    "for rent",
+    "wanted",
+    "lost"
+   ],
+   "answer": 1,
+   "explain": "The owner is giving the place on rent."
+  },
+  {
+   "q": "Which one must come at the end?",
+   "options": [
+    "A slogan",
+    "A signature",
+    "A contact",
+    "A date of birth"
+   ],
+   "answer": 2,
+   "explain": "People need a way to reach you."
+  },
+  {
+   "q": "\"Salary negotiable\" means",
+   "options": [
+    "salary is fixed",
+    "there is no salary",
+    "salary can be discussed",
+    "salary is very high"
+   ],
+   "answer": 2,
+   "explain": "Negotiable means open to discussion."
+  },
+  {
+   "q": "A student needs a room on rent. The heading is",
+   "options": [
+    "TO LET",
+    "FOR SALE",
+    "SITUATION WANTED",
+    "ACCOMMODATION WANTED"
+   ],
+   "answer": 3,
+   "explain": "The student is searching for a room."
+  },
+  {
+   "q": "Which detail matters most in a LOST advertisement?",
+   "options": [
+    "Your hobbies",
+    "Where and when it was lost",
+    "Your school marks",
+    "The weather that day"
+   ],
+   "answer": 1,
+   "explain": "It helps the finder connect the item to you."
+  },
+  {
+   "q": "Which is NOT part of the format?",
+   "options": [
+    "Box",
+    "Heading",
+    "Contact",
+    "Yours sincerely"
+   ],
+   "answer": 3,
+   "explain": "That belongs to a letter."
+  },
+  {
+   "q": "\"Dealers excused\" means",
+   "options": [
+    "agents should not call",
+    "dealers get a discount",
+    "dealers only",
+    "dealers must say sorry"
+   ],
+   "answer": 0,
+   "explain": "Only direct buyers are wanted."
+  },
+  {
+   "q": "A good first word for a job advertisement is",
+   "options": [
+    "Hello",
+    "Dear",
+    "WANTED",
+    "Because"
+   ],
+   "answer": 2,
+   "explain": "It tells the reader the purpose at once."
+  }
+ ],
+ "words": [
+  {
+   "w": "Classified",
+   "m": "Arranged in groups by subject"
+  },
+  {
+   "w": "Vacant",
+   "m": "Empty; a job that is open"
+  },
+  {
+   "w": "Accommodation",
+   "m": "A place to live or stay"
+  },
+  {
+   "w": "Negotiable",
+   "m": "Can be discussed and changed"
+  },
+  {
+   "w": "Preferred",
+   "m": "Liked more than others, but not compulsory"
+  },
+  {
+   "w": "Essential",
+   "m": "Necessary; you must have it"
+  },
+  {
+   "w": "Qualification",
+   "m": "A course or degree that you have passed"
+  },
+  {
+   "w": "Resume",
+   "m": "A short written account of your education and work"
+  },
+  {
+   "w": "Furnished",
+   "m": "With furniture already in it"
+  },
+  {
+   "w": "Reputed",
+   "m": "Well known and respected"
+  },
+  {
+   "w": "Spacious",
+   "m": "Having a lot of space"
+  },
+  {
+   "w": "Finder",
+   "m": "The person who finds a lost thing"
+  },
+  {
+   "w": "Identification",
+   "m": "Proof that something is yours, or of who you are"
+  },
+  {
+   "w": "B.Ed.",
+   "m": "Bachelor of Education, a teaching degree"
+  },
+  {
+   "w": "M.Sc.",
+   "m": "Master of Science"
+  },
+  {
+   "w": "BHK",
+   "m": "Bedroom, Hall and Kitchen; 2 BHK means two bedrooms, a hall and a kitchen"
+  }
+ ],
+ "homework": [
+  "Cut or copy 3 classified advertisements from a newspaper and mark the heading, details and contact in each.",
+  "Write a TO LET and a LOST advertisement in boxes, in under 5 minutes each. Then run the 8 checks.",
+  "Learn the 8 headings and the first word of each type."
+ ]
+}

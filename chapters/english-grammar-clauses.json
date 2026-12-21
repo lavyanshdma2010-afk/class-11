@@ -1,0 +1,921 @@
+{
+ "id": "english-grammar-clauses",
+ "rev": 1,
+ "subject": "english",
+ "book": "Grammar",
+ "title": "Clauses",
+ "added": "2026-12-22",
+ "summary": "Find a clause, name its type, and fill the gap with the right joining word.",
+ "smart": {
+  "minutes": 30,
+  "labels": {
+   "steps": [
+    "Basics",
+    "Clause types",
+    "Joining words",
+    "Gap filling",
+    "Exam practice"
+   ],
+   "line": "Clauses in one line",
+   "hide": "Hide the rules and test me",
+   "show": "Show the rules",
+   "trick": "Do not mix these up!",
+   "change": "Wrong and right",
+   "proof": "Examples",
+   "ask": "Clause type",
+   "back": "Back to the basics",
+   "exam": "Remember this in the exam",
+   "master": "8 rules that solve most questions",
+   "masterNote": "Check every blank or underlined clause against this list.",
+   "shortNote": "Fill each blank with one joining word, then check the reason.",
+   "longNote": "Write the answers in your notebook first, then check."
+  },
+  "line": "A clause is a group of words with its own subject and verb. A main clause can stand alone; a subordinate clause needs a main clause to make sense.",
+  "trick": "The same word can start different clauses. \"I know when he came\" is a noun clause (know what?). \"I left when he came\" is an adverb clause (left when?). \"I remember the day when he came\" is a relative clause (which day?). So look at the job, not the word.",
+  "story": [
+   {
+    "t": "Phrase or clause?",
+    "cue": "Is there a subject + verb?",
+    "a": "A phrase has no subject and verb pair: in the morning. A clause has both: when the sun rises.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#fff7dc\"/><rect x=\"20\" y=\"30\" width=\"280\" height=\"60\" rx=\"16\" fill=\"#5d5475\"/><text x=\"160\" y=\"69\" font-size=\"25\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">in the morning</text><rect x=\"20\" y=\"110\" width=\"280\" height=\"60\" rx=\"16\" fill=\"#7c3aed\"/><text x=\"160\" y=\"149\" font-size=\"25\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">when the sun rises</text></svg>"
+   },
+   {
+    "t": "Main clause",
+    "cue": "Can stand alone",
+    "a": "It gives a full meaning by itself. In \"I stayed home because it rained\", the main clause is \"I stayed home\".",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#fff7dc\"/><rect x=\"30\" y=\"50\" width=\"260\" height=\"70\" rx=\"16\" fill=\"#0369c9\"/><text x=\"160\" y=\"95\" font-size=\"30\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">I stayed home</text><path d=\"M60 120v50M260 120v50\" stroke=\"#1a1033\" stroke-width=\"10\" stroke-linecap=\"round\"/></svg>"
+   },
+   {
+    "t": "Subordinate clause",
+    "cue": "Cannot stand alone",
+    "a": "It starts with a joining word and depends on the main clause: \"because it rained\". It is also called a dependent clause.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#fff7dc\"/><rect x=\"10\" y=\"60\" width=\"140\" height=\"70\" rx=\"14\" fill=\"#0369c9\"/><rect x=\"170\" y=\"60\" width=\"140\" height=\"70\" rx=\"14\" fill=\"#c2410c\"/><path d=\"M146 95h28\" stroke=\"#1a1033\" stroke-width=\"10\"/><text x=\"80\" y=\"103\" font-size=\"23\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">MAIN</text><text x=\"240\" y=\"103\" font-size=\"19\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">because…</text></svg>"
+   },
+   {
+    "t": "Noun clause",
+    "cue": "Answers WHAT?",
+    "a": "It does the work of a noun. \"I know that he is honest.\" I know what? That he is honest.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#c0186b\"/><text x=\"160\" y=\"122\" font-size=\"64\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">WHAT?</text></svg>"
+   },
+   {
+    "t": "Relative clause",
+    "cue": "Answers WHICH ONE?",
+    "a": "It describes a noun and comes just after it. \"The boy who won is my friend.\" Which boy? The boy who won. It is also called an adjective clause.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#0b7a55\"/><text x=\"160\" y=\"87\" font-size=\"64\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">WHICH</text><text x=\"160\" y=\"158\" font-size=\"64\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">ONE?</text></svg>"
+   },
+   {
+    "t": "Adverb clause",
+    "cue": "Answers WHEN, WHY, WHERE, HOW, IF?",
+    "a": "It tells more about the action. \"She smiled when she saw me.\" Smiled when? When she saw me.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\"><rect width=\"320\" height=\"200\" fill=\"#7c3aed\"/><text x=\"160\" y=\"89\" font-size=\"54\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">WHEN?</text><text x=\"160\" y=\"149\" font-size=\"54\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">WHY? IF?</text></svg>"
+   }
+  ],
+  "change": [
+   {
+    "n": "Double",
+    "b": "Although he is poor, but he is honest.",
+    "f": "Although he is poor, he is honest."
+   },
+   {
+    "n": "Person",
+    "b": "The man which came is my uncle.",
+    "f": "The man who came is my uncle."
+   },
+   {
+    "n": "Unless",
+    "b": "Unless you do not try, you will fail.",
+    "f": "Unless you try, you will fail."
+   },
+   {
+    "n": "Order",
+    "b": "I do not know where is he.",
+    "f": "I do not know where he is."
+   },
+   {
+    "n": "So that",
+    "b": "He ran so that he can win.",
+    "f": "He ran so that he could win."
+   },
+   {
+    "n": "Whose",
+    "b": "The girl who bag is lost is crying.",
+    "f": "The girl whose bag is lost is crying."
+   },
+   {
+    "n": "Because",
+    "b": "Because he was ill, so he stayed home.",
+    "f": "Because he was ill, he stayed home."
+   }
+  ],
+  "characters": [
+   {
+    "n": "Noun clause",
+    "r": "Does the work of a noun",
+    "w": [
+     "that, what, who, why",
+     "how, where, when",
+     "whether, if",
+     "answers WHAT?"
+    ],
+    "p": [
+     "What he said is true.",
+     "I wonder whether she will come.",
+     "The fact is that we lost."
+    ],
+    "a": "A noun clause does the work of a noun. It can be the subject, the object or the complement. Test: replace it with \"something\" or \"it\" and the sentence still works.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" fill=\"#7c3aed\"/><rect x=\"14\" y=\"14\" width=\"172\" height=\"172\" rx=\"18\" fill=\"none\" stroke=\"#ffc726\" stroke-width=\"7\"/><text x=\"100\" y=\"118\" font-size=\"49\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">WHAT</text></svg>"
+   },
+   {
+    "n": "Relative clause",
+    "r": "Describes a noun",
+    "w": [
+     "who, whom: people",
+     "which: things",
+     "that: people or things",
+     "whose: owner"
+    ],
+    "p": [
+     "The phone which I bought is slow.",
+     "I met a man whose son is a pilot.",
+     "This is the house where I was born."
+    ],
+    "a": "A relative clause describes the noun just before it. Use who for people, which for things, whose for the owner, where for places and when for times.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" fill=\"#0369c9\"/><rect x=\"14\" y=\"14\" width=\"172\" height=\"172\" rx=\"18\" fill=\"none\" stroke=\"#ffc726\" stroke-width=\"7\"/><text x=\"100\" y=\"124\" font-size=\"66\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">WHO</text></svg>"
+   },
+   {
+    "n": "Commas in relative clauses",
+    "r": "Needed or extra information?",
+    "w": [
+     "no commas: needed information",
+     "commas: extra information",
+     "never use that after a comma"
+    ],
+    "p": [
+     "Students who work hard succeed.",
+     "My father, who is a doctor, works in Delhi."
+    ],
+    "a": "A defining clause tells us which one, so it takes no commas. A non-defining clause adds extra information, so it goes between commas, and that is not used.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" fill=\"#c2410c\"/><rect x=\"14\" y=\"14\" width=\"172\" height=\"172\" rx=\"18\" fill=\"none\" stroke=\"#ffc726\" stroke-width=\"7\"/><text x=\"100\" y=\"124\" font-size=\"66\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">, ,</text></svg>"
+   },
+   {
+    "n": "Adverb clause of time",
+    "r": "When?",
+    "w": [
+     "when, while, before, after",
+     "until, since",
+     "as soon as"
+    ],
+    "p": [
+     "Wait until I return.",
+     "As soon as he saw me, he ran."
+    ],
+    "a": "It tells when the action happens. For future meaning, use the present tense in this clause.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" fill=\"#c0186b\"/><rect x=\"14\" y=\"14\" width=\"172\" height=\"172\" rx=\"18\" fill=\"none\" stroke=\"#ffc726\" stroke-width=\"7\"/><text x=\"100\" y=\"118\" font-size=\"49\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">WHEN</text></svg>"
+   },
+   {
+    "n": "Adverb clause of reason and purpose",
+    "r": "Why?",
+    "w": [
+     "reason: because, since, as",
+     "purpose: so that, in order that, lest"
+    ],
+    "p": [
+     "Since it was late, we left.",
+     "She saved money so that she could buy a kit."
+    ],
+    "a": "Reason tells the cause of the action. Purpose tells the aim, and often has can, could or may in it.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" fill=\"#0b7a55\"/><rect x=\"14\" y=\"14\" width=\"172\" height=\"172\" rx=\"18\" fill=\"none\" stroke=\"#ffc726\" stroke-width=\"7\"/><text x=\"100\" y=\"124\" font-size=\"66\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">WHY</text></svg>"
+   },
+   {
+    "n": "Adverb clause of condition",
+    "r": "On what condition?",
+    "w": [
+     "if, unless",
+     "provided that",
+     "as long as"
+    ],
+    "p": [
+     "Unless you hurry, you will miss it.",
+     "You can go provided that you return early."
+    ],
+    "a": "It tells the condition for the main action. Unless means \"if not\", so never put another not in the unless clause.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" fill=\"#7c3aed\"/><rect x=\"14\" y=\"14\" width=\"172\" height=\"172\" rx=\"18\" fill=\"none\" stroke=\"#ffc726\" stroke-width=\"7\"/><text x=\"100\" y=\"136\" font-size=\"99\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">IF</text></svg>"
+   },
+   {
+    "n": "Contrast, result and comparison",
+    "r": "The other adverb clauses",
+    "w": [
+     "contrast: although, though",
+     "result: so…that, such…that",
+     "comparison: as…as, than"
+    ],
+    "p": [
+     "Though he was tired, he worked.",
+     "It was so hot that we stayed inside.",
+     "She is taller than I am."
+    ],
+    "a": "Use although or though for contrast, never with but. Use so + adjective + that, but such + noun + that, for a result.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 200\"><rect width=\"200\" height=\"200\" fill=\"#0369c9\"/><rect x=\"14\" y=\"14\" width=\"172\" height=\"172\" rx=\"18\" fill=\"none\" stroke=\"#ffc726\" stroke-width=\"7\"/><text x=\"100\" y=\"112\" font-size=\"33\" fill=\"#fff\" font-family=\"sans-serif\" font-weight=\"800\" text-anchor=\"middle\">THOUGH</text></svg>"
+   }
+  ],
+  "theme": [
+   {
+    "t": "A person",
+    "a": "who: the girl who sings. After a preposition use whom: the man to whom I spoke."
+   },
+   {
+    "t": "A thing or animal",
+    "a": "which or that: the pen which writes well"
+   },
+   {
+    "t": "The owner",
+    "a": "whose: the boy whose cycle was stolen"
+   },
+   {
+    "t": "A place",
+    "a": "where: the town where I live"
+   },
+   {
+    "t": "A time",
+    "a": "when: the day when we met. For a longer action, while: while I was reading"
+   },
+   {
+    "t": "A reason",
+    "a": "because, since, as. After \"the reason\", use why: the reason why he left"
+   },
+   {
+    "t": "A condition",
+    "a": "if, unless, provided that"
+   },
+   {
+    "t": "Contrast",
+    "a": "although, though, even though (no but after them)"
+   },
+   {
+    "t": "Doubt or choice",
+    "a": "whether, if: I do not know whether he will come"
+   },
+   {
+    "t": "Result",
+    "a": "so + adjective + that; such + noun + that"
+   }
+  ],
+  "master": [
+   "Count the main verbs. Usually, each one belongs to its own clause.",
+   "Put a circle round the joining word. The clause starts there.",
+   "Ask WHAT? If the clause answers, it is a noun clause.",
+   "Ask WHICH ONE? If the clause answers, it is a relative clause.",
+   "Ask WHEN, WHY, WHERE, HOW or ON WHAT CONDITION? Then it is an adverb clause.",
+   "One joining word is enough: no \"although…but\" and no \"because…so\".",
+   "After a question word inside a sentence, keep normal order: where he is, not where is he.",
+   "Unless already means \"if not\", so do not add another not."
+  ],
+  "short": [
+   {
+    "q": "People, things, owners",
+    "text": "The boy (a) ____ won the race is my classmate. The shoes (b) ____ he wore were old. His father, (c) ____ shop is near our school, was very proud.",
+    "points": [
+     "person",
+     "thing",
+     "owner"
+    ],
+    "a": "(a) who: it describes a person.\n(b) which (that is also correct): a thing.\n(c) whose: it shows the owner of the shop."
+   },
+   {
+    "q": "Reasons and contrast",
+    "text": "(a) ____ it was raining, we went out to play. We came back early (b) ____ it became dark. My mother was angry (c) ____ we had got wet.",
+    "points": [
+     "contrast",
+     "reason",
+     "reason"
+    ],
+    "a": "(a) Although (Though is also correct): the two ideas are opposite.\n(b) because (as or since is also correct): it gives the reason.\n(c) because (as or since is also correct): it gives the reason."
+   },
+   {
+    "q": "Conditions",
+    "text": "(a) ____ you water the plant daily, it will grow. (b) ____ you give it sunlight, it will die. You may keep it here (c) ____ that you look after it.",
+    "points": [
+     "positive condition",
+     "if not",
+     "provided"
+    ],
+    "a": "(a) If: a condition.\n(b) Unless: it means \"if you do not\".\n(c) provided: the full joining word is \"provided that\"."
+   },
+   {
+    "q": "Finding out",
+    "text": "I do not know (a) ____ he will come or not. Nobody told me (b) ____ the meeting starts. (c) ____ he said yesterday surprised everyone.",
+    "points": [
+     "or not",
+     "time",
+     "the thing that"
+    ],
+    "a": "(a) whether: it goes with \"or not\".\n(b) when: it asks about time and starts a noun clause.\n(c) What: it means \"the thing that\"."
+   },
+   {
+    "q": "My village",
+    "text": "The village (a) ____ I was born is small. I remember the day (b) ____ electricity first came. That is the reason (c) ____ I want to become an engineer.",
+    "points": [
+     "place",
+     "time",
+     "the reason"
+    ],
+    "a": "(a) where: a place.\n(b) when: a time.\n(c) why: it follows \"the reason\"."
+   },
+   {
+    "q": "In the laboratory",
+    "text": "Wear your goggles (a) ____ you start. Do not touch the wire (b) ____ the teacher tells you. He explained it (c) ____ clearly that everyone understood.",
+    "points": [
+     "earlier",
+     "up to that time",
+     "result"
+    ],
+    "a": "(a) before: goggles come first.\n(b) until (unless is also correct): not up to that time.\n(c) so: so + clearly + that shows a result."
+   },
+   {
+    "q": "A hard-working girl",
+    "text": "She studied hard (a) ____ that she could get a scholarship. She did not sleep (b) ____ she had finished. It was (c) ____ a difficult paper that many students failed.",
+    "points": [
+     "purpose",
+     "up to that time",
+     "noun after it"
+    ],
+    "a": "(a) so: \"so that\" shows purpose.\n(b) until: up to that time.\n(c) such: such + a + adjective + noun + that."
+   },
+   {
+    "q": "On the phone",
+    "text": "(a) ____ I was talking, the call ended. The man (b) ____ I spoke to was polite. He asked me (c) ____ I lived.",
+    "points": [
+     "longer action",
+     "person",
+     "place"
+    ],
+    "a": "(a) While (As or When is also correct): a longer action was going on.\n(b) whom (who or that is also accepted): the object of \"spoke to\".\n(c) where: it starts a noun clause about a place."
+   }
+  ]
+ },
+ "long": [
+  {
+   "q": "Name the clause",
+   "text": "Pick out the subordinate clause and name its type.\n1. I believe that honesty is the best policy.\n2. The book that you gave me is lost.\n3. She cried because she was hurt.\n4. Where he lives is a mystery.\n5. We stayed where we were safe.\n6. Do you know the man who is speaking?",
+   "points": [
+    "what?",
+    "which one?",
+    "when, why, where?"
+   ],
+   "a": "1. that honesty is the best policy: noun clause (object of believe).\n2. that you gave me: relative clause (describes book).\n3. because she was hurt: adverb clause of reason.\n4. Where he lives: noun clause (subject of is).\n5. where we were safe: adverb clause of place.\n6. who is speaking: relative clause (describes man)."
+  },
+  {
+   "q": "Join the sentences using the word given",
+   "text": "1. He was ill. He attended school. (although)\n2. This is the girl. Her painting won a prize. (whose)\n3. You must work hard. You will not pass. (unless)\n4. The box was very heavy. I could not lift it. (so…that)\n5. He is honest. I know it. (that)",
+   "points": [
+    "one joining word only",
+    "remove the repeated word",
+    "keep the meaning"
+   ],
+   "a": "1. Although he was ill, he attended school.\n2. This is the girl whose painting won a prize.\n3. Unless you work hard, you will not pass.\n4. The box was so heavy that I could not lift it.\n5. I know that he is honest."
+  },
+  {
+   "q": "Error correction: one mistake in each line",
+   "text": "1. Though he is rich, but he is not happy.\n2. The pen who I bought is red.\n3. Tell me what is your name.\n4. Unless you do not apologise, I will not talk to you.\n5. My uncle, that lives in Pune, is a pilot.\n6. I will wait until you will come.",
+   "points": [
+    "double joining word",
+    "person or thing",
+    "word order",
+    "time clause"
+   ],
+   "a": "1. Remove but.\n2. who → which or that (a pen is a thing).\n3. what is your name → what your name is.\n4. do not apologise → apologise (unless already means if not).\n5. that → who (no that after a comma).\n6. will come → come (no will after until)."
+  },
+  {
+   "q": "Passage: The kind stranger",
+   "text": "I was walking home (1) ____ I saw an old woman (2) ____ was carrying a heavy bag. I offered to help her (3) ____ she looked tired. She told me (4) ____ she had walked five kilometres. (5) ____ she was weak, she kept smiling. I will never forget the lesson (6) ____ she taught me.",
+   "points": [
+    "time",
+    "person",
+    "reason",
+    "contrast",
+    "thing"
+   ],
+   "a": "1. when: a time clause.\n2. who: a person.\n3. because (as or since is also correct): the reason.\n4. that: a noun clause, the object of told.\n5. Although (Though is also correct): contrast.\n6. which (that is also correct): it describes the lesson."
+  },
+  {
+   "q": "Complete each sentence with your own clause",
+   "text": "1. I do not know why ____. (noun clause)\n2. The teacher who ____ is very kind. (relative clause)\n3. We will go out if ____. (condition)\n4. He worked hard so that ____. (purpose)\n5. As soon as ____, everyone clapped. (time)",
+   "points": [
+    "subject + verb needed",
+    "no will after if",
+    "could after so that"
+   ],
+   "a": "Sample answers:\n1. I do not know why he is angry.\n2. The teacher who teaches us Physics is very kind.\n3. We will go out if the rain stops.\n4. He worked hard so that he could buy a new kit.\n5. As soon as she finished her speech, everyone clapped."
+  }
+ ],
+ "parts": [
+  {
+   "title": "Part 1: Basics of clauses",
+   "qa": [
+    {
+     "q": "What is a clause?",
+     "a": "A group of words that has its own subject and verb."
+    },
+    {
+     "q": "What is a phrase?",
+     "a": "A group of words that does not have a subject and verb pair, for example \"on the table\"."
+    },
+    {
+     "q": "What is a main clause?",
+     "a": "A clause that gives full meaning and can stand alone as a sentence."
+    },
+    {
+     "q": "What is a subordinate clause?",
+     "a": "A clause that cannot stand alone and depends on the main clause."
+    },
+    {
+     "q": "Name the three kinds of subordinate clauses.",
+     "a": "Noun clause, relative (adjective) clause and adverb clause."
+    },
+    {
+     "q": "Phrase or clause: \"after the match\"?",
+     "a": "A phrase. It has no verb."
+    },
+    {
+     "q": "Phrase or clause: \"after the match ended\"?",
+     "a": "A clause. Match is the subject and ended is the verb."
+    },
+    {
+     "q": "Find the main clause: \"If you call me, I will come.\"",
+     "a": "I will come."
+    },
+    {
+     "q": "Find the subordinate clause: \"She left before the rain started.\"",
+     "a": "before the rain started"
+    },
+    {
+     "q": "How many clauses are there in \"I know that he left when it rained\"?",
+     "a": "Three: I know / that he left / when it rained."
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Noun clauses",
+   "qa": [
+    {
+     "q": "Which question does a noun clause usually answer?",
+     "a": "What? For example: I know that he is right. I know what?"
+    },
+    {
+     "q": "Find the noun clause: \"What you did was wrong.\"",
+     "a": "What you did. It is the subject of was."
+    },
+    {
+     "q": "Find the noun clause: \"She said that she was busy.\"",
+     "a": "that she was busy. It is the object of said."
+    },
+    {
+     "q": "Find the noun clause: \"The problem is that we have no time.\"",
+     "a": "that we have no time. It is the complement, after is."
+    },
+    {
+     "q": "I wonder ____ he is telling the truth.",
+     "a": "whether (if is also correct). It shows doubt."
+    },
+    {
+     "q": "Tell me ____ you live.",
+     "a": "where. It asks about a place."
+    },
+    {
+     "q": "____ she won the prize is a fact.",
+     "a": "That. The whole clause is the subject."
+    },
+    {
+     "q": "Correct it: \"I asked him where was he going.\"",
+     "a": "I asked him where he was going. Use normal order inside a noun clause."
+    }
+   ]
+  },
+  {
+   "title": "Part 3: Relative clauses",
+   "qa": [
+    {
+     "q": "What does a relative clause do?",
+     "a": "It describes a noun, and it normally comes just after that noun."
+    },
+    {
+     "q": "The doctor ____ treated me was kind.",
+     "a": "who (that is also correct). A doctor is a person."
+    },
+    {
+     "q": "The film ____ we watched was boring.",
+     "a": "which (that is also correct). A film is a thing."
+    },
+    {
+     "q": "The boy ____ bag was stolen is crying.",
+     "a": "whose. The bag belongs to the boy."
+    },
+    {
+     "q": "This is the school ____ I studied.",
+     "a": "where. It is a place."
+    },
+    {
+     "q": "2020 was the year ____ schools closed.",
+     "a": "when. It is a time."
+    },
+    {
+     "q": "The lady to ____ I spoke is our principal.",
+     "a": "whom. After a preposition, use whom for people."
+    },
+    {
+     "q": "Why does \"My mother, who is a nurse, works at night\" have commas?",
+     "a": "The clause only adds extra information. We already know which mother."
+    },
+    {
+     "q": "Can we write \"My mother, that is a nurse\"?",
+     "a": "No. That is not used in a clause between commas. Write who."
+    },
+    {
+     "q": "When can we leave out who, which or that?",
+     "a": "When it is the object: \"The film (that) we watched\" is correct without that."
+    }
+   ]
+  },
+  {
+   "title": "Part 4: Adverb clauses",
+   "qa": [
+    {
+     "q": "What does an adverb clause do?",
+     "a": "It tells more about the action: when, where, why, how or on what condition."
+    },
+    {
+     "q": "Name the type: \"He ran because he was late.\"",
+     "a": "Adverb clause of reason."
+    },
+    {
+     "q": "Name the type: \"She sings as if she were a professional.\"",
+     "a": "Adverb clause of manner."
+    },
+    {
+     "q": "Name the type: \"Sit where you like.\"",
+     "a": "Adverb clause of place."
+    },
+    {
+     "q": "Name the type: \"He is stronger than I am.\"",
+     "a": "Adverb clause of comparison."
+    },
+    {
+     "q": "Name the type: \"I will call you after I finish.\"",
+     "a": "Adverb clause of time."
+    },
+    {
+     "q": "Name the type: \"He whispered so that no one could hear.\"",
+     "a": "Adverb clause of purpose."
+    },
+    {
+     "q": "Name the type: \"It was so dark that I fell.\"",
+     "a": "Adverb clause of result."
+    },
+    {
+     "q": "Name the type: \"Though he failed, he did not give up.\"",
+     "a": "Adverb clause of contrast."
+    },
+    {
+     "q": "____ the bell rang, the students ran out.",
+     "a": "As soon as (When is also correct). It is a time clause."
+    },
+    {
+     "q": "He speaks slowly ____ everyone can understand.",
+     "a": "so that. It shows purpose."
+    },
+    {
+     "q": "Do ____ I tell you.",
+     "a": "as. It shows manner."
+    }
+   ]
+  },
+  {
+   "title": "Part 5: Conditions",
+   "qa": [
+    {
+     "q": "If you mix red and yellow, you ____ (get) orange.",
+     "a": "get. For a fact, both halves are in the simple present."
+    },
+    {
+     "q": "If it stops raining, we ____ (go) out.",
+     "a": "will go. It is possible in the future."
+    },
+    {
+     "q": "If I ____ (be) the principal, I would build a laboratory.",
+     "a": "were. It is unreal now."
+    },
+    {
+     "q": "If they had left early, they ____ (catch) the train.",
+     "a": "would have caught. It is an unreal past."
+    },
+    {
+     "q": "Rewrite with unless: \"If you do not eat, you will feel weak.\"",
+     "a": "Unless you eat, you will feel weak."
+    },
+    {
+     "q": "Rewrite with if: \"Unless he apologises, I will not forgive him.\"",
+     "a": "If he does not apologise, I will not forgive him."
+    },
+    {
+     "q": "You can borrow it ____ you return it tomorrow.",
+     "a": "provided that (if or as long as is also correct)."
+    },
+    {
+     "q": "Take an umbrella ____ it rains.",
+     "a": "in case. It means \"because it may rain\"."
+    }
+   ]
+  },
+  {
+   "title": "Part 6: Join and change sentences",
+   "qa": [
+    {
+     "q": "Join with who: \"I met a boy. He speaks five languages.\"",
+     "a": "I met a boy who speaks five languages."
+    },
+    {
+     "q": "Join with which: \"He bought a phone. It has a good camera.\"",
+     "a": "He bought a phone which has a good camera."
+    },
+    {
+     "q": "Join with because: \"She was happy. She won.\"",
+     "a": "She was happy because she won."
+    },
+    {
+     "q": "Join with although: \"The road was bad. We reached on time.\"",
+     "a": "Although the road was bad, we reached on time."
+    },
+    {
+     "q": "Join with when: \"The teacher came in. We stood up.\"",
+     "a": "When the teacher came in, we stood up."
+    },
+    {
+     "q": "Join with whose: \"That is the man. His car was stolen.\"",
+     "a": "That is the man whose car was stolen."
+    },
+    {
+     "q": "Join with so…that: \"The tea was hot. I could not drink it.\"",
+     "a": "The tea was so hot that I could not drink it."
+    },
+    {
+     "q": "Join with until: \"The rain stopped. We waited.\"",
+     "a": "We waited until the rain stopped."
+    },
+    {
+     "q": "Change the phrase to a clause: \"I am sure of his success.\"",
+     "a": "I am sure that he will succeed."
+    },
+    {
+     "q": "Change the phrase to a clause: \"On seeing the police, the thief ran.\"",
+     "a": "When the thief saw the police, he ran."
+    },
+    {
+     "q": "Change to a simple sentence: \"Because he was ill, he could not come.\"",
+     "a": "Because of his illness, he could not come."
+    },
+    {
+     "q": "Change to a simple sentence: \"The boy who was injured was taken to hospital.\"",
+     "a": "The injured boy was taken to hospital."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which one is a clause?",
+   "options": [
+    "under the bridge",
+    "because he was late",
+    "a very old house",
+    "in a hurry"
+   ],
+   "answer": 1,
+   "explain": "It has a subject (he) and a verb (was)."
+  },
+  {
+   "q": "\"I hope that you win.\" The clause \"that you win\" is a",
+   "options": [
+    "noun clause",
+    "relative clause",
+    "adverb clause",
+    "main clause"
+   ],
+   "answer": 0,
+   "explain": "I hope what? That you win."
+  },
+  {
+   "q": "\"The car which hit him was red.\" The clause is a",
+   "options": [
+    "noun clause",
+    "main clause",
+    "relative clause",
+    "adverb clause of time"
+   ],
+   "answer": 2,
+   "explain": "It tells us which car."
+  },
+  {
+   "q": "\"She left as it was late.\" The clause is an adverb clause of",
+   "options": [
+    "time",
+    "reason",
+    "place",
+    "condition"
+   ],
+   "answer": 1,
+   "explain": "As means because here."
+  },
+  {
+   "q": "The girl ____ father is a pilot is in my class.",
+   "options": [
+    "who",
+    "which",
+    "whose",
+    "whom"
+   ],
+   "answer": 2,
+   "explain": "Whose shows the owner or relation."
+  },
+  {
+   "q": "____ you leave now, you will miss the bus.",
+   "options": [
+    "If",
+    "Unless",
+    "Because",
+    "Although"
+   ],
+   "answer": 1,
+   "explain": "Unless means \"if you do not\"."
+  },
+  {
+   "q": "Choose the correct sentence.",
+   "options": [
+    "I know where does he live.",
+    "I know where he lives.",
+    "I know where lives he.",
+    "I know he where lives."
+   ],
+   "answer": 1,
+   "explain": "Inside a noun clause, use normal word order."
+  },
+  {
+   "q": "Although he was tired, ____ he kept working.",
+   "options": [
+    "but",
+    "so",
+    "yet still",
+    "no word needed"
+   ],
+   "answer": 3,
+   "explain": "One joining word, although, is enough."
+  },
+  {
+   "q": "It was ____ a good film that I saw it twice.",
+   "options": [
+    "so",
+    "very",
+    "such",
+    "too"
+   ],
+   "answer": 2,
+   "explain": "Such + a + adjective + noun + that."
+  },
+  {
+   "q": "I do not know ____ he will agree or not.",
+   "options": [
+    "that",
+    "whether",
+    "what",
+    "which"
+   ],
+   "answer": 1,
+   "explain": "Whether goes with \"or not\"."
+  },
+  {
+   "q": "The town ____ I grew up has a river.",
+   "options": [
+    "which",
+    "when",
+    "where",
+    "who"
+   ],
+   "answer": 2,
+   "explain": "Where is used for a place."
+  },
+  {
+   "q": "\"What he wants is money.\" The clause \"What he wants\" is the",
+   "options": [
+    "object",
+    "subject",
+    "complement",
+    "relative clause"
+   ],
+   "answer": 1,
+   "explain": "It comes before the verb is, as its subject."
+  },
+  {
+   "q": "Mr Rao, ____ teaches us, is from Kerala.",
+   "options": [
+    "that",
+    "which",
+    "who",
+    "whom"
+   ],
+   "answer": 2,
+   "explain": "After a comma, use who for a person, not that."
+  },
+  {
+   "q": "He saved money ____ he could buy a cycle.",
+   "options": [
+    "so that",
+    "because of",
+    "although",
+    "unless"
+   ],
+   "answer": 0,
+   "explain": "So that shows purpose."
+  },
+  {
+   "q": "I will wait until you ____.",
+   "options": [
+    "will come",
+    "come",
+    "came",
+    "would come"
+   ],
+   "answer": 1,
+   "explain": "No will after until."
+  }
+ ],
+ "words": [
+  {
+   "w": "Clause",
+   "m": "A group of words with a subject and a verb"
+  },
+  {
+   "w": "Phrase",
+   "m": "A group of words without a subject and verb pair"
+  },
+  {
+   "w": "Main clause",
+   "m": "A clause that can stand alone (also: principal or independent clause)"
+  },
+  {
+   "w": "Subordinate clause",
+   "m": "A clause that depends on the main clause (also: dependent clause)"
+  },
+  {
+   "w": "Noun clause",
+   "m": "A clause that does the work of a noun"
+  },
+  {
+   "w": "Relative clause",
+   "m": "A clause that describes a noun (also: adjective clause)"
+  },
+  {
+   "w": "Adverb clause",
+   "m": "A clause that tells when, where, why, how or on what condition"
+  },
+  {
+   "w": "Conjunction",
+   "m": "A joining word: and, but, because, although"
+  },
+  {
+   "w": "Relative pronoun",
+   "m": "Who, whom, whose, which or that, joining a clause to a noun"
+  },
+  {
+   "w": "Subject",
+   "m": "The person or thing that does the action"
+  },
+  {
+   "w": "Object",
+   "m": "The person or thing that receives the action"
+  },
+  {
+   "w": "Complement",
+   "m": "Words that complete the meaning after is, was, seems and similar verbs"
+  },
+  {
+   "w": "Defining clause",
+   "m": "Needed information, with no commas"
+  },
+  {
+   "w": "Non-defining clause",
+   "m": "Extra information, between commas"
+  },
+  {
+   "w": "Unless",
+   "m": "If not"
+  },
+  {
+   "w": "Lest",
+   "m": "For fear that: Run lest you should miss the bus"
+  }
+ ],
+ "homework": [
+  "Take one page of any Hornbill chapter and underline 10 subordinate clauses. Write N (noun), R (relative) or A (adverb) beside each.",
+  "Write 6 sentences about your school using who, which, whose, where, although and unless.",
+  "Do the \"Name the clause\" exam question without looking at the answers."
+ ]
+}

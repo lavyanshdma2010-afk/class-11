@@ -1,0 +1,987 @@
+{
+ "id": "english-childhood",
+ "subject": "english",
+ "book": "Hornbill",
+ "title": "Childhood",
+ "by": "Markus Natten",
+ "added": "2026-12-22",
+ "summary": "A poem. The speaker wonders when he lost his childhood, and finds it only in an infant's face.",
+ "smart": {
+  "minutes": 20,
+  "labels": {
+   "steps": [
+    "Stanzas",
+    "Poetic devices",
+    "Theme",
+    "Short questions",
+    "Long questions"
+   ],
+   "line": "The poem in one line",
+   "hide": "Hide the meaning and test me",
+   "show": "Show the full meaning",
+   "trick": "Do not mix them up!",
+   "change": "Child and grown-up",
+   "proof": "Where to find it",
+   "ask": "Poetic device",
+   "back": "Back to the stanzas"
+  },
+  "line": "A speaker wonders when he lost his childhood. Was it when he began to reason, to see the hypocrisy of adults, or to think for himself? He finds it only in an infant's face.",
+  "trick": "Stanza 1 is reason (rationalism), stanza 2 is hypocrisy, stanza 3 is individuality. This is a textbook question. Remember R, H, I: Reason, Hypocrisy, Individuality. Also, stanzas 1 to 3 ask \"when\", but stanza 4 asks \"where\".",
+  "story": [
+   {
+    "t": "Reason (rationalism)",
+    "cue": "Eleven, Hell and Heaven, Geography",
+    "a": "Did childhood end when he crossed the age of eleven? Or when he found that no map shows Hell or Heaven, and decided that they are not real? He has stopped believing stories. He now wants proof.",
+    "pic": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"A boy looks at a world map with question marks\"><rect width=\"360\" height=\"200\" fill=\"#8fd3ff\"/><rect x=\"150\" y=\"34\" width=\"190\" height=\"118\" rx=\"6\" fill=\"#fff\"/><rect x=\"158\" y=\"42\" width=\"174\" height=\"102\" fill=\"#4aa8e8\"/><path d=\"M172 62q20 -14 44 -4q10 16 -8 26q-8 22 -20 6q-22 -8 -16 -28zM250 56q34 -10 62 8q4 20 -18 24q-14 22 -26 0q-22 -8 -18 -32zM262 116q18 -8 34 4q-8 16 -26 12z\" fill=\"#3fae5a\"/><g font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"30\" fill=\"#fff\"><text x=\"222\" y=\"128\">?</text><text x=\"236\" y=\"80\">?</text></g><g transform=\"translate(80 84) scale(1)\"><path d=\"M-38 92v-24q0 -30 38 -30t38 30v24z\" fill=\"#2563eb\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#d79f75\"/><circle r=\"26\" fill=\"#eebb92\"/><path d=\"M-27 -2q-2 -28 27 -28t27 28q-8 -14 -22 -15q-20 2 -32 15z\" fill=\"#3b2a1a\"/><path d=\"M-16 -9l10 -3M16 -13l-10 1\" stroke=\"#3b2a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-6 13h12\" fill=\"none\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><rect y=\"172\" width=\"360\" height=\"28\" fill=\"#1a1033\"/><text x=\"180\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"16\" fill=\"#fff\">No Hell or Heaven on the map</text></svg>"
+   },
+   {
+    "t": "Hypocrisy",
+    "cue": "Adults, love, words against actions",
+    "a": "Did it end when he saw what adults are really like? They talk about love and advise others to love, but they do not behave lovingly. His trust in grown-ups is broken.",
+    "pic": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"A smiling adult says love everyone, beside a broken heart\"><rect width=\"360\" height=\"200\" fill=\"#ffb8a0\"/><rect x=\"130\" y=\"12\" width=\"150\" height=\"32\" rx=\"12\" fill=\"#fff\"/><path d=\"M170 43l14 0 -20 14z\" fill=\"#fff\"/><text x=\"205.0\" y=\"34\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"16\" fill=\"#1a1033\">Love everyone!</text><g transform=\"translate(112 92) scale(1)\"><path d=\"M-38 92v-24q0 -30 38 -30t38 30v24z\" fill=\"#7c3aed\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#d79f75\"/><circle r=\"26\" fill=\"#eebb92\"/><path d=\"M-27 -2q-2 -28 27 -28t27 28q-8 -14 -22 -15q-20 2 -32 15z\" fill=\"#8d8d9b\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-9 9q9 10 18 0\" fill=\"none\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><g transform=\"translate(262 100)\"><path d=\"M0 40C-52 6 -36 -32 -14 -30Q-3 -29 0 -16Q3 -29 14 -30C36 -32 52 6 0 40z\" fill=\"#d92d3a\"/><path d=\"M2 -18l-9 14 14 9 -11 14 6 20\" fill=\"none\" stroke=\"#ffb8a0\" stroke-width=\"6\"/></g><rect y=\"172\" width=\"360\" height=\"28\" fill=\"#1a1033\"/><text x=\"180\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"16\" fill=\"#fff\">Words of love, but no loving acts</text></svg>"
+   },
+   {
+    "t": "Individuality",
+    "cue": "My mind, my own thoughts",
+    "a": "Did it end when he found that his mind belongs to him? He can use it as he likes, and make thoughts that are his own and not copied from other people.",
+    "pic": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"A smiling boy with a bright bulb over his head\"><rect width=\"360\" height=\"200\" fill=\"#ffe08a\"/><g transform=\"translate(180 96) scale(1.02)\"><path d=\"M-38 92v-24q0 -30 38 -30t38 30v24z\" fill=\"#0b7a55\"/><rect x=\"-8\" y=\"20\" width=\"16\" height=\"22\" rx=\"7\" fill=\"#d79f75\"/><circle r=\"26\" fill=\"#eebb92\"/><path d=\"M-27 -2q-2 -28 27 -28t27 28q-8 -14 -22 -15q-20 2 -32 15z\" fill=\"#3b2a1a\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-10 9q10 11 20 0\" fill=\"none\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><g transform=\"translate(180 32)\"><circle r=\"19\" fill=\"#fff\"/><circle r=\"13\" fill=\"#ffb300\"/><path d=\"M-5 14h10v8h-10z\" fill=\"#5b5b6b\"/></g><g stroke=\"#e0457b\" stroke-width=\"5\" stroke-linecap=\"round\"><path d=\"M146 32h-16M214 32h16M154 12l-10 -6M206 12l10 -6\"/></g><g font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"17\" text-anchor=\"middle\"><rect x=\"18\" y=\"62\" width=\"100\" height=\"34\" rx=\"12\" fill=\"#5b21b6\"/><text x=\"68\" y=\"85\" fill=\"#fff\">My mind</text><rect x=\"242\" y=\"62\" width=\"100\" height=\"34\" rx=\"12\" fill=\"#c2185b\"/><text x=\"292\" y=\"85\" fill=\"#fff\">My ideas</text></g><rect y=\"172\" width=\"360\" height=\"28\" fill=\"#1a1033\"/><text x=\"180\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"16\" fill=\"#fff\">My mind is really mine</text></svg>"
+   },
+   {
+    "t": "Innocence",
+    "cue": "Where, forgotten place, infant",
+    "a": "Now he asks where his childhood went. It has gone to a forgotten place, hidden in the face of a baby. He can see it there, but he cannot return to it. That is all he knows.",
+    "pic": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"A happy baby wrapped in a pink blanket\"><rect width=\"360\" height=\"200\" fill=\"#d8c4ff\"/><circle cx=\"180\" cy=\"92\" r=\"74\" fill=\"#fff\" opacity=\".55\"/><path d=\"M112 172q0 -58 68 -58t68 58z\" fill=\"#ffd0e0\"/><g transform=\"translate(180 88) scale(1.55)\"><circle r=\"26\" fill=\"#eebb92\"/><path d=\"M-4 -26q-2 -12 8 -11q6 2 1 7\" fill=\"none\" stroke=\"#6b3f22\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"-16\" cy=\"8\" r=\"5\" fill=\"#ff9d9d\"/><circle cx=\"16\" cy=\"8\" r=\"5\" fill=\"#ff9d9d\"/><circle cx=\"-10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><circle cx=\"10\" cy=\"-1\" r=\"3.2\" fill=\"#1a1033\"/><path d=\"M-8 11q8 9 16 0\" fill=\"none\" stroke=\"#5b1a1a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><g fill=\"#ffb300\"><path d=\"M58 46l5 12 13 1 -10 8 3 13 -11 -7 -11 7 3 -13 -10 -8 13 -1z\"/><path d=\"M302 56l5 12 13 1 -10 8 3 13 -11 -7 -11 7 3 -13 -10 -8 13 -1z\"/></g><rect y=\"172\" width=\"360\" height=\"28\" fill=\"#1a1033\"/><text x=\"180\" y=\"191\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"16\" fill=\"#fff\">Hidden in an infant’s face</text></svg>"
+   }
+  ],
+  "change": [
+   {
+    "n": "Belief",
+    "b": "Trusts every story",
+    "f": "Asks for reason and proof"
+   },
+   {
+    "n": "Adults",
+    "b": "They are perfect",
+    "f": "Some say one thing and do another"
+   },
+   {
+    "n": "Ideas",
+    "b": "Copies the elders",
+    "f": "Thinks for himself"
+   },
+   {
+    "n": "Heart",
+    "b": "Pure and innocent",
+    "f": "Innocence is lost"
+   }
+  ],
+  "characters": [
+   {
+    "n": "Refrain",
+    "r": "A line that keeps coming back",
+    "w": [
+     "Repeated question",
+     "Shows his search",
+     "Joins the stanzas"
+    ],
+    "p": [
+     "The opening question of stanzas 1, 2 and 3",
+     "The closing line of stanzas 1, 2 and 3"
+    ],
+    "a": "The poet uses a refrain. The same question opens the first three stanzas and the same line closes them. This shows how eagerly the speaker is searching for the moment when his childhood ended.",
+    "pic": "<svg viewBox=\"0 0 120 120\" aria-hidden=\"true\"><rect width=\"120\" height=\"120\" fill=\"#ffd0e0\"/><path d=\"M30 60a30 30 0 1 1 9 21\" fill=\"none\" stroke=\"#c2185b\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M26 74l26 -2 -10 24z\" fill=\"#c2185b\"/></svg>"
+   },
+   {
+    "n": "Antithesis",
+    "r": "Two opposites placed together",
+    "w": [
+     "Opposites",
+     "Belief against fact"
+    ],
+    "p": [
+     "\"Hell and Heaven\" in stanza 1"
+    ],
+    "a": "The poet uses antithesis by placing Hell and Heaven, two opposite ideas, side by side. They stand for the stories a child believes. The speaker rejects both when he begins to think with reason.",
+    "pic": "<svg viewBox=\"0 0 120 120\" aria-hidden=\"true\"><rect width=\"120\" height=\"120\" fill=\"#cfe8ff\"/><path d=\"M0 0h120v60H0z\" fill=\"#8fd3ff\"/><path d=\"M0 60h120v60H0z\" fill=\"#b3261e\"/><circle cx=\"60\" cy=\"30\" r=\"14\" fill=\"#fff\"/><path d=\"M60 72q18 20 0 38q-18 -18 0 -38z\" fill=\"#ffc726\"/></svg>"
+   },
+   {
+    "n": "Repetition",
+    "r": "One word used again",
+    "w": [
+     "Love, love",
+     "Many words, no action"
+    ],
+    "p": [
+     "\"Love\" is used twice in stanza 2, then \"lovingly\""
+    ],
+    "a": "The word \"love\" is repeated to expose the hypocrisy of adults. They speak of love again and again, but it is missing from their behaviour.",
+    "pic": "<svg viewBox=\"0 0 120 120\" aria-hidden=\"true\"><rect width=\"120\" height=\"120\" fill=\"#ffe08a\"/><path transform=\"translate(32 60) scale(1)\" d=\"M0 18C-28 0 -18 -18 -7 -16Q-1 -15 0 -8Q1 -15 7 -16C18 -18 28 0 0 18z\" fill=\"#d92d3a\"/><path transform=\"translate(62 60) scale(1.2)\" d=\"M0 18C-28 0 -18 -18 -7 -16Q-1 -15 0 -8Q1 -15 7 -16C18 -18 28 0 0 18z\" fill=\"#d92d3a\"/><path transform=\"translate(94 60) scale(1.4)\" d=\"M0 18C-28 0 -18 -18 -7 -16Q-1 -15 0 -8Q1 -15 7 -16C18 -18 28 0 0 18z\" fill=\"#d92d3a\"/></svg>"
+   },
+   {
+    "n": "Rhetorical question",
+    "r": "A question that expects no reply",
+    "w": [
+     "Asks himself",
+     "Thinking aloud",
+     "No sure answer"
+    ],
+    "p": [
+     "The opening question of every stanza"
+    ],
+    "a": "The speaker asks rhetorical questions. He is not expecting a reply, but is thinking aloud. The questions show his confusion and his longing for the childhood he has lost.",
+    "pic": "<svg viewBox=\"0 0 120 120\" aria-hidden=\"true\"><rect width=\"120\" height=\"120\" fill=\"#c9f2dc\"/><text x=\"60\" y=\"86\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"84\" fill=\"#0b7a55\">?</text></svg>"
+   },
+   {
+    "n": "Personification",
+    "r": "A thing acts like a person",
+    "w": [
+     "Childhood goes away",
+     "It hides"
+    ],
+    "p": [
+     "Stanza 4: childhood went somewhere and is hidden"
+    ],
+    "a": "Childhood is personified as someone who has gone away and is hiding in a forgotten place. This makes the loss feel personal, like losing an old friend.",
+    "pic": "<svg viewBox=\"0 0 120 120\" aria-hidden=\"true\"><rect width=\"120\" height=\"120\" fill=\"#d8c4ff\"/><path d=\"M8 100q50 -10 60 -40t44 -34\" fill=\"none\" stroke=\"#fff\" stroke-width=\"16\"/><circle cx=\"62\" cy=\"38\" r=\"12\" fill=\"#5b21b6\"/><path d=\"M62 52v26M62 60l-14 8M62 60l14 6M62 78l-12 18M62 78l12 18\" stroke=\"#5b21b6\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+   },
+   {
+    "n": "Alliteration",
+    "r": "The same starting sound",
+    "w": [
+     "m and m",
+     "H and H"
+    ],
+    "p": [
+     "\"mind\" and \"mine\" in stanza 3",
+     "\"Hell\" and \"Heaven\" in stanza 1"
+    ],
+    "a": "The poet uses alliteration in \"mind\" and \"mine\". The repeated sound gives rhythm and stresses that the speaker now owns his thoughts.",
+    "pic": "<svg viewBox=\"0 0 120 120\" aria-hidden=\"true\"><rect width=\"120\" height=\"120\" fill=\"#ffcfa8\"/><text x=\"38\" y=\"78\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"46\" fill=\"#b4430a\">m</text><text x=\"84\" y=\"78\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"46\" fill=\"#5b21b6\">m</text></svg>"
+   },
+   {
+    "n": "Rhyme and form",
+    "r": "How the poem is built",
+    "w": [
+     "Four stanzas",
+     "Simple words",
+     "ABBA in stanza 4"
+    ],
+    "p": [
+     "Stanza 4: go, place, face, know",
+     "Stanza 1: go, eleven, Heaven, Geography, be, day (ABBCCD)"
+    ],
+    "a": "The poem has four stanzas in simple, everyday language. The last stanza is the shortest and rhymes ABBA. Its calm, complete sound suits the speaker's final acceptance.",
+    "pic": "<svg viewBox=\"0 0 120 120\" aria-hidden=\"true\"><rect width=\"120\" height=\"120\" fill=\"#cfe8ff\"/><text x=\"30\" y=\"72\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"30\" fill=\"#c2185b\">A</text><text x=\"52\" y=\"72\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"30\" fill=\"#1d4ed8\">B</text><text x=\"72\" y=\"72\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"30\" fill=\"#1d4ed8\">B</text><text x=\"94\" y=\"72\" text-anchor=\"middle\" font-family=\"Baloo,sans-serif\" font-weight=\"800\" font-size=\"30\" fill=\"#c2185b\">A</text></svg>"
+   }
+  ],
+  "theme": [
+   {
+    "t": "Main theme",
+    "a": "Growing up means losing innocence. We gain reason and independence, but the simple trust of a child goes away."
+   },
+   {
+    "t": "Message",
+    "a": "Childhood is precious and does not return. Value it, and protect the innocence of children."
+   },
+   {
+    "t": "Process of growing up",
+    "a": "Three changes: thinking with reason, seeing the hypocrisy of adults, and having your own mind."
+   },
+   {
+    "t": "Why the title?",
+    "a": "The whole poem is a search for one lost thing: childhood. The title names it simply."
+   },
+   {
+    "t": "Tone",
+    "a": "Nostalgic and questioning at first. Critical in stanza 2, proud in stanza 3, and calm and accepting at the end."
+   },
+   {
+    "t": "The infant",
+    "a": "The baby is a symbol of pure innocence. A baby cannot pretend, so childhood is still safe in its face."
+   }
+  ],
+  "master": [
+   "Growing up is slow, with no single fixed day",
+   "He begins to ask for reason and proof",
+   "Adults preach love but do not practise it",
+   "He learns that his mind is his own",
+   "Gain: reason and independent thought",
+   "Loss: innocence and blind trust",
+   "The question changes from when to where",
+   "True childhood lives in an infant's face"
+  ],
+  "short": [
+   {
+    "q": "How does the first stanza show that the speaker has become rational?",
+    "points": [
+     "Eleven",
+     "Hell and Heaven",
+     "Geography",
+     "Proof"
+    ],
+    "a": "As a child, the speaker believed in Hell and Heaven. When he grew older than eleven, he realised that Geography does not show such places. So he decided that they could not be real. He now accepts only what can be proved, which shows rational thinking."
+   },
+   {
+    "q": "What does the speaker realise about adults?",
+    "points": [
+     "Not what they seem",
+     "Preach love",
+     "No loving action",
+     "Hypocrisy"
+    ],
+    "a": "The speaker realises that adults are not what they appear to be. They talk about love and advise others to be loving, but their own behaviour lacks love. This gap between words and actions is hypocrisy. It disappoints him and breaks his childhood trust in them."
+   },
+   {
+    "q": "What does the speaker discover about his own mind?",
+    "points": [
+     "His own mind",
+     "Free to use it",
+     "Own thoughts",
+     "Individuality"
+    ],
+    "a": "The speaker discovers that his mind truly belongs to him. He can use it in any way he likes and form ideas that are not borrowed from others. This independent thinking gives him an identity of his own, and it is a clear sign of growing up."
+   },
+   {
+    "q": "Where, according to the poet, has his childhood gone?",
+    "points": [
+     "Forgotten place",
+     "Infant's face",
+     "Pure innocence",
+     "Cannot return"
+    ],
+    "a": "The poet feels that his childhood has gone to a forgotten place, which is hidden in an infant's face. A baby is pure and never pretends, so real childhood survives there. The poet can see that innocence in a baby, but he can never get his own back."
+   },
+   {
+    "q": "What is involved in the process of growing up, according to the poem?",
+    "points": [
+     "Reason",
+     "Seeing hypocrisy",
+     "Independent mind",
+     "Loss of innocence"
+    ],
+    "a": "According to the poem, growing up involves three changes. A person starts to think with reason, notices that adults do not always practise what they preach, and forms independent opinions. These changes make him mature, but they also take away the innocence and simple trust of childhood."
+   },
+   {
+    "q": "What is the poet's feeling towards childhood?",
+    "points": [
+     "Precious",
+     "Nostalgia",
+     "Innocence and trust",
+     "Acceptance"
+    ],
+    "a": "The poet looks back at childhood with love and nostalgia. For him, it is a precious time of innocence, imagination and trust. He is sad that it has slipped away without his noticing. In the end, he calmly accepts that it lives only in little children."
+   },
+   {
+    "q": "Why does the poet repeat the same question in the poem?",
+    "points": [
+     "Refrain",
+     "Eager search",
+     "No single day",
+     "Links stanzas"
+    ],
+    "a": "The repeated question is a refrain. It shows how eagerly the poet is searching for the moment when his childhood ended. Each time, he suggests a new possibility but is never sure. The repetition also joins the stanzas and suggests that childhood fades slowly, not on one day."
+   },
+   {
+    "q": "Why does the question change from \"when\" to \"where\" in the last stanza?",
+    "points": [
+     "No fixed time",
+     "New search",
+     "Infant's face",
+     "Acceptance"
+    ],
+    "a": "The poet cannot find any one day on which his childhood ended. So he stops asking about time and asks about place instead. This leads him to an answer: childhood is hidden in an infant's face. The change shows his move from confusion to calm acceptance."
+   }
+  ]
+ },
+ "parts": [
+  {
+   "title": "Part 1: First look at the poem",
+   "qa": [
+    {
+     "q": "Who wrote the poem Childhood?",
+     "a": "Markus Natten. Learn this spelling for the exam."
+    },
+    {
+     "q": "In which book is it?",
+     "a": "Hornbill, the Class 11 English textbook."
+    },
+    {
+     "q": "Who is speaking in the poem?",
+     "a": "A person who has grown up a little and is looking back at his lost childhood."
+    },
+    {
+     "q": "What is the speaker trying to find out?",
+     "a": "The moment when his childhood ended, and where it went."
+    },
+    {
+     "q": "How many stanzas does the poem have?",
+     "a": "Four."
+    },
+    {
+     "q": "What is each stanza about, in one word?",
+     "a": "Stanza 1: reason. Stanza 2: hypocrisy. Stanza 3: individuality. Stanza 4: innocence."
+    },
+    {
+     "q": "How are the first three stanzas alike?",
+     "a": "Each one opens with the same question, suggests one possible moment, and closes with the same line."
+    },
+    {
+     "q": "How is the last stanza different?",
+     "a": "It asks \"where\" instead of \"when\", and it gives an answer."
+    },
+    {
+     "q": "What is the mood of the poem?",
+     "a": "Thoughtful and nostalgic, with a little sadness."
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Stanza 1, reason",
+   "qa": [
+    {
+     "q": "With what question does the stanza open?",
+     "a": "The speaker asks when his childhood went away."
+    },
+    {
+     "q": "Which age does the speaker mention?",
+     "a": "Eleven."
+    },
+    {
+     "q": "What does it mean that he \"ceased to be eleven\"?",
+     "a": "He turned twelve. He crossed the age of eleven."
+    },
+    {
+     "q": "Why is this age important?",
+     "a": "It is close to the teenage years, when a child begins to change into an adult."
+    },
+    {
+     "q": "Which two places could he not find?",
+     "a": "Hell and Heaven."
+    },
+    {
+     "q": "In which subject did he look for them?",
+     "a": "Geography."
+    },
+    {
+     "q": "What did he conclude from this?",
+     "a": "If they are not on any map, they cannot be real places."
+    },
+    {
+     "q": "Why do children usually believe in Hell and Heaven?",
+     "a": "Because elders tell them such stories, and children trust them without asking for proof."
+    },
+    {
+     "q": "What does this new way of thinking show?",
+     "a": "He has become rational. He now wants reason and proof, not only stories."
+    },
+    {
+     "q": "What does Geography stand for here?",
+     "a": "Facts, logic and real knowledge, against the world of imagination."
+    },
+    {
+     "q": "Which quality of childhood is lost in this stanza?",
+     "a": "Blind trust and the world of imagination."
+    },
+    {
+     "q": "Is the speaker sure that this was the day?",
+     "a": "No. He is only guessing, so he goes on to other possible moments."
+    }
+   ]
+  },
+  {
+   "title": "Part 3: Stanza 2, hypocrisy",
+   "qa": [
+    {
+     "q": "Whom does the speaker observe in this stanza?",
+     "a": "Adults."
+    },
+    {
+     "q": "What does he realise about them?",
+     "a": "They are not really what they appear to be."
+    },
+    {
+     "q": "What do adults talk and preach about?",
+     "a": "Love."
+    },
+    {
+     "q": "How do they actually behave?",
+     "a": "They do not act with love."
+    },
+    {
+     "q": "Which one word describes such behaviour?",
+     "a": "Hypocrisy: saying one thing and doing another."
+    },
+    {
+     "q": "What is the difference between talking and preaching?",
+     "a": "Talking is ordinary speech. Preaching is advising others about how they should behave."
+    },
+    {
+     "q": "Give an example of such hypocrisy from daily life.",
+     "a": "An adult tells children never to fight, but shouts at others at home."
+    },
+    {
+     "q": "How does a small child see adults?",
+     "a": "As perfect people who are always honest and right."
+    },
+    {
+     "q": "How does the speaker's view of adults change?",
+     "a": "He stops trusting them blindly and starts to judge them by their actions."
+    },
+    {
+     "q": "Why does this discovery end childhood?",
+     "a": "A child's trust is broken. Once he can see through people, he is no longer innocent."
+    },
+    {
+     "q": "What is the tone of this stanza?",
+     "a": "Disappointed and critical."
+    }
+   ]
+  },
+  {
+   "title": "Part 4: Stanza 3, individuality",
+   "qa": [
+    {
+     "q": "What does the speaker discover in this stanza?",
+     "a": "That his mind is really his own."
+    },
+    {
+     "q": "How can he use his mind now?",
+     "a": "In whichever way he chooses."
+    },
+    {
+     "q": "What kind of thoughts can he produce?",
+     "a": "His own thoughts, not the thoughts of other people."
+    },
+    {
+     "q": "Which one word is the theme of this stanza?",
+     "a": "Individuality: being a separate person with your own ideas."
+    },
+    {
+     "q": "How does a small child usually form opinions?",
+     "a": "By repeating what parents, teachers and elders say."
+    },
+    {
+     "q": "Why is independent thinking a sign of growing up?",
+     "a": "It means a person can judge, choose and decide without copying others."
+    },
+    {
+     "q": "Why does the speaker stress that the thoughts are his alone?",
+     "a": "To show how proud and strongly aware he is of having his own mind."
+    },
+    {
+     "q": "How is this stanza different in feeling from stanza 2?",
+     "a": "Stanza 2 is about disappointment in others. Stanza 3 is about a discovery inside himself, so it feels more positive."
+    },
+    {
+     "q": "What does he gain, and what does he lose?",
+     "a": "He gains freedom of thought, but loses the carefree dependence of childhood."
+    },
+    {
+     "q": "Is this kind of growing up good or bad?",
+     "a": "Both. Independent thinking is needed in life, but it ends the simple innocence of a child."
+    }
+   ]
+  },
+  {
+   "title": "Part 5: Stanza 4, innocence",
+   "qa": [
+    {
+     "q": "Which question word changes in the last stanza?",
+     "a": "\"When\" becomes \"where\"."
+    },
+    {
+     "q": "Why is this change important?",
+     "a": "He stops looking for the time when childhood ended, and asks where it can be found now."
+    },
+    {
+     "q": "Where has his childhood gone?",
+     "a": "To some forgotten place."
+    },
+    {
+     "q": "Where is that place hidden?",
+     "a": "In the face of an infant."
+    },
+    {
+     "q": "Why does he choose an infant's face?",
+     "a": "A baby is completely innocent. It does not lie, pretend or doubt."
+    },
+    {
+     "q": "Why is the place called \"forgotten\"?",
+     "a": "Adults cannot remember or return to the pure innocence of their first years."
+    },
+    {
+     "q": "What does the poem suggest about getting childhood back?",
+     "a": "We cannot live it again. We can only see it in little children."
+    },
+    {
+     "q": "What does the speaker admit at the end?",
+     "a": "That this is all he knows. He has no complete answer."
+    },
+    {
+     "q": "What does this ending show about him?",
+     "a": "He is honest and humble. He accepts that growing up is partly a mystery."
+    },
+    {
+     "q": "What feeling does the last stanza leave?",
+     "a": "A gentle sadness, mixed with peace and acceptance."
+    }
+   ]
+  },
+  {
+   "title": "Part 6: Poetic devices and form",
+   "qa": [
+    {
+     "q": "What is a refrain?",
+     "a": "A line that is repeated again and again in a poem."
+    },
+    {
+     "q": "Which refrains does this poem have?",
+     "a": "The opening question about when his childhood went, and the closing line of stanzas 1 to 3."
+    },
+    {
+     "q": "What is the effect of the refrain?",
+     "a": "It shows how strongly the speaker is searching for an answer, and it joins the stanzas together."
+    },
+    {
+     "q": "Which device is in \"Hell and Heaven\"?",
+     "a": "Antithesis: two opposite ideas are placed together."
+    },
+    {
+     "q": "Do \"Hell\" and \"Heaven\" show another device too?",
+     "a": "Yes, alliteration: both words begin with the sound \"h\"."
+    },
+    {
+     "q": "Which word is repeated in stanza 2, and why?",
+     "a": "\"Love\". The repetition shows that adults say it often but do not practise it."
+    },
+    {
+     "q": "Which device is in \"mind\" and \"mine\"?",
+     "a": "Alliteration: the sound \"m\" is repeated."
+    },
+    {
+     "q": "How is childhood personified?",
+     "a": "It \"goes\" to a place and is \"hidden\" there, as if it were a living person."
+    },
+    {
+     "q": "Is the opening question a real question or a rhetorical one?",
+     "a": "It is mostly rhetorical. He is asking himself, not expecting a reply from us."
+    },
+    {
+     "q": "What is the rhyme scheme of the last stanza?",
+     "a": "ABBA: go, place, face, know."
+    },
+    {
+     "q": "What is the rhyme scheme of stanza 1?",
+     "a": "ABBCCD: go, eleven, Heaven, Geography, be, day."
+    },
+    {
+     "q": "What kind of language does the poet use?",
+     "a": "Simple, everyday words, like a person thinking aloud."
+    }
+   ]
+  },
+  {
+   "title": "Part 7: Extract practice (open your Hornbill at the poem)",
+   "qa": [
+    {
+     "q": "Extract from stanza 1: what is the speaker trying to recall?",
+     "a": "The exact time when he lost his childhood."
+    },
+    {
+     "q": "Extract from stanza 1: find a word that means \"stopped\".",
+     "a": "Ceased."
+    },
+    {
+     "q": "Extract from stanza 1: why could Hell and Heaven \"not be\"?",
+     "a": "He could not find them in Geography, so he decided that they do not exist."
+    },
+    {
+     "q": "Extract from stanza 1: name the poetic device in the pair of places.",
+     "a": "Antithesis, because Hell and Heaven are opposites."
+    },
+    {
+     "q": "Extract from stanza 2: who are \"they\"?",
+     "a": "The adults."
+    },
+    {
+     "q": "Extract from stanza 2: find a word that means \"gave moral advice\".",
+     "a": "Preached."
+    },
+    {
+     "q": "Extract from stanza 2: what is the gap between their words and actions?",
+     "a": "They speak of love, but do not behave lovingly."
+    },
+    {
+     "q": "Extract from stanza 2: how does the speaker feel here?",
+     "a": "Disappointed and let down, because the adults he trusted are not honest."
+    },
+    {
+     "q": "Extract from stanza 3: what has the speaker found?",
+     "a": "That his mind belongs to him, and he can think for himself."
+    },
+    {
+     "q": "Extract from stanza 3: find a word that means \"creating\".",
+     "a": "Producing."
+    },
+    {
+     "q": "Extract from stanza 3: which quality of a grown-up is shown?",
+     "a": "Individuality, or independent thinking."
+    },
+    {
+     "q": "Extract from stanza 3: whose thoughts did he have earlier?",
+     "a": "Those of other people, such as his elders."
+    },
+    {
+     "q": "Extract from stanza 4: find a word that means \"a very young baby\".",
+     "a": "Infant."
+    },
+    {
+     "q": "Extract from stanza 4: what does the infant's face stand for?",
+     "a": "Pure innocence, the true sign of childhood."
+    },
+    {
+     "q": "Extract from stanza 4: which words rhyme?",
+     "a": "\"Place\" with \"face\", and \"go\" with \"know\"."
+    },
+    {
+     "q": "Extract from stanza 4: what is the tone of the final line?",
+     "a": "Humble and accepting. He admits that he knows nothing more."
+    }
+   ]
+  },
+  {
+   "title": "Part 8: Textbook questions (Think it out)",
+   "qa": [
+    {
+     "q": "Which stanza talks of individuality?",
+     "a": "Stanza 3, where he finds that his mind and thoughts are his own."
+    },
+    {
+     "q": "Which stanza talks of rationalism?",
+     "a": "Stanza 1, where he rejects Hell and Heaven because Geography does not show them."
+    },
+    {
+     "q": "Which stanza talks of hypocrisy?",
+     "a": "Stanza 2, where adults preach love but do not act with love."
+    },
+    {
+     "q": "According to the poem, what is involved in the process of growing up?",
+     "a": "Thinking with reason, seeing the hypocrisy of adults, and forming your own independent thoughts. With these gains, innocence is lost."
+    },
+    {
+     "q": "What is the poet's feeling towards childhood?",
+     "a": "He sees it as a precious time of innocence and trust. He misses it, and knows that it cannot come back."
+    },
+    {
+     "q": "Which lines do you find most poetic, and why?",
+     "a": "A good choice is the part of stanza 4 where childhood is hidden in an infant's face. It gives a beautiful picture and shows innocence without explaining it. You may choose other lines, but always give a reason."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who is the poet of Childhood?",
+   "options": [
+    "Markus Natten",
+    "Walt Whitman",
+    "Ted Hughes",
+    "Shirley Toulson"
+   ],
+   "answer": 0,
+   "explain": "The other three poets are also in Hornbill, so do not mix them up."
+  },
+  {
+   "q": "Which stanza shows rationalism?",
+   "options": [
+    "The second stanza",
+    "The third stanza",
+    "The first stanza",
+    "The fourth stanza"
+   ],
+   "answer": 2,
+   "explain": "He uses reason to reject Hell and Heaven."
+  },
+  {
+   "q": "Which stanza shows hypocrisy?",
+   "options": [
+    "The first stanza",
+    "The second stanza",
+    "The third stanza",
+    "The fourth stanza"
+   ],
+   "answer": 1,
+   "explain": "Adults speak of love but do not act with love."
+  },
+  {
+   "q": "Which stanza shows individuality?",
+   "options": [
+    "The third stanza",
+    "The first stanza",
+    "The second stanza",
+    "The fourth stanza"
+   ],
+   "answer": 0,
+   "explain": "He finds that his mind and thoughts are his own."
+  },
+  {
+   "q": "Why does the speaker stop believing in Hell and Heaven?",
+   "options": [
+    "His teacher tells him to",
+    "He reads a story about them",
+    "His friends laugh at him",
+    "He cannot find them in Geography"
+   ],
+   "answer": 3,
+   "explain": "What is not on a map cannot be a real place, he reasons."
+  },
+  {
+   "q": "What does \"ceased to be eleven\" mean?",
+   "options": [
+    "He was born at eleven",
+    "He became older than eleven",
+    "He wished to be eleven",
+    "He forgot his age"
+   ],
+   "answer": 1,
+   "explain": "Ceased means stopped, so he had turned twelve."
+  },
+  {
+   "q": "What do the adults in the poem preach?",
+   "options": [
+    "Honesty",
+    "Courage",
+    "Love",
+    "Discipline"
+   ],
+   "answer": 2,
+   "explain": "They preach love, but their actions are not loving."
+  },
+  {
+   "q": "How does the speaker feel about adults in stanza 2?",
+   "options": [
+    "Disappointed",
+    "Proud",
+    "Jealous",
+    "Amused"
+   ],
+   "answer": 0,
+   "explain": "They are not what they seemed to be."
+  },
+  {
+   "q": "What does he find out about his thoughts?",
+   "options": [
+    "They come from books",
+    "They are his own",
+    "They are the same as his father's",
+    "They are foolish"
+   ],
+   "answer": 1,
+   "explain": "This discovery is called individuality."
+  },
+  {
+   "q": "Where is childhood hidden now?",
+   "options": [
+    "In an old photograph",
+    "In a school",
+    "In a dream",
+    "In an infant's face"
+   ],
+   "answer": 3,
+   "explain": "A baby's face shows pure innocence."
+  },
+  {
+   "q": "Which question word is new in the last stanza?",
+   "options": [
+    "Why",
+    "Where",
+    "Who",
+    "How"
+   ],
+   "answer": 1,
+   "explain": "The first three stanzas ask \"when\"."
+  },
+  {
+   "q": "Which device is used in \"Hell and Heaven\"?",
+   "options": [
+    "Simile",
+    "Onomatopoeia",
+    "Antithesis",
+    "Refrain"
+   ],
+   "answer": 2,
+   "explain": "Two opposites are placed together."
+  },
+  {
+   "q": "What is the rhyme scheme of the last stanza?",
+   "options": [
+    "ABBA",
+    "AABB",
+    "ABAB",
+    "ABCB"
+   ],
+   "answer": 0,
+   "explain": "Go, place, face, know."
+  },
+  {
+   "q": "What does the infant stand for?",
+   "options": [
+    "Weakness",
+    "Innocence",
+    "Sleep",
+    "Old age"
+   ],
+   "answer": 1,
+   "explain": "A baby never pretends, so it is a symbol of innocence."
+  },
+  {
+   "q": "What is the poem mainly about?",
+   "options": [
+    "A lost toy",
+    "A geography lesson",
+    "Loss of innocence in growing up",
+    "A fight with parents"
+   ],
+   "answer": 2,
+   "explain": "The speaker gains maturity but loses his childhood innocence."
+  }
+ ],
+ "long": [
+  {
+   "q": "Growing up brings both gains and losses. Discuss with reference to the poem Childhood.",
+   "points": [
+    "Reason",
+    "Understanding people",
+    "Independent mind",
+    "Loss of innocence"
+   ],
+   "a": "In the poem Childhood, Markus Natten shows that growing up gives us something and also takes something away. The first gain is reason. The speaker stops believing in Hell and Heaven because Geography does not show them. The second gain is a better understanding of people. He sees that adults speak of love but do not always act with love. The third gain is an independent mind, which can produce its own thoughts.\n\nHowever, every gain has a cost. When he begins to reason, he loses the magic world of stories. When he understands adults, he loses his trust in them. When he thinks for himself, he loses the carefree life of a child. Finally, he finds that his innocence is left only in an infant's face. Thus, maturity is necessary, but the price we pay for it is our innocence."
+  },
+  {
+   "q": "Trace the stages through which the speaker loses his childhood.",
+   "points": [
+    "Crossing eleven",
+    "Hell and Heaven",
+    "Hypocrisy of adults",
+    "Own mind",
+    "Infant's face"
+   ],
+   "a": "The speaker looks back and tries to find the moment when his childhood ended. First, he thinks of the time when he crossed the age of eleven and began to use reason. He could not find Hell and Heaven in Geography, so he stopped believing in them.\n\nNext, he remembers when he understood adults. They talked and preached about love, but their actions were not loving. This hypocrisy broke his trust.\n\nThen he recalls discovering his own mind. He could use it as he wished and form thoughts that were not borrowed from others. This gave him individuality.\n\nYet he is not sure that any of these was the exact day. In the end, he asks where his childhood went, and finds it hidden in an infant's face. The poem therefore suggests that childhood fades slowly, step by step, and not in a single day."
+  },
+  {
+   "q": "How does the poem expose the hypocrisy of adults? Is it relevant today?",
+   "points": [
+    "Not what they seem",
+    "Preach love",
+    "Broken trust",
+    "Examples today"
+   ],
+   "a": "In the second stanza, the speaker discovers that adults are not what they seem to be. They talk about love and even preach it to others, but they do not behave lovingly. The poet repeats the word \"love\" to show how easily it is spoken and how rarely it is practised. For a child, who believes that elders are perfect, this is a painful discovery. It breaks his trust and pushes him out of childhood.\n\nThe idea is very relevant today. Many people advise children to be honest, patient and kind, but they lie, shout or quarrel in front of them. Some write kind messages online and are rude at home. Children learn more from actions than from speeches. So the poem quietly asks adults to practise what they preach, because their behaviour shapes the trust and values of the young."
+  },
+  {
+   "q": "Explain the central idea of the poem Childhood.",
+   "points": [
+    "Search for childhood",
+    "Three changes",
+    "Loss of innocence",
+    "Infant's face"
+   ],
+   "a": "The central idea of Childhood is the loss of innocence in the process of growing up. The speaker keeps asking when his childhood went away, and he thinks of three possible moments. The first is when he began to reason and stopped believing in Hell and Heaven. The second is when he saw that adults preach love but do not practise it. The third is when he found that his mind was his own and could form independent thoughts.\n\nThese three moments stand for rationalism, awareness of hypocrisy, and individuality. All of them are signs of maturity, but each one takes him further from the simple trust of a child.\n\nIn the last stanza, he realises that childhood is hidden in an infant's face. It cannot be brought back. We can only see it in little children, so it should be valued and protected."
+  },
+  {
+   "q": "Is independent thinking the real sign of growing up? Give your view with reference to the poem.",
+   "points": [
+    "Own mind",
+    "Not copied thoughts",
+    "Reason and judgement",
+    "Responsibility"
+   ],
+   "a": "Yes, I think independent thinking is the most important sign of growing up. Age alone does not make a person mature. In the poem, the speaker first remembers crossing the age of eleven, but he does not stop there. He goes on to the time when he found that his mind was really his own. He could now produce thoughts that were not borrowed from other people.\n\nThe other changes in the poem also depend on this ability. He rejects Hell and Heaven because he uses his own reason. He notices the hypocrisy of adults because he judges them by their actions.\n\nHowever, independent thinking must come with responsibility. Having our own opinion does not mean ignoring the advice of others or hurting them. A truly mature person thinks freely, listens carefully and still keeps some of the honesty and kindness of a child."
+  },
+  {
+   "q": "Comment on the poetic devices and the language of the poem Childhood.",
+   "points": [
+    "Refrain",
+    "Antithesis",
+    "Repetition",
+    "Personification",
+    "Simple language"
+   ],
+   "a": "Markus Natten uses simple language, but he adds several poetic devices to make the poem effective. The most important is the refrain. The same question opens the first three stanzas, and the same line closes them. This shows how eagerly the speaker is searching for an answer.\n\nThere is antithesis in the pair Hell and Heaven, which stands for the beliefs of a child. The word \"love\" is repeated to expose the hypocrisy of adults. The words \"mind\" and \"mine\" show alliteration and stress his individuality. Childhood is personified, as if it has gone away and is hiding somewhere.\n\nThe last stanza has a beautiful image, an infant's face, which is a symbol of innocence. The questions sound like a person thinking aloud. As a result, the poem feels honest and personal, and every reader can remember his or her own childhood."
+  }
+ ],
+ "words": [
+  {
+   "w": "Ceased",
+   "m": "Stopped"
+  },
+  {
+   "w": "Realised",
+   "m": "Came to understand"
+  },
+  {
+   "w": "Geography",
+   "m": "The study of the Earth, its places and maps"
+  },
+  {
+   "w": "Preached",
+   "m": "Gave moral advice to others"
+  },
+  {
+   "w": "Lovingly",
+   "m": "In a caring way"
+  },
+  {
+   "w": "Whichever",
+   "m": "Any one that"
+  },
+  {
+   "w": "Producing",
+   "m": "Creating, making"
+  },
+  {
+   "w": "Infant",
+   "m": "A very young baby"
+  },
+  {
+   "w": "Forgotten",
+   "m": "No longer remembered"
+  },
+  {
+   "w": "Hidden",
+   "m": "Kept out of sight"
+  },
+  {
+   "w": "Rationalism",
+   "m": "Believing in reason and proof"
+  },
+  {
+   "w": "Hypocrisy",
+   "m": "Saying one thing but doing another"
+  },
+  {
+   "w": "Individuality",
+   "m": "Being a separate person with your own ideas"
+  },
+  {
+   "w": "Innocence",
+   "m": "Purity, not knowing evil or deceit"
+  },
+  {
+   "w": "Nostalgia",
+   "m": "Sad and loving memory of the past"
+  },
+  {
+   "w": "Refrain",
+   "m": "A line repeated in a poem"
+  },
+  {
+   "w": "Antithesis",
+   "m": "Two opposite ideas placed together"
+  },
+  {
+   "w": "Maturity",
+   "m": "The state of being fully grown in mind"
+  }
+ ]
+}

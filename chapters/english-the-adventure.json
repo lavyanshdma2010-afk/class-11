@@ -1,0 +1,655 @@
+{
+ "id": "english-the-adventure",
+ "subject": "english",
+ "book": "Hornbill",
+ "title": "The Adventure",
+ "by": "Jayant Narlikar",
+ "added": "2026-12-21",
+ "summary": "A history professor finds himself in a different India, where the Marathas won the Battle of Panipat.",
+ "parts": [
+  {
+   "title": "Part 1: The train journey",
+   "qa": [
+    {
+     "q": "In which train was Professor Gaitonde travelling, and on which route?",
+     "a": "The Jijamata Express, from Pune to Bombay."
+    },
+    {
+     "q": "Which train was it faster than?",
+     "a": "The Deccan Queen."
+    },
+    {
+     "q": "What was missing outside Pune?",
+     "a": "Industrial townships."
+    },
+    {
+     "q": "What was the first stop, and how long did it take to reach?",
+     "a": "Lonavala, in 40 minutes."
+    },
+    {
+     "q": "At which station did the train stop briefly, and which one did it rush through?",
+     "a": "It stopped briefly at Karjat and rushed through Kalyan."
+    },
+    {
+     "q": "What was Gaitonde's profession?",
+     "a": "He was a professor of history."
+    },
+    {
+     "q": "What was his plan in Bombay, and why?",
+     "a": "To read history books in a big library and find out how the present situation had come about."
+    },
+    {
+     "q": "Whom did he want to talk to after returning to Pune?",
+     "a": "Rajendra Deshpande."
+    },
+    {
+     "q": "What doubt did he have about this person?",
+     "a": "Whether Rajendra even existed in this world."
+    },
+    {
+     "q": "Where did the train stop after the long tunnel?",
+     "a": "At Sarhad, a small station."
+    },
+    {
+     "q": "Who checked the permits there?",
+     "a": "An Anglo-Indian in uniform."
+    },
+    {
+     "q": "Where does the British Raj begin, and who says so?",
+     "a": "At Sarhad. Khan Sahib says so."
+    },
+    {
+     "q": "Where was Khan Sahib going, and by which train?",
+     "a": "To Peshawar, by the Frontier Mail from Bombay Central that night."
+    },
+    {
+     "q": "Which cities would he pass, and when would he arrive?",
+     "a": "Delhi and Lahore. He would arrive the day after tomorrow."
+    },
+    {
+     "q": "Why did Gaitonde listen carefully to Khan Sahib?",
+     "a": "To learn about life in this different India."
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Arriving in Bombay",
+   "qa": [
+    {
+     "q": "What did GBMR on the carriages stand for?",
+     "a": "Greater Bombay Metropolitan Railway."
+    },
+    {
+     "q": "What was painted on each carriage, and why did it matter?",
+     "a": "A tiny Union Jack, a reminder that they were in British territory."
+    },
+    {
+     "q": "At which station did the journey end?",
+     "a": "Victoria Terminus."
+    },
+    {
+     "q": "How did the station look, and who worked there?",
+     "a": "Neat and clean. The staff were mostly Anglo-Indians and Parsees, with a few British officers."
+    },
+    {
+     "q": "Which building stood outside the station?",
+     "a": "East India House, headquarters of the East India Company."
+    },
+    {
+     "q": "Why did this building shock Gaitonde?",
+     "a": "In the history he knew, the Company had been wound up after the events of 1857."
+    },
+    {
+     "q": "What did he conclude from it?",
+     "a": "History had taken a different turn, perhaps before 1857."
+    },
+    {
+     "q": "Which shops and banks did he see on Hornby Road?",
+     "a": "Boots and Woolworths, and the banks Lloyds and Barclays."
+    },
+    {
+     "q": "What did the street remind him of, and which shop was missing?",
+     "a": "A high street in an English town. Handloom House was missing."
+    },
+    {
+     "q": "Which office did he enter, and on which street?",
+     "a": "The Forbes building on Home Street."
+    },
+    {
+     "q": "Whom did he ask for, and how were they related?",
+     "a": "Vinay Gaitonde, his son."
+    },
+    {
+     "q": "How did the receptionist search, and what was the result?",
+     "a": "She checked the telephone list, the staff list and the directory of all branches, but found no such person."
+    },
+    {
+     "q": "Why was this a blow to Gaitonde?",
+     "a": "It suggested that his son might not exist in this world."
+    }
+   ]
+  },
+  {
+   "title": "Part 3: The library and the changed history",
+   "qa": [
+    {
+     "q": "Which library did he visit, and in which building was it?",
+     "a": "The library of the Asiatic Society, in the Town Hall."
+    },
+    {
+     "q": "How many volumes of history did he ask for, and who had written them?",
+     "a": "Five. He had written them himself."
+    },
+    {
+     "q": "What period did each of the first four volumes cover?",
+     "a": "Volume 1 up to Ashoka, volume 2 up to Samudragupta, volume 3 up to Mohammad Ghori, and volume 4 up to the death of Aurangzeb."
+    },
+    {
+     "q": "In which volume did history change, and how did he find the point?",
+     "a": "In volume 5. He read it from both ends until he reached the point where it changed."
+    },
+    {
+     "q": "Which battle was the turning point, and who won it here?",
+     "a": "The Battle of Panipat. The Marathas won."
+    },
+    {
+     "q": "What happened to Abdali, and who led the Maratha army?",
+     "a": "He was defeated and chased back to Kabul. Sadashivrao Bhau and his nephew Vishwasrao led the army."
+    },
+    {
+     "q": "Did the book describe the battle in detail?",
+     "a": "No. It mainly discussed the effects of the battle."
+    },
+    {
+     "q": "What was strange about the style of the book?",
+     "a": "It was his own style, yet he was reading it for the first time."
+    },
+    {
+     "q": "What two things did the victory give the Marathas?",
+     "a": "Higher morale and supremacy in northern India."
+    },
+    {
+     "q": "How did the East India Company react?",
+     "a": "It put off its plan to expand."
+    },
+    {
+     "q": "When did Vishwasrao succeed his father?",
+     "a": "In 1780."
+    },
+    {
+     "q": "Who was the troublemaker, and what happened to him?",
+     "a": "Dadasaheb. He was pushed aside and finally retired from politics."
+    },
+    {
+     "q": "Who was Vishwasrao's brother, and what did the two achieve?",
+     "a": "Madhavrao. Together they spread Maratha influence across India."
+    },
+    {
+     "q": "To which places was the Company's influence reduced?",
+     "a": "Small pockets near Bombay, Calcutta and Madras."
+    },
+    {
+     "q": "Why did the Peshwas keep the Mughal rule alive in Delhi?",
+     "a": "For political reasons, as a puppet regime."
+    },
+    {
+     "q": "What did the Peshwas set up in the nineteenth century?",
+     "a": "Their own centres for science and technology."
+    },
+    {
+     "q": "How did the Company try to use this, and what did the Peshwas do?",
+     "a": "It offered aid and experts to gain influence. The Peshwas accepted them only to make their centres self-sufficient."
+    },
+    {
+     "q": "What change came to India in the twentieth century?",
+     "a": "It moved towards democracy, and elected bodies replaced the Peshwas."
+    },
+    {
+     "q": "What role did the Sultan in Delhi have?",
+     "a": "He was a figurehead who approved the decisions of the central parliament."
+    },
+    {
+     "q": "Why did Gaitonde begin to admire this India?",
+     "a": "It had never been enslaved, and had learnt self-respect and to stand on its own feet."
+    },
+    {
+     "q": "Why were the British still in Bombay, and until when?",
+     "a": "India let them stay for commercial reasons. Under a treaty of 1908, the lease would end in 2001."
+    },
+    {
+     "q": "What question remained unanswered for him?",
+     "a": "How the Marathas had won the battle."
+    },
+    {
+     "q": "Which book gave him a clue, and why did he not usually trust such books?",
+     "a": "Bhausahebanchi Bakhar. Bakhars were entertaining but rarely reliable."
+    },
+    {
+     "q": "What did it say about Vishwasrao?",
+     "a": "A shot brushed past his ear, and he narrowly escaped death."
+    },
+    {
+     "q": "When did the library close, and when would it open again?",
+     "a": "It closed at eight in the evening and opened at eight in the morning."
+    },
+    {
+     "q": "What did he put in each pocket?",
+     "a": "His notes went into the right pocket, and he absent-mindedly put the Bakhar into the left."
+    }
+   ]
+  },
+  {
+   "title": "Part 4: Azad Maidan",
+   "qa": [
+    {
+     "q": "Where did he stay, and what did he do after dinner?",
+     "a": "In a guest house. After a simple meal he walked towards Azad Maidan."
+    },
+    {
+     "q": "What was happening at Azad Maidan?",
+     "a": "A public lecture in a pandal."
+    },
+    {
+     "q": "What unusual thing did he notice on the platform?",
+     "a": "The presidential chair was empty."
+    },
+    {
+     "q": "What did he do, and what comparison describes it?",
+     "a": "He went and sat in it, drawn like a piece of iron to a magnet."
+    },
+    {
+     "q": "How did the speaker and the audience react?",
+     "a": "The speaker stopped in the middle of a sentence, and the audience shouted at him to leave the chair."
+    },
+    {
+     "q": "Why did the audience say there was no chairperson?",
+     "a": "This lecture series had none. The chair was only symbolic."
+    },
+    {
+     "q": "To which play did he compare a lecture without a chairperson?",
+     "a": "Shakespeare's Hamlet, without the Prince of Denmark."
+    },
+    {
+     "q": "What were the people tired of, and what did they want?",
+     "a": "They were tired of opening remarks, votes of thanks and long speeches from the chair. They wanted only the speaker."
+    },
+    {
+     "q": "How much experience did he have of such meetings?",
+     "a": "He had spoken at 999 meetings."
+    },
+    {
+     "q": "What did the crowd throw at him?",
+     "a": "Tomatoes, eggs and other objects."
+    },
+    {
+     "q": "How did the scene end?",
+     "a": "The crowd climbed onto the stage to throw him out, and he disappeared."
+    }
+   ]
+  },
+  {
+   "title": "Part 5: Rajendra's explanation",
+   "qa": [
+    {
+     "q": "Where and when was he found, and how long had he been missing?",
+     "a": "At Azad Maidan the next morning. He had been away for two days."
+    },
+    {
+     "q": "What happened just before the adventure, and what was he thinking about?",
+     "a": "He collided with a truck while thinking about catastrophe theory and its implications for history."
+    },
+    {
+     "q": "What proof did he show Rajendra?",
+     "a": "A page torn from the Bakhar."
+    },
+    {
+     "q": "What had happened to the rest of the book?",
+     "a": "It was lost in the struggle at Azad Maidan."
+    },
+    {
+     "q": "How did the torn page differ from the history book he owned?",
+     "a": "On the torn page the bullet missed Vishwasrao. In his own copy it hit him."
+    },
+    {
+     "q": "How did Rajendra's opinion change after reading the page?",
+     "a": "He had thought the story was a fantasy. Now he saw that facts can be stranger than fantasies."
+    },
+    {
+     "q": "Which two scientific theories did he use?",
+     "a": "Catastrophe theory and the lack of determinism in quantum theory."
+    },
+    {
+     "q": "What decides a battle like Panipat, besides the size of the armies?",
+     "a": "Leadership and the morale of the troops."
+    },
+    {
+     "q": "In our history, why did the Marathas lose?",
+     "a": "Vishwasrao was killed and Bhausaheb disappeared, so the troops lost morale and were defeated."
+    },
+    {
+     "q": "How does catastrophe theory explain the two histories?",
+     "a": "A tiny change at a critical moment, a bullet hitting or missing, led to completely different results."
+    },
+    {
+     "q": "What objection did Gaitonde raise?",
+     "a": "That what might have happened is only speculation, because our world has one history."
+    },
+    {
+     "q": "What does the electron example show?",
+     "a": "We cannot say exactly where a fired electron will be. We can only give the odds of finding it in each place."
+    },
+    {
+     "q": "What is this lack of certainty called?",
+     "a": "Lack of determinism in quantum theory."
+    },
+    {
+     "q": "What is the idea of many worlds?",
+     "a": "Every possible result may exist in a world of its own, though an observer sees only one."
+    },
+    {
+     "q": "What happens when an electron jumps between energy states?",
+     "a": "It gives out or absorbs radiation as it moves from one state to another."
+    },
+    {
+     "q": "How did Rajendra use this to explain the adventure?",
+     "a": "In the same way, Gaitonde made a transition from one world to another and back."
+    },
+    {
+     "q": "Did Gaitonde travel to the past or the future?",
+     "a": "Neither. He stayed in the present but experienced a different world."
+    },
+    {
+     "q": "What triggered his transition?",
+     "a": "Rajendra guessed it was his thoughts about catastrophe theory and Panipat at the moment of the collision."
+    },
+    {
+     "q": "What was to be the subject of his thousandth presidential address?",
+     "a": "What course history would have taken if the Marathas had won at Panipat."
+    },
+    {
+     "q": "What did he tell the organisers of the Panipat seminar, and why?",
+     "a": "He sent his regrets, because he had decided never to preside over a meeting again."
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "Blow-by-blow account",
+   "m": "A description that gives every detail in order"
+  },
+  {
+   "w": "Morale booster",
+   "m": "Something that makes people feel more confident"
+  },
+  {
+   "w": "Relegated to",
+   "m": "Pushed down to a less important position"
+  },
+  {
+   "w": "Political acumen",
+   "m": "The skill to make clever political decisions"
+  },
+  {
+   "w": "De facto",
+   "m": "Existing in fact, whether or not it is official"
+  },
+  {
+   "w": "Astute",
+   "m": "Clever and quick to see how to gain an advantage"
+  },
+  {
+   "w": "Doctored accounts",
+   "m": "Reports changed to deceive people"
+  },
+  {
+   "w": "Gave vent to",
+   "m": "Expressed a strong feeling freely"
+  },
+  {
+   "w": "Rout",
+   "m": "A complete defeat"
+  },
+  {
+   "w": "Figurehead",
+   "m": "A leader in name only, without real power"
+  }
+ ],
+ "long": [
+  {
+   "q": "How was the Bombay that Gaitonde saw different from the one he knew?",
+   "points": [
+    "British rule still in force",
+    "East India House",
+    "English shops and banks",
+    "No trace of his son"
+   ],
+   "a": "The Bombay that Gaitonde saw was still under British rule. Suburban trains carried a tiny Union Jack, and British officers worked at Victoria Terminus. Outside the station stood the headquarters of the East India Company, which he believed had been wound up after 1857. Hornby Road looked like an English high street, with Boots, Woolworths, Lloyds and Barclays, while Handloom House was missing. Even his son, Vinay, was unknown at the Forbes building. All this showed him that history had taken a different course."
+  },
+  {
+   "q": "How did the Battle of Panipat change Indian history in the story?",
+   "points": [
+    "Maratha victory",
+    "Higher morale and power",
+    "The Company held back",
+    "Science centres and democracy"
+   ],
+   "a": "In the story, the Marathas won the Battle of Panipat and chased Abdali back to Kabul. The victory raised their morale and made them supreme in northern India, so the East India Company put off its plans to expand. Vishwasrao and Madhavrao then spread Maratha influence across the country. The Peshwas set up their own centres for science and technology, and later India moved to democracy. As a result, India was never enslaved, and the British kept only Bombay on a lease until 2001."
+  },
+  {
+   "q": "Describe what happened to Gaitonde at Azad Maidan.",
+   "points": [
+    "The empty chair",
+    "His urge to preside",
+    "The angry audience",
+    "His disappearance"
+   ],
+   "a": "While walking to Azad Maidan, Gaitonde saw a lecture going on with the presidential chair empty. Drawn to it like iron to a magnet, he sat down. The audience told him to leave, because the lecture series had no chairperson. He argued that a lecture without one was like Hamlet without the Prince of Denmark. The people wanted only to hear the speaker, but he kept talking. They threw tomatoes and eggs at him, then climbed onto the stage to remove him. In the struggle he disappeared."
+  },
+  {
+   "q": "How does Rajendra explain the adventure scientifically?",
+   "points": [
+    "Catastrophe theory",
+    "The bullet and Vishwasrao",
+    "The electron and many worlds",
+    "The trigger"
+   ],
+   "a": "Rajendra uses two theories. According to catastrophe theory, a small change at a critical moment can produce a completely different result. At Panipat, that change was whether the bullet hit or missed Vishwasrao. Quantum theory shows that we cannot predict exactly where an electron will be, so many worlds may exist, each with a different result. Gaitonde made a transition from our world to one where the Marathas had won. Rajendra guessed that the trigger was his thinking about Panipat and catastrophe theory when the truck hit him."
+  },
+  {
+   "q": "Why is the torn page important in the story?",
+   "points": [
+    "Material proof",
+    "The bullet missed Vishwasrao",
+    "Rajendra's changed attitude"
+   ],
+   "a": "The torn page is the only material proof of Gaitonde's experience. It came from the Bakhar that he had absent-mindedly put in his pocket at the library. The page says that the bullet missed Vishwasrao, while the copy in our world says that it hit him. Until he read it, Rajendra thought the whole story was a fantasy. The page made him serious and led him to look for a scientific explanation. It therefore links the two worlds and makes the adventure believable."
+  },
+  {
+   "q": "Write a character sketch of Professor Gaitonde.",
+   "points": [
+    "Scholarly and curious",
+    "Methodical",
+    "Absent-minded",
+    "Fond of presiding"
+   ],
+   "a": "Professor Gaitonde is a respected historian who has written a five-volume history of India. He is curious and methodical. When he finds himself in a strange world, he does not panic but goes to a library to find where history changed. He is also absent-minded, as he walks away with a library book in his pocket. He is proud of his experience and loves presiding over meetings, which gets him into trouble at Azad Maidan. In the end he learns from this and decides never to preside again."
+  },
+  {
+   "q": "What does the story suggest about reality?",
+   "points": [
+    "More than we can see",
+    "Small events, large results",
+    "Many possible worlds"
+   ],
+   "a": "The story suggests that reality may be more than what we directly experience. We usually believe that our world has only one history. Rajendra argues that every possible result may exist in a world of its own, although we can see only one of them. The story also shows how a small event, such as a bullet missing a man, can change the future of a whole country. By mixing history with science, Narlikar makes us ask whether the world we know is the only one."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "The Jijamata Express ran between which two cities?",
+   "options": [
+    "Pune and Bombay",
+    "Delhi and Lahore",
+    "Pune and Delhi",
+    "Bombay and Madras"
+   ],
+   "answer": 0,
+   "explain": "It ran on the Pune to Bombay route and was faster than the Deccan Queen."
+  },
+  {
+   "q": "At which station did the British Raj begin?",
+   "options": [
+    "Karjat",
+    "Sarhad",
+    "Lonavala",
+    "Kalyan"
+   ],
+   "answer": 1,
+   "explain": "Permits were checked at Sarhad, and Khan Sahib said that the Raj began there."
+  },
+  {
+   "q": "Where was Khan Sahib travelling to?",
+   "options": [
+    "Kabul",
+    "Calcutta",
+    "Peshawar",
+    "Lahore"
+   ],
+   "answer": 2,
+   "explain": "He was going to Peshawar through Delhi and Lahore."
+  },
+  {
+   "q": "What stood outside Victoria Terminus?",
+   "options": [
+    "The Town Hall",
+    "East India House",
+    "Handloom House",
+    "Forbes building"
+   ],
+   "answer": 1,
+   "explain": "It was the headquarters of the East India Company, which shocked him."
+  },
+  {
+   "q": "Whom did Gaitonde ask for at the Forbes building?",
+   "options": [
+    "Rajendra Deshpande",
+    "Khan Sahib",
+    "Vinay Gaitonde",
+    "Madhavrao"
+   ],
+   "answer": 2,
+   "explain": "Vinay was his son, but nobody there knew him."
+  },
+  {
+   "q": "Volume 4 of the history ended with the death of…",
+   "options": [
+    "Ashoka",
+    "Samudragupta",
+    "Mohammad Ghori",
+    "Aurangzeb"
+   ],
+   "answer": 3,
+   "explain": "Volume 5 began after Aurangzeb's death, and that is where history changed."
+  },
+  {
+   "q": "In the other world, who won the Battle of Panipat?",
+   "options": [
+    "Abdali",
+    "The Marathas",
+    "The British",
+    "The Mughals"
+   ],
+   "answer": 1,
+   "explain": "The Marathas won and chased Abdali back to Kabul."
+  },
+  {
+   "q": "When did Vishwasrao succeed his father?",
+   "options": [
+    "1761",
+    "1780",
+    "1857",
+    "1908"
+   ],
+   "answer": 1,
+   "explain": "He succeeded his father in 1780."
+  },
+  {
+   "q": "When was the British lease on Bombay due to end?",
+   "options": [
+    "1947",
+    "1908",
+    "2001",
+    "1999"
+   ],
+   "answer": 2,
+   "explain": "The treaty was signed in 1908 and the lease ran until 2001."
+  },
+  {
+   "q": "Which book did he put in his pocket by mistake?",
+   "options": [
+    "Bhausahebanchi Bakhar",
+    "Volume 5",
+    "Hamlet",
+    "A telephone directory"
+   ],
+   "answer": 0,
+   "explain": "He put it in his left pocket without thinking."
+  },
+  {
+   "q": "Why was the chair empty at Azad Maidan?",
+   "options": [
+    "The chairperson was late",
+    "The chairperson had run away",
+    "The series had no chairperson",
+    "It was broken"
+   ],
+   "answer": 2,
+   "explain": "The audience said that the chair was only symbolic."
+  },
+  {
+   "q": "How many meetings had Gaitonde spoken at before?",
+   "options": [
+    "99",
+    "500",
+    "999",
+    "1000"
+   ],
+   "answer": 2,
+   "explain": "The one at Azad Maidan made it a thousand."
+  },
+  {
+   "q": "What does catastrophe theory say?",
+   "options": [
+    "Every battle is a catastrophe",
+    "A small change can cause a completely different result",
+    "History always repeats itself",
+    "Electrons never move"
+   ],
+   "answer": 1,
+   "explain": "One bullet missing Vishwasrao changed the whole history of India."
+  },
+  {
+   "q": "What was Gaitonde thinking about when the truck hit him?",
+   "options": [
+    "His son",
+    "His lecture fee",
+    "Catastrophe theory and history",
+    "The library timings"
+   ],
+   "answer": 2,
+   "explain": "Rajendra guessed that these thoughts triggered the transition."
+  },
+  {
+   "q": "What did he decide at the end?",
+   "options": [
+    "To write a sixth volume",
+    "Never to preside over a meeting again",
+    "To return to the library",
+    "To move to Bombay"
+   ],
+   "answer": 1,
+   "explain": "He sent his regrets to the organisers of the Panipat seminar."
+  }
+ ]
+}
