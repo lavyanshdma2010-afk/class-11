@@ -1,0 +1,233 @@
+{
+ "id": "chemistry-iupac-naming",
+ "subject": "chemistry",
+ "book": "Organic Chemistry: Some Basic Principles and Techniques",
+ "title": "Naming organic compounds",
+ "added": "2026-12-25",
+ "summary": "IUPAC (International Union of Pure and Applied Chemistry) prefixes and suffixes, one functional group at a time. Starts with ethers.",
+ "parts": [
+  {
+   "title": "Part 1: Ethers (R–O–R′)",
+   "qa": [
+    {
+     "q": "What is the prefix for the ether group?",
+     "a": "Alkoxy-. For example, –OCH₃ is methoxy, –OC₂H₅ is ethoxy and –OC₆H₅ is phenoxy."
+    },
+    {
+     "q": "What is the suffix for the ether group?",
+     "a": "It has none. In IUPAC (International Union of Pure and Applied Chemistry) names, an ether is always written as a prefix."
+    },
+    {
+     "q": "What if ether is the only functional group in the compound?",
+     "a": "It is still a prefix. The name is alkoxyalkane, and the ending '-ane' comes from the parent alkane, not from the ether."
+    },
+    {
+     "q": "How do you choose which side of the oxygen is the parent chain?",
+     "a": "The longer carbon chain is the parent. The shorter side together with the oxygen becomes the alkoxy group."
+    },
+    {
+     "q": "Name CH₃–O–C₂H₅.",
+     "a": "Methoxyethane. Common name: ethyl methyl ether."
+    },
+    {
+     "q": "Name C₂H₅–O–C₂H₅.",
+     "a": "Ethoxyethane. Common name: diethyl ether."
+    },
+    {
+     "q": "Name CH₃–O–CH(CH₃)₂.",
+     "a": "2-Methoxypropane. The –OCH₃ group is on carbon 2 of propane."
+    },
+    {
+     "q": "Name CH₃–O–CH₂–CH₂–OH, and say why it ends in '-ol'.",
+     "a": "2-Methoxyethanol. The alcohol gives the suffix '-ol', and the ether can only be the prefix 'methoxy'."
+    },
+    {
+     "q": "Is 'ether' a suffix in the name diethyl ether?",
+     "a": "No. That is a common name, where 'ether' is a separate word. The IUPAC (International Union of Pure and Applied Chemistry) name is ethoxyethane."
+    },
+    {
+     "q": "What is the ether functional group?",
+     "a": "An oxygen atom joined to two carbon groups by single bonds: R–O–R'."
+    },
+    {
+     "q": "How do you make the name of an alkoxy group?",
+     "a": "Take the name of the carbon group, drop \"yl\" and add \"oxy\". Methyl → methoxy, ethyl → ethoxy, phenyl → phenoxy."
+    },
+    {
+     "q": "Name CH₃–O–CH₃.",
+     "a": "Methoxymethane. Common name: dimethyl ether."
+    },
+    {
+     "q": "Name CH₃–CH₂–O–CH₂–CH₂–CH₃.",
+     "a": "1-Ethoxypropane. The ethoxy group is on carbon 1 of propane."
+    },
+    {
+     "q": "Name C₆H₅–O–CH₃.",
+     "a": "Methoxybenzene. Common name: anisole."
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Prefix and suffix of each group",
+   "qa": [
+    {
+     "q": "Carboxylic acid, –COOH",
+     "a": "Prefix: carboxy-. Suffix: -oic acid. Example: ethanoic acid."
+    },
+    {
+     "q": "Aldehyde, –CHO",
+     "a": "Prefix: formyl- or oxo-. Suffix: -al. Example: ethanal."
+    },
+    {
+     "q": "Ketone, >C=O",
+     "a": "Prefix: oxo-. Suffix: -one. Example: propanone."
+    },
+    {
+     "q": "Alcohol, –OH",
+     "a": "Prefix: hydroxy-. Suffix: -ol. Example: ethanol."
+    },
+    {
+     "q": "Amine, –NH₂",
+     "a": "Prefix: amino-. Suffix: -amine. Example: ethanamine."
+    },
+    {
+     "q": "Nitrile, –C≡N",
+     "a": "Prefix: cyano-. Suffix: -nitrile. Example: ethanenitrile."
+    },
+    {
+     "q": "Amide, –CONH₂",
+     "a": "Prefix: carbamoyl-. Suffix: -amide. Example: ethanamide."
+    },
+    {
+     "q": "Ether, –OR",
+     "a": "Prefix: alkoxy-. Suffix: none. Example: methoxymethane."
+    },
+    {
+     "q": "Halogen, –F, –Cl, –Br, –I",
+     "a": "Prefix: fluoro-, chloro-, bromo-, iodo-. Suffix: none. Example: chloromethane."
+    },
+    {
+     "q": "Nitro, –NO₂",
+     "a": "Prefix: nitro-. Suffix: none. Example: nitromethane."
+    },
+    {
+     "q": "Which common groups are only ever prefixes?",
+     "a": "Ether (alkoxy), halogens (halo), nitro and alkyl groups."
+    },
+    {
+     "q": "If a compound has two functional groups, which one gets the suffix?",
+     "a": "The one with higher priority. The other is written as a prefix. Some of the order, highest first: carboxylic acid, amide, nitrile, aldehyde, ketone, alcohol, amine."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the IUPAC (International Union of Pure and Applied Chemistry) name of CH₃–O–CH₂CH₂CH₃?",
+   "options": [
+    "Propoxymethane",
+    "1-Methoxypropane",
+    "Methyl propanoate",
+    "Butan-1-ol"
+   ],
+   "answer": 1,
+   "explain": "Propane is the longer chain, so it is the parent, and –OCH₃ is methoxy on carbon 1."
+  },
+  {
+   "q": "As a substituent, ether gets which prefix?",
+   "options": [
+    "Alkoxy-",
+    "Hydroxy-",
+    "Oxo-",
+    "Carboxy-"
+   ],
+   "answer": 0,
+   "explain": "The –OR group is called alkoxy."
+  },
+  {
+   "q": "What is the IUPAC suffix of ether?",
+   "options": [
+    "-ether",
+    "-oxy",
+    "-one",
+    "It has no suffix"
+   ],
+   "answer": 3,
+   "explain": "Ether is always written as a prefix: alkoxyalkane."
+  },
+  {
+   "q": "What is CH₃–O–C₂H₅ called?",
+   "options": [
+    "Ethoxymethane",
+    "Methoxyethane",
+    "Propanone",
+    "Methoxymethane"
+   ],
+   "answer": 1,
+   "explain": "The longer chain, ethane, is the parent."
+  },
+  {
+   "q": "What is the name of –OC₆H₅?",
+   "options": [
+    "Benzoxy",
+    "Phenyl",
+    "Phenoxy",
+    "Hexoxy"
+   ],
+   "answer": 2,
+   "explain": "Phenyl drops \"yl\" and adds \"oxy\"."
+  },
+  {
+   "q": "What is CH₃–CH(OCH₃)–CH₃ called?",
+   "options": [
+    "1-Methoxypropane",
+    "2-Methoxypropane",
+    "2-Ethoxypropane",
+    "Methoxybutane"
+   ],
+   "answer": 1,
+   "explain": "The methoxy group is on carbon 2 of propane."
+  },
+  {
+   "q": "In CH₃–O–CH₂–CH₂–OH, which group gets the suffix?",
+   "options": [
+    "Ether",
+    "Alcohol",
+    "Both",
+    "Neither"
+   ],
+   "answer": 1,
+   "explain": "The name is 2-methoxyethanol: \"-ol\" comes from the alcohol."
+  },
+  {
+   "q": "Which group can have a suffix?",
+   "options": [
+    "Nitro",
+    "Chloro",
+    "Ether",
+    "Ketone"
+   ],
+   "answer": 3,
+   "explain": "Ketone takes \"-one\". The other three are only prefixes."
+  },
+  {
+   "q": "Which of these has the highest priority?",
+   "options": [
+    "Alcohol",
+    "Ketone",
+    "Carboxylic acid",
+    "Amine"
+   ],
+   "answer": 2,
+   "explain": "Carboxylic acid is above the other three, so it gets the suffix."
+  }
+ ],
+ "homework": [
+  "Name CH₃–CH₂–CH₂–O–CH₃.",
+  "Name C₂H₅–O–CH₂–CH₂–OH.",
+  "Draw the structure of 2-ethoxypropane.",
+  "Draw the structure of methoxyethanoic acid.",
+  "Write the prefix and suffix of all ten groups in Part 2 from memory."
+ ],
+ "rev": 1
+}
