@@ -1,6 +1,6 @@
 {
  "title": "Class 11th",
- "version": 9,
+ "version": 10,
  "subjects": [
   {
    "id": "physics",
@@ -41,6 +41,6 @@
   "chapters/english-grammar-clauses.json": 1,
   "chapters/english-writing-advertisements.json": 1,
   "chapters/chemistry-iupac-naming.json": 1,
-  "chapters/chemistry-benzene-common-names.json": 1
+  "chapters/chemistry-benzene-common-names.json": 2
  }
 }

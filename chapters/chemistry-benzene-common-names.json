@@ -4,7 +4,7 @@
  "book": "Organic Chemistry: Some Basic Principles and Techniques",
  "title": "Benzene: common names",
  "added": "2026-12-25",
- "summary": "Chart of 57 drawn structures with their common names and IUPAC (International Union of Pure and Applied Chemistry) names.",
+ "summary": "Chart of 71 drawn structures with their common names and IUPAC (International Union of Pure and Applied Chemistry) names.",
  "parts": [
   {
    "title": "Part 1: One group on the ring",
@@ -23,7 +23,7 @@
     },
     {
      "q": "Common name of Methoxybenzene, C₆H₅–OCH₃?",
-     "a": "Anisole. An ether. Anisole has the smaller carbon group, methyl."
+     "a": "Anisole (methyl phenyl ether). An ether. Anisole has the smaller carbon group, methyl."
     },
     {
      "q": "Common name of Ethoxybenzene, C₆H₅–OC₂H₅?",
@@ -39,7 +39,7 @@
     },
     {
      "q": "Common name of 1-Phenylethanone, C₆H₅–CO–CH₃?",
-     "a": "Acetophenone. Aceto (CH₃CO–, as in acetone) + phenone (phenyl ketone)."
+     "a": "Acetophenone (methyl phenyl ketone). Aceto (CH₃CO–, as in acetone) + phenone (phenyl ketone)."
     },
     {
      "q": "Common name of Diphenylmethanone, C₆H₅–CO–C₆H₅?",
@@ -60,6 +60,26 @@
     {
      "q": "Common name of Benzenecarboxamide, C₆H₅–CONH₂?",
      "a": "Benzamide. Benzoic acid with –OH changed to –NH₂."
+    },
+    {
+     "q": "Common name of Benzenecarbonyl chloride, C₆H₅–COCl?",
+     "a": "Benzoyl chloride. Benzoyl (C₆H₅CO–) + chloride. Benzoic acid with –OH changed to –Cl."
+    },
+    {
+     "q": "Common name of Methyl benzenecarboxylate, C₆H₅–COO–CH₃?",
+     "a": "Methyl benzoate. The ester of benzoic acid. The ring is on the C=O side."
+    },
+    {
+     "q": "Common name of Phenyl ethanoate, CH₃–COO–C₆H₅?",
+     "a": "Phenyl acetate. Turned round from methyl benzoate: here the ring is on the –O– side."
+    },
+    {
+     "q": "What is C₆H₅–C₂H₅ called?",
+     "a": "Ethylbenzene. No special common name. Do not mix it up with xylene."
+    },
+    {
+     "q": "Common name of Bromobenzene, C₆H₅–Br?",
+     "a": "Phenyl bromide. With one group, you need not write the 1."
     }
    ]
   },
@@ -142,6 +162,10 @@
     {
      "q": "Common name of Benzene-1,4-dicarboxylic acid?",
      "a": "Terephthalic acid. “Tere” is the para one. It is used to make polyester."
+    },
+    {
+     "q": "Common name of Benzene-1,3-dicarbaldehyde?",
+     "a": "Isophthalaldehyde. “Iso” is meta, just like isophthalic acid."
     }
    ]
   },
@@ -211,6 +235,10 @@
     {
      "q": "Common name of 4-Aminobenzenesulphonic acid?",
      "a": "Sulphanilic acid. Sulph + anil: sulphonic acid and aniline, opposite each other."
+    },
+    {
+     "q": "Common name of 2-Aminophenol?",
+     "a": "ortho-Aminophenol (o-). –OH has higher priority than –NH₂, so the parent is phenol."
     }
    ]
   },
@@ -263,10 +291,43 @@
      "a": "beta-Naphthol (β-). Beta is carbon 2, one step further away."
     }
    ]
+  },
+  {
+   "title": "Part 7: Many groups: lecture examples",
+   "qa": [
+    {
+     "q": "Name the benzene ring with –Br on carbon 1, –NO₂ on carbon 4.",
+     "a": "1-Bromo-4-nitrobenzene. Bromo and nitro are both only prefixes. Bromo comes first in the alphabet, so it is 1."
+    },
+    {
+     "q": "Name the benzene ring with –Cl on carbon 1, –NO₂ on carbon 2, –Br on carbon 4.",
+     "a": "4-Bromo-1-chloro-2-nitrobenzene. Lowest set of numbers: 1,2,4 beats 1,3,4 and 1,2,5. Then write the names in alphabetical order."
+    },
+    {
+     "q": "Name the benzene ring with –COOH on carbon 1, –Br on carbon 3, –CHO on carbon 5.",
+     "a": "3-Bromo-5-formylbenzoic acid. –COOH is the main group, so it is carbon 1. –CHO becomes “formyl”."
+    },
+    {
+     "q": "Name the benzene ring with –CONH₂ on carbon 1, –CHO on carbon 2, –CN on carbon 5.",
+     "a": "5-Cyano-2-formylbenzamide. –CONH₂ is above –CN and –CHO. –CN becomes “cyano”."
+    },
+    {
+     "q": "Name the benzene ring with –COOCH₃ on carbon 1, –CN on carbon 3, –OH on carbon 5.",
+     "a": "Methyl 3-cyano-5-hydroxybenzoate. The ester is the main group. Its –CH₃ is written first, as a separate word."
+    },
+    {
+     "q": "Name the benzene ring with –COOH on carbon 1, –COOC₂H₅ on carbon 3, –CHO on carbon 5.",
+     "a": "3-(Ethoxycarbonyl)-5-formylbenzoic acid. When –COOH is present, the ester –COOC₂H₅ becomes “ethoxycarbonyl”."
+    },
+    {
+     "q": "Name the benzene ring with –COOH on carbon 1, –COBr on carbon 2, –COOCH₃ on carbon 3, –OC₂H₅ on carbon 4, –OCH₃ on carbon 5, –CHO on carbon 6.",
+     "a": "2-Bromoformyl-4-ethoxy-6-formyl-5-methoxy-3-(methoxycarbonyl)benzoic acid. All six places filled. Only –COOH gets the ending; the rest are prefixes in alphabetical order."
+    }
+   ]
   }
  ],
  "smart": {
-  "line": "Look at the picture, say the common name aloud, then check. ★ marks the ones to learn first.",
+  "line": "Look at the picture, say the common name aloud, then check. ★ marks what sir taught in the Physics Wallah lecture: learn those first.",
   "trick": "Phenyl is C₆H₅–, but benzyl is C₆H₅–CH₂–. Anisole has –OCH₃, but anisidine has –OCH₃ and –NH₂. Picric acid is a phenol, not a carboxylic acid.",
   "minutes": 30,
   "story": [
@@ -277,10 +338,10 @@
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-115 -115 230 190\" role=\"img\" aria-label=\"Structure of Methylbenzene\"><rect x=\"-115\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>CH</tspan><tspan dy=\"6\" font-size=\"14\">3</tspan></text></g></svg>"
    },
    {
-    "t": "Name this ring compound ★",
+    "t": "Name this compound ★",
     "cue": "C₆H₅–OH",
     "a": "Common name: PHENOL. “Phen” means the benzene ring, “-ol” means –OH. Old name: carbolic acid.",
-    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-115 -115 230 190\" role=\"img\" aria-label=\"Structure of Name this ring compound\"><rect x=\"-115\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>OH</tspan></text></g></svg>"
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-115 -115 230 190\" role=\"img\" aria-label=\"Structure of Name this compound\"><rect x=\"-115\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>OH</tspan></text></g></svg>"
    },
    {
     "t": "Benzenamine ★",
@@ -291,7 +352,7 @@
    {
     "t": "Methoxybenzene ★",
     "cue": "C₆H₅–OCH₃",
-    "a": "Common name: ANISOLE. An ether. Anisole has the smaller carbon group, methyl.",
+    "a": "Common name: Anisole (methyl phenyl ether). An ether. Anisole has the smaller carbon group, methyl.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-111.3 -115 230 190\" role=\"img\" aria-label=\"Structure of Methoxybenzene\"><rect x=\"-111.3\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>OCH</tspan><tspan dy=\"6\" font-size=\"14\">3</tspan></text></g></svg>"
    },
    {
@@ -315,7 +376,7 @@
    {
     "t": "1-Phenylethanone ★",
     "cue": "C₆H₅–CO–CH₃",
-    "a": "Common name: ACETOPHENONE. Aceto (CH₃CO–, as in acetone) + phenone (phenyl ketone).",
+    "a": "Common name: Acetophenone (methyl phenyl ketone). Aceto (CH₃CO–, as in acetone) + phenone (phenyl ketone).",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-104.3 -115 230 190\" role=\"img\" aria-label=\"Structure of 1-Phenylethanone\"><rect x=\"-104.3\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>COCH</tspan><tspan dy=\"6\" font-size=\"14\">3</tspan></text></g></svg>"
    },
    {
@@ -325,28 +386,58 @@
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-100.3 -115 230 190\" role=\"img\" aria-label=\"Structure of Diphenylmethanone\"><rect x=\"-100.3\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>COC</tspan><tspan dy=\"6\" font-size=\"14\">6</tspan><tspan dy=\"-6\">H</tspan><tspan dy=\"6\" font-size=\"14\">5</tspan></text></g></svg>"
    },
    {
-    "t": "Ethenylbenzene (vinylbenzene) ★",
+    "t": "Ethenylbenzene (vinylbenzene)",
     "cue": "C₆H₅–CH=CH₂",
     "a": "Common name: STYRENE. Think of polystyrene (thermocol): it is made from styrene.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-97.3 -115 230 190\" role=\"img\" aria-label=\"Structure of Ethenylbenzene (vinylbenzene)\"><rect x=\"-97.3\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>CH=CH</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan></text></g></svg>"
    },
    {
-    "t": "(Propan-2-yl)benzene (isopropylbenzene) ★",
+    "t": "(Propan-2-yl)benzene (isopropylbenzene)",
     "cue": "C₆H₅–CH(CH₃)₂",
     "a": "Common name: CUMENE. The isopropyl one. You will meet it again as the starting material for phenol.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-93.3 -115 230 190\" role=\"img\" aria-label=\"Structure of (Propan-2-yl)benzene (isopropylbenzene)\"><rect x=\"-93.3\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>CH(CH</tspan><tspan dy=\"6\" font-size=\"14\">3</tspan><tspan dy=\"-6\">)</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan></text></g></svg>"
    },
    {
-    "t": "Benzenecarbonitrile",
+    "t": "Benzenecarbonitrile ★",
     "cue": "C₆H₅–C≡N",
     "a": "Common name: Benzonitrile (phenyl cyanide). Nitrile always means –C≡N.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-115 -115 230 190\" role=\"img\" aria-label=\"Structure of Benzenecarbonitrile\"><rect x=\"-115\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>C≡N</tspan></text></g></svg>"
    },
    {
-    "t": "Benzenecarboxamide",
+    "t": "Benzenecarboxamide ★",
     "cue": "C₆H₅–CONH₂",
     "a": "Common name: BENZAMIDE. Benzoic acid with –OH changed to –NH₂.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-104.3 -115 230 190\" role=\"img\" aria-label=\"Structure of Benzenecarboxamide\"><rect x=\"-104.3\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>CONH</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan></text></g></svg>"
+   },
+   {
+    "t": "Benzenecarbonyl chloride ★",
+    "cue": "C₆H₅–COCl",
+    "a": "Common name: Benzoyl chloride. Benzoyl (C₆H₅CO–) + chloride. Benzoic acid with –OH changed to –Cl.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-108.3 -115 230 190\" role=\"img\" aria-label=\"Structure of Benzenecarbonyl chloride\"><rect x=\"-108.3\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>COCl</tspan></text></g></svg>"
+   },
+   {
+    "t": "Methyl benzenecarboxylate ★",
+    "cue": "C₆H₅–COO–CH₃",
+    "a": "Common name: METHYL BENZOATE. The ester of benzoic acid. The ring is on the C=O side.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-97.3 -115 230 190\" role=\"img\" aria-label=\"Structure of Methyl benzenecarboxylate\"><rect x=\"-97.3\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>COOCH</tspan><tspan dy=\"6\" font-size=\"14\">3</tspan></text></g></svg>"
+   },
+   {
+    "t": "Phenyl ethanoate ★",
+    "cue": "CH₃–COO–C₆H₅",
+    "a": "Common name: PHENYL ACETATE. Turned round from methyl benzoate: here the ring is on the –O– side.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-97.3 -115 230 190\" role=\"img\" aria-label=\"Structure of Phenyl ethanoate\"><rect x=\"-97.3\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>OCOCH</tspan><tspan dy=\"6\" font-size=\"14\">3</tspan></text></g></svg>"
+   },
+   {
+    "t": "Name this compound ★",
+    "cue": "C₆H₅–C₂H₅",
+    "a": "Name: ETHYLBENZENE. No special common name. Do not mix it up with xylene.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-114.3 -115 230 190\" role=\"img\" aria-label=\"Structure of Name this compound\"><rect x=\"-114.3\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>C</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan><tspan dy=\"-6\">H</tspan><tspan dy=\"6\" font-size=\"14\">5</tspan></text></g></svg>"
+   },
+   {
+    "t": "Bromobenzene ★",
+    "cue": "C₆H₅–Br",
+    "a": "Common name: PHENYL BROMIDE. With one group, you need not write the 1.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-115 -115 230 190\" role=\"img\" aria-label=\"Structure of Bromobenzene\"><rect x=\"-115\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>Br</tspan></text></g></svg>"
    },
    {
     "t": "The ring with one free bond ★",
@@ -355,7 +446,7 @@
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-115 -105 230 190\" role=\"img\" aria-label=\"Structure of The ring with one free bond\"><rect x=\"-115\" y=\"-105\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"></g></svg>"
    },
    {
-    "t": "Phenylmethyl group ★",
+    "t": "Phenylmethyl group",
     "cue": "C₆H₅–CH₂–",
     "a": "Common name: BENZYL. Phenyl plus one CH₂. The free bond is on the CH₂, not on the ring.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-111.3 -115 230 190\" role=\"img\" aria-label=\"Structure of Phenylmethyl group\"><rect x=\"-111.3\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>CH</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan><tspan dy=\"-6\">–</tspan></text></g></svg>"
@@ -373,7 +464,7 @@
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-115 -115 230 190\" role=\"img\" aria-label=\"Structure of Benzenecarbonyl group\"><rect x=\"-115\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>CO–</tspan></text></g></svg>"
    },
    {
-    "t": "Phenylmethanol ★",
+    "t": "Phenylmethanol",
     "cue": "C₆H₅–CH₂OH",
     "a": "Common name: BENZYL ALCOHOL. Benzyl + alcohol. It is not a phenol, because –OH is not on the ring.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-104.3 -115 230 190\" role=\"img\" aria-label=\"Structure of Phenylmethanol\"><rect x=\"-104.3\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>CH</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan><tspan dy=\"-6\">OH</tspan></text></g></svg>"
@@ -385,7 +476,7 @@
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-100.3 -115 230 190\" role=\"img\" aria-label=\"Structure of Phenylmethanamine\"><rect x=\"-100.3\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>CH</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan><tspan dy=\"-6\">NH</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan></text></g></svg>"
    },
    {
-    "t": "(Chloromethyl)benzene ★",
+    "t": "(Chloromethyl)benzene",
     "cue": "C₆H₅–CH₂Cl",
     "a": "Common name: BENZYL CHLORIDE. Side chain with 1 chlorine.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-104.3 -115 230 190\" role=\"img\" aria-label=\"Structure of (Chloromethyl)benzene\"><rect x=\"-104.3\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>CH</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan><tspan dy=\"-6\">Cl</tspan></text></g></svg>"
@@ -427,13 +518,13 @@
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-90.8 -115 230 190\" role=\"img\" aria-label=\"Structure of Benzene-1,2-diol\"><rect x=\"-90.8\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M34.6 -20L52 -30\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>OH</tspan></text><text x=\"55\" y=\"-23\" text-anchor=\"start\"><tspan>OH</tspan></text></g></svg>"
    },
    {
-    "t": "Benzene-1,3-diol ★",
+    "t": "Benzene-1,3-diol",
     "cue": "Two groups, both the same",
     "a": "Common name: RESORCINOL. The middle one of “CRH”, so it is meta.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-90.8 -113.5 230 190\" role=\"img\" aria-label=\"Structure of Benzene-1,3-diol\"><rect x=\"-90.8\" y=\"-113.5\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M34.6 20L52 30\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>OH</tspan></text><text x=\"55\" y=\"37\" text-anchor=\"start\"><tspan>OH</tspan></text></g></svg>"
    },
    {
-    "t": "Benzene-1,4-diol ★",
+    "t": "Benzene-1,4-diol",
     "cue": "Two groups, both the same",
     "a": "Common name: Hydroquinone (quinol). The last one of “CRH”, so it is para.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-115 -92.5 230 190\" role=\"img\" aria-label=\"Structure of Benzene-1,4-diol\"><rect x=\"-115\" y=\"-92.5\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M0 40L0 60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>OH</tspan></text><text x=\"-8\" y=\"78\" text-anchor=\"start\"><tspan>OH</tspan></text></g></svg>"
@@ -451,43 +542,49 @@
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-76.8 -113.5 230 190\" role=\"img\" aria-label=\"Structure of Benzene-1,3-dicarboxylic acid\"><rect x=\"-76.8\" y=\"-113.5\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M34.6 20L52 30\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>COOH</tspan></text><text x=\"55\" y=\"37\" text-anchor=\"start\"><tspan>COOH</tspan></text></g></svg>"
    },
    {
-    "t": "Benzene-1,4-dicarboxylic acid ★",
+    "t": "Benzene-1,4-dicarboxylic acid",
     "cue": "Two groups, both the same",
     "a": "Common name: Terephthalic acid. “Tere” is the para one. It is used to make polyester.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-108.3 -92.5 230 190\" role=\"img\" aria-label=\"Structure of Benzene-1,4-dicarboxylic acid\"><rect x=\"-108.3\" y=\"-92.5\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M0 40L0 60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>COOH</tspan></text><text x=\"-8\" y=\"78\" text-anchor=\"start\"><tspan>COOH</tspan></text></g></svg>"
    },
    {
-    "t": "2-Methylphenol ★",
+    "t": "Benzene-1,3-dicarbaldehyde ★",
+    "cue": "Two groups, both the same",
+    "a": "Common name: Isophthalaldehyde. “Iso” is meta, just like isophthalic acid.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-83.8 -113.5 230 190\" role=\"img\" aria-label=\"Structure of Benzene-1,3-dicarbaldehyde\"><rect x=\"-83.8\" y=\"-113.5\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M34.6 20L52 30\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>CHO</tspan></text><text x=\"55\" y=\"37\" text-anchor=\"start\"><tspan>CHO</tspan></text></g></svg>"
+   },
+   {
+    "t": "2-Methylphenol",
     "cue": "Two different groups",
     "a": "Common name: ortho-Cresol (o-). Cresol = phenol + methyl. –OH is carbon 1.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-86.8 -115 230 190\" role=\"img\" aria-label=\"Structure of 2-Methylphenol\"><rect x=\"-86.8\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M34.6 -20L52 -30\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>OH</tspan></text><text x=\"55\" y=\"-23\" text-anchor=\"start\"><tspan>CH</tspan><tspan dy=\"6\" font-size=\"14\">3</tspan></text></g></svg>"
    },
    {
-    "t": "3-Methylphenol ★",
+    "t": "3-Methylphenol",
     "cue": "Two different groups",
     "a": "Common name: meta-Cresol (m-). Phenol with methyl on carbon 3.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-86.8 -113.5 230 190\" role=\"img\" aria-label=\"Structure of 3-Methylphenol\"><rect x=\"-86.8\" y=\"-113.5\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M34.6 20L52 30\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>OH</tspan></text><text x=\"55\" y=\"37\" text-anchor=\"start\"><tspan>CH</tspan><tspan dy=\"6\" font-size=\"14\">3</tspan></text></g></svg>"
    },
    {
-    "t": "4-Methylphenol ★",
+    "t": "4-Methylphenol",
     "cue": "Two different groups",
     "a": "Common name: para-Cresol (p-). Phenol with methyl opposite the –OH.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-115 -92.5 230 190\" role=\"img\" aria-label=\"Structure of 4-Methylphenol\"><rect x=\"-115\" y=\"-92.5\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M0 40L0 60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>OH</tspan></text><text x=\"-8\" y=\"78\" text-anchor=\"start\"><tspan>CH</tspan><tspan dy=\"6\" font-size=\"14\">3</tspan></text></g></svg>"
    },
    {
-    "t": "2-Methylaniline (2-methylbenzenamine) ★",
+    "t": "2-Methylaniline (2-methylbenzenamine)",
     "cue": "Two different groups",
     "a": "Common name: ortho-Toluidine (o-). Toluidine = toluene + amine.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-86.8 -115 230 190\" role=\"img\" aria-label=\"Structure of 2-Methylaniline (2-methylbenzenamine)\"><rect x=\"-86.8\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M34.6 -20L52 -30\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>NH</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan></text><text x=\"55\" y=\"-23\" text-anchor=\"start\"><tspan>CH</tspan><tspan dy=\"6\" font-size=\"14\">3</tspan></text></g></svg>"
    },
    {
-    "t": "3-Methylaniline (3-methylbenzenamine) ★",
+    "t": "3-Methylaniline (3-methylbenzenamine)",
     "cue": "Two different groups",
     "a": "Common name: meta-Toluidine (m-). Same pair of groups, 1 and 3.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-86.8 -113.5 230 190\" role=\"img\" aria-label=\"Structure of 3-Methylaniline (3-methylbenzenamine)\"><rect x=\"-86.8\" y=\"-113.5\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M34.6 20L52 30\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>NH</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan></text><text x=\"55\" y=\"37\" text-anchor=\"start\"><tspan>CH</tspan><tspan dy=\"6\" font-size=\"14\">3</tspan></text></g></svg>"
    },
    {
-    "t": "4-Methylaniline (4-methylbenzenamine) ★",
+    "t": "4-Methylaniline (4-methylbenzenamine)",
     "cue": "Two different groups",
     "a": "Common name: para-Toluidine (p-). Same pair of groups, opposite each other.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-115 -92.5 230 190\" role=\"img\" aria-label=\"Structure of 4-Methylaniline (4-methylbenzenamine)\"><rect x=\"-115\" y=\"-92.5\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M0 40L0 60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>NH</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan></text><text x=\"-8\" y=\"78\" text-anchor=\"start\"><tspan>CH</tspan><tspan dy=\"6\" font-size=\"14\">3</tspan></text></g></svg>"
@@ -529,13 +626,13 @@
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-108.3 -92.5 230 190\" role=\"img\" aria-label=\"Structure of 4-Methylbenzoic acid\"><rect x=\"-108.3\" y=\"-92.5\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M0 40L0 60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>COOH</tspan></text><text x=\"-8\" y=\"78\" text-anchor=\"start\"><tspan>CH</tspan><tspan dy=\"6\" font-size=\"14\">3</tspan></text></g></svg>"
    },
    {
-    "t": "2-Hydroxybenzoic acid ★",
+    "t": "2-Hydroxybenzoic acid",
     "cue": "Two different groups",
     "a": "Common name: SALICYLIC ACID. Aspirin is made from it. “Salicyl” means –OH at the ortho place.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-90.8 -115 230 190\" role=\"img\" aria-label=\"Structure of 2-Hydroxybenzoic acid\"><rect x=\"-90.8\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M34.6 -20L52 -30\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>COOH</tspan></text><text x=\"55\" y=\"-23\" text-anchor=\"start\"><tspan>OH</tspan></text></g></svg>"
    },
    {
-    "t": "2-Hydroxybenzaldehyde ★",
+    "t": "2-Hydroxybenzaldehyde",
     "cue": "Two different groups",
     "a": "Common name: SALICYLALDEHYDE. Salicyl again: –OH at ortho, this time next to –CHO.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-90.8 -115 230 190\" role=\"img\" aria-label=\"Structure of 2-Hydroxybenzaldehyde\"><rect x=\"-90.8\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M34.6 -20L52 -30\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>CHO</tspan></text><text x=\"55\" y=\"-23\" text-anchor=\"start\"><tspan>OH</tspan></text></g></svg>"
@@ -553,7 +650,13 @@
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-111.3 -92.5 230 190\" role=\"img\" aria-label=\"Structure of 4-Aminobenzenesulphonic acid\"><rect x=\"-111.3\" y=\"-92.5\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M0 40L0 60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>SO</tspan><tspan dy=\"6\" font-size=\"14\">3</tspan><tspan dy=\"-6\">H</tspan></text><text x=\"-8\" y=\"78\" text-anchor=\"start\"><tspan>NH</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan></text></g></svg>"
    },
    {
-    "t": "1,3,5-Trimethylbenzene ★",
+    "t": "2-Aminophenol ★",
+    "cue": "Two different groups",
+    "a": "Common name: ortho-Aminophenol (o-). –OH has higher priority than –NH₂, so the parent is phenol.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-86.8 -115 230 190\" role=\"img\" aria-label=\"Structure of 2-Aminophenol\"><rect x=\"-86.8\" y=\"-115\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M34.6 -20L52 -30\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>OH</tspan></text><text x=\"55\" y=\"-23\" text-anchor=\"start\"><tspan>NH</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan></text></g></svg>"
+   },
+   {
+    "t": "1,3,5-Trimethylbenzene",
     "cue": "Three or more groups",
     "a": "Common name: MESITYLENE. Three methyl groups, on every second carbon.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-115 -113.5 230 190\" role=\"img\" aria-label=\"Structure of 1,3,5-Trimethylbenzene\"><rect x=\"-115\" y=\"-113.5\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M34.6 20L52 30\"/><path d=\"M-34.6 20L-52 30\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>CH</tspan><tspan dy=\"6\" font-size=\"14\">3</tspan></text><text x=\"55\" y=\"37\" text-anchor=\"start\"><tspan>CH</tspan><tspan dy=\"6\" font-size=\"14\">3</tspan></text><text x=\"-55\" y=\"37\" text-anchor=\"end\"><tspan>H</tspan><tspan dy=\"6\" font-size=\"14\">3</tspan><tspan dy=\"-6\">C</tspan></text></g></svg>"
@@ -571,34 +674,34 @@
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-115 -113.5 230 190\" role=\"img\" aria-label=\"Structure of Benzene-1,3,5-triol\"><rect x=\"-115\" y=\"-113.5\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M34.6 20L52 30\"/><path d=\"M-34.6 20L-52 30\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>OH</tspan></text><text x=\"55\" y=\"37\" text-anchor=\"start\"><tspan>OH</tspan></text><text x=\"-55\" y=\"37\" text-anchor=\"end\"><tspan>HO</tspan></text></g></svg>"
    },
    {
-    "t": "2,4,6-Trinitrophenol ★",
+    "t": "2,4,6-Trinitrophenol",
     "cue": "Three or more groups",
     "a": "Common name: PICRIC ACID. Called an acid, but it has no –COOH. It is a phenol.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-115 -92.5 230 190\" role=\"img\" aria-label=\"Structure of 2,4,6-Trinitrophenol\"><rect x=\"-115\" y=\"-92.5\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M34.6 -20L52 -30\"/><path d=\"M0 40L0 60\"/><path d=\"M-34.6 -20L-52 -30\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>OH</tspan></text><text x=\"55\" y=\"-23\" text-anchor=\"start\"><tspan>NO</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan></text><text x=\"-8\" y=\"78\" text-anchor=\"start\"><tspan>NO</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan></text><text x=\"-55\" y=\"-23\" text-anchor=\"end\"><tspan>O</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan><tspan dy=\"-6\">N</tspan></text></g></svg>"
    },
    {
-    "t": "2-Methyl-1,3,5-trinitrobenzene ★",
+    "t": "2-Methyl-1,3,5-trinitrobenzene",
     "cue": "Three or more groups",
     "a": "Common name: TNT (trinitrotoluene). Same places as picric acid, with –CH₃ instead of –OH.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-115 -92.5 230 190\" role=\"img\" aria-label=\"Structure of 2-Methyl-1,3,5-trinitrobenzene\"><rect x=\"-115\" y=\"-92.5\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M34.6 -20L52 -30\"/><path d=\"M0 40L0 60\"/><path d=\"M-34.6 -20L-52 -30\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>CH</tspan><tspan dy=\"6\" font-size=\"14\">3</tspan></text><text x=\"55\" y=\"-23\" text-anchor=\"start\"><tspan>NO</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan></text><text x=\"-8\" y=\"78\" text-anchor=\"start\"><tspan>NO</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan></text><text x=\"-55\" y=\"-23\" text-anchor=\"end\"><tspan>O</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan><tspan dy=\"-6\">N</tspan></text></g></svg>"
    },
    {
-    "t": "Name this ring compound ★",
+    "t": "Name this compound",
     "cue": "C₁₀H₈",
-    "a": "Common name: NAPHTHALENE. Two rings sharing one side. Mothballs were made of it.",
-    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-80.4 -95 230 190\" role=\"img\" aria-label=\"Structure of Name this ring compound\"><rect x=\"-80.4\" y=\"-95\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M69.3 -40L103.9 -20\"/><path d=\"M103.9 -20L103.9 20\"/><path d=\"M103.9 20L69.3 40\"/><path d=\"M34.6 20L69.3 40\"/><path d=\"M34.6 -20L69.3 -40\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M70.3 -31.8L96.3 -16.8\"/><path d=\"M96.3 16.8L70.3 31.8\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"></g></svg>"
+    "a": "Name: NAPHTHALENE. Two rings sharing one side. Mothballs were made of it.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-80.4 -95 230 190\" role=\"img\" aria-label=\"Structure of Name this compound\"><rect x=\"-80.4\" y=\"-95\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M69.3 -40L103.9 -20\"/><path d=\"M103.9 -20L103.9 20\"/><path d=\"M103.9 20L69.3 40\"/><path d=\"M34.6 20L69.3 40\"/><path d=\"M34.6 -20L69.3 -40\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M70.3 -31.8L96.3 -16.8\"/><path d=\"M96.3 16.8L70.3 31.8\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"></g></svg>"
    },
    {
-    "t": "Name this ring compound",
+    "t": "Name this compound",
     "cue": "C₁₄H₁₀",
-    "a": "Common name: ANTHRACENE. Three rings in a straight line.",
-    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-45.7 -95 230 190\" role=\"img\" aria-label=\"Structure of Name this ring compound\"><rect x=\"-45.7\" y=\"-95\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M69.3 -40L103.9 -20\"/><path d=\"M103.9 -20L103.9 20\"/><path d=\"M103.9 20L69.3 40\"/><path d=\"M34.6 20L69.3 40\"/><path d=\"M34.6 -20L69.3 -40\"/><path d=\"M138.6 -40L173.2 -20\"/><path d=\"M173.2 -20L173.2 20\"/><path d=\"M173.2 20L138.6 40\"/><path d=\"M103.9 20L138.6 40\"/><path d=\"M103.9 -20L138.6 -40\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M70.3 -31.8L96.3 -16.8\"/><path d=\"M96.3 16.8L70.3 31.8\"/><path d=\"M139.6 -31.8L165.6 -16.8\"/><path d=\"M165.6 16.8L139.6 31.8\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"></g></svg>"
+    "a": "Name: ANTHRACENE. Three rings in a straight line.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-51.6 -99.9 241.84609690826528 199.78590614161047\" role=\"img\" aria-label=\"Structure of Name this compound\"><rect x=\"-51.6\" y=\"-99.9\" width=\"241.84609690826528\" height=\"199.78590614161047\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M69.3 -40L103.9 -20\"/><path d=\"M103.9 -20L103.9 20\"/><path d=\"M103.9 20L69.3 40\"/><path d=\"M34.6 20L69.3 40\"/><path d=\"M34.6 -20L69.3 -40\"/><path d=\"M138.6 -40L173.2 -20\"/><path d=\"M173.2 -20L173.2 20\"/><path d=\"M173.2 20L138.6 40\"/><path d=\"M103.9 20L138.6 40\"/><path d=\"M103.9 -20L138.6 -40\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M70.3 -31.8L96.3 -16.8\"/><path d=\"M96.3 16.8L70.3 31.8\"/><path d=\"M139.6 -31.8L165.6 -16.8\"/><path d=\"M165.6 16.8L139.6 31.8\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"></g></svg>"
    },
    {
-    "t": "Name this ring compound",
+    "t": "Name this compound",
     "cue": "C₁₄H₁₀",
-    "a": "Common name: PHENANTHRENE. Three rings with a bend. Same formula as anthracene.",
-    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-63 -125 230 190\" role=\"img\" aria-label=\"Structure of Name this ring compound\"><rect x=\"-63\" y=\"-125\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M69.3 -40L103.9 -20\"/><path d=\"M103.9 -20L103.9 20\"/><path d=\"M103.9 20L69.3 40\"/><path d=\"M34.6 20L69.3 40\"/><path d=\"M34.6 -20L69.3 -40\"/><path d=\"M103.9 -100L138.6 -80\"/><path d=\"M138.6 -80L138.6 -40\"/><path d=\"M103.9 -20L138.6 -40\"/><path d=\"M69.3 -40L69.3 -80\"/><path d=\"M103.9 -100L69.3 -80\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M70.3 -31.8L96.3 -16.8\"/><path d=\"M96.3 16.8L70.3 31.8\"/><path d=\"M102.9 -91.8L76.9 -76.8\"/><path d=\"M132 -75L132 -45\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"></g></svg>"
+    "a": "Name: PHENANTHRENE. Three rings with a bend. Same formula as anthracene.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-63 -125 230 190\" role=\"img\" aria-label=\"Structure of Name this compound\"><rect x=\"-63\" y=\"-125\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M69.3 -40L103.9 -20\"/><path d=\"M103.9 -20L103.9 20\"/><path d=\"M103.9 20L69.3 40\"/><path d=\"M34.6 20L69.3 40\"/><path d=\"M34.6 -20L69.3 -40\"/><path d=\"M103.9 -100L138.6 -80\"/><path d=\"M138.6 -80L138.6 -40\"/><path d=\"M103.9 -20L138.6 -40\"/><path d=\"M69.3 -40L69.3 -80\"/><path d=\"M103.9 -100L69.3 -80\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M70.3 -31.8L96.3 -16.8\"/><path d=\"M96.3 16.8L70.3 31.8\"/><path d=\"M102.9 -91.8L76.9 -76.8\"/><path d=\"M132 -75L132 -45\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"></g></svg>"
    },
    {
     "t": "Naphthalen-1-ol",
@@ -611,6 +714,48 @@
     "cue": "C₁₀H₇–OH",
     "a": "Common name: beta-Naphthol (β-). Beta is carbon 2, one step further away.",
     "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-56.2 -95 230 190\" role=\"img\" aria-label=\"Structure of Naphthalen-2-ol\"><rect x=\"-56.2\" y=\"-95\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M69.3 -40L103.9 -20\"/><path d=\"M103.9 -20L103.9 20\"/><path d=\"M103.9 20L69.3 40\"/><path d=\"M34.6 20L69.3 40\"/><path d=\"M34.6 -20L69.3 -40\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M70.3 -31.8L96.3 -16.8\"/><path d=\"M96.3 16.8L70.3 31.8\"/><path d=\"M103.9 -20L121.2 -30\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"124.2\" y=\"-23\" text-anchor=\"start\"><tspan>OH</tspan></text></g></svg>"
+   },
+   {
+    "t": "Name this compound ★",
+    "cue": "Many groups: lecture examples",
+    "a": "Name: 1-Bromo-4-nitrobenzene. Bromo and nitro are both only prefixes. Bromo comes first in the alphabet, so it is 1.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-115 -92.5 230 190\" role=\"img\" aria-label=\"Structure of Name this compound\"><rect x=\"-115\" y=\"-92.5\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M0 40L0 60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>Br</tspan></text><text x=\"-8\" y=\"78\" text-anchor=\"start\"><tspan>NO</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan></text></g></svg>"
+   },
+   {
+    "t": "Name this compound ★",
+    "cue": "Many groups: lecture examples",
+    "a": "Name: 4-Bromo-1-chloro-2-nitrobenzene. Lowest set of numbers: 1,2,4 beats 1,3,4 and 1,2,5. Then write the names in alphabetical order.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-86.8 -92.5 230 190\" role=\"img\" aria-label=\"Structure of Name this compound\"><rect x=\"-86.8\" y=\"-92.5\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M34.6 -20L52 -30\"/><path d=\"M0 40L0 60\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>Cl</tspan></text><text x=\"55\" y=\"-23\" text-anchor=\"start\"><tspan>NO</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan></text><text x=\"-8\" y=\"78\" text-anchor=\"start\"><tspan>Br</tspan></text></g></svg>"
+   },
+   {
+    "t": "Name this compound ★",
+    "cue": "Many groups: lecture examples",
+    "a": "Name: 3-Bromo-5-formylbenzoic acid. –COOH is the main group, so it is carbon 1. –CHO becomes “formyl”.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-122 -113.5 230 190\" role=\"img\" aria-label=\"Structure of Name this compound\"><rect x=\"-122\" y=\"-113.5\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M34.6 20L52 30\"/><path d=\"M-34.6 20L-52 30\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>COOH</tspan></text><text x=\"55\" y=\"37\" text-anchor=\"start\"><tspan>Br</tspan></text><text x=\"-55\" y=\"37\" text-anchor=\"end\"><tspan>OHC</tspan></text></g></svg>"
+   },
+   {
+    "t": "Name this compound ★",
+    "cue": "Many groups: lecture examples",
+    "a": "Name: 5-Cyano-2-formylbenzamide. –CONH₂ is above –CN and –CHO. –CN becomes “cyano”.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-108 -113.5 230 190\" role=\"img\" aria-label=\"Structure of Name this compound\"><rect x=\"-108\" y=\"-113.5\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M34.6 -20L52 -30\"/><path d=\"M-34.6 20L-52 30\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>CONH</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan></text><text x=\"55\" y=\"-23\" text-anchor=\"start\"><tspan>CHO</tspan></text><text x=\"-55\" y=\"37\" text-anchor=\"end\"><tspan>NC</tspan></text></g></svg>"
+   },
+   {
+    "t": "Name this compound ★",
+    "cue": "Many groups: lecture examples",
+    "a": "Name: Methyl 3-cyano-5-hydroxybenzoate. The ester is the main group. Its –CH₃ is written first, as a separate word.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-115 -113.5 230 190\" role=\"img\" aria-label=\"Structure of Name this compound\"><rect x=\"-115\" y=\"-113.5\" width=\"230\" height=\"190\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M34.6 20L52 30\"/><path d=\"M-34.6 20L-52 30\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>COOCH</tspan><tspan dy=\"6\" font-size=\"14\">3</tspan></text><text x=\"55\" y=\"37\" text-anchor=\"start\"><tspan>CN</tspan></text><text x=\"-55\" y=\"37\" text-anchor=\"end\"><tspan>HO</tspan></text></g></svg>"
+   },
+   {
+    "t": "Name this compound ★",
+    "cue": "Many groups: lecture examples",
+    "a": "Name: 3-(Ethoxycarbonyl)-5-formylbenzoic acid. When –COOH is present, the ester –COOC₂H₅ becomes “ethoxycarbonyl”.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-114 -130.8 271.92304845413264 224.63208350558784\" role=\"img\" aria-label=\"Structure of Name this compound\"><rect x=\"-114\" y=\"-130.8\" width=\"271.92304845413264\" height=\"224.63208350558784\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M34.6 20L52 30\"/><path d=\"M-34.6 20L-52 30\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>COOH</tspan></text><text x=\"55\" y=\"37\" text-anchor=\"start\"><tspan>COOC</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan><tspan dy=\"-6\">H</tspan><tspan dy=\"6\" font-size=\"14\">5</tspan></text><text x=\"-55\" y=\"37\" text-anchor=\"end\"><tspan>OHC</tspan></text></g></svg>"
+   },
+   {
+    "t": "Name this compound ★",
+    "cue": "Many groups: lecture examples",
+    "a": "Name: 2-Bromoformyl-4-ethoxy-6-formyl-5-methoxy-3-(methoxycarbonyl)benzoic acid. All six places filled. Only –COOH gets the ending; the rest are prefixes in alphabetical order.",
+    "pic": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-122 -109.8 271.92304845413264 224.63208350558784\" role=\"img\" aria-label=\"Structure of Name this compound\"><rect x=\"-122\" y=\"-109.8\" width=\"271.92304845413264\" height=\"224.63208350558784\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#1a1033\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M0 -40L34.6 -20\"/><path d=\"M34.6 -20L34.6 20\"/><path d=\"M34.6 20L0 40\"/><path d=\"M0 40L-34.6 20\"/><path d=\"M-34.6 20L-34.6 -20\"/><path d=\"M0 -40L-34.6 -20\"/><path d=\"M1 -31.8L27 -16.8\"/><path d=\"M27 16.8L1 31.8\"/><path d=\"M-28.1 15L-28.1 -15\"/><path d=\"M0 -40L0 -60\"/><path d=\"M34.6 -20L52 -30\"/><path d=\"M34.6 20L52 30\"/><path d=\"M0 40L0 60\"/><path d=\"M-34.6 20L-52 30\"/><path d=\"M-34.6 -20L-52 -30\"/></g><g fill=\"#c0103f\" font-family=\"Arial,Roboto,sans-serif\" font-weight=\"700\" font-size=\"20\"><text x=\"-8\" y=\"-64\" text-anchor=\"start\"><tspan>COOH</tspan></text><text x=\"55\" y=\"-23\" text-anchor=\"start\"><tspan>COBr</tspan></text><text x=\"55\" y=\"37\" text-anchor=\"start\"><tspan>COOCH</tspan><tspan dy=\"6\" font-size=\"14\">3</tspan></text><text x=\"-8\" y=\"78\" text-anchor=\"start\"><tspan>OC</tspan><tspan dy=\"6\" font-size=\"14\">2</tspan><tspan dy=\"-6\">H</tspan><tspan dy=\"6\" font-size=\"14\">5</tspan></text><text x=\"-55\" y=\"37\" text-anchor=\"end\"><tspan>H</tspan><tspan dy=\"6\" font-size=\"14\">3</tspan><tspan dy=\"-6\">CO</tspan></text><text x=\"-55\" y=\"-23\" text-anchor=\"end\"><tspan>OHC</tspan></text></g></svg>"
    }
   ],
   "change": [
@@ -983,6 +1128,72 @@
    ],
    "answer": 2,
    "explain": "Benzyl is phenyl plus one CH₂."
+  },
+  {
+   "q": "What is the common name of Benzenecarbonyl chloride?",
+   "options": [
+    "Benzyl chloride",
+    "Benzal chloride",
+    "Benzamide",
+    "Benzoyl chloride"
+   ],
+   "answer": 3,
+   "explain": "Benzenecarbonyl chloride is Benzoyl chloride."
+  },
+  {
+   "q": "What is the common name of Methyl benzenecarboxylate?",
+   "options": [
+    "Methyl benzoate",
+    "Phenyl acetate",
+    "Acetophenone",
+    "Anisole"
+   ],
+   "answer": 0,
+   "explain": "Methyl benzenecarboxylate is Methyl benzoate."
+  },
+  {
+   "q": "What is the common name of Phenyl ethanoate?",
+   "options": [
+    "Methyl benzoate",
+    "Phenyl acetate",
+    "Phenetole",
+    "Acetophenone"
+   ],
+   "answer": 1,
+   "explain": "Phenyl ethanoate is Phenyl acetate."
+  },
+  {
+   "q": "When –COOH is the main group, what is –CHO called?",
+   "options": [
+    "Aldo",
+    "Formyl",
+    "Cyano",
+    "Carboxy"
+   ],
+   "answer": 1,
+   "explain": "As a prefix on the ring, –CHO is formyl."
+  },
+  {
+   "q": "When –COOH is the main group, what is –COOC₂H₅ called?",
+   "options": [
+    "Ethoxy",
+    "Ethyl",
+    "Ethoxycarbonyl",
+    "Ethanoyl"
+   ],
+   "answer": 2,
+   "explain": "The ester group as a prefix is ethoxycarbonyl."
+  },
+  {
+   "q": "Ring with –OH on carbon 1 and –NH₂ on carbon 2: which name follows the priority rule?",
+   "options": [
+    "2-Aminophenol",
+    "2-Hydroxyaniline",
+    "Aminobenzene",
+    "2-Nitrophenol"
+   ],
+   "answer": 0,
+   "explain": "–OH is above –NH₂, so phenol is the parent."
   }
  ],
  "long": [
@@ -998,7 +1209,7 @@
     "–COCH₃",
     "–CH=CH₂"
    ],
-   "a": "C₆H₅–CH₃: Toluene, Methylbenzene\nC₆H₅–OH: Phenol, Phenol (benzenol)\nC₆H₅–NH₂: Aniline, Benzenamine\nC₆H₅–OCH₃: Anisole, Methoxybenzene\nC₆H₅–CHO: Benzaldehyde, Benzenecarbaldehyde\nC₆H₅–COOH: Benzoic acid, Benzenecarboxylic acid\nC₆H₅–CO–CH₃: Acetophenone, 1-Phenylethanone\nC₆H₅–CH=CH₂: Styrene, Ethenylbenzene (vinylbenzene)"
+   "a": "C₆H₅–CH₃: Toluene, Methylbenzene\nC₆H₅–OH: Phenol, Phenol (benzenol)\nC₆H₅–NH₂: Aniline, Benzenamine\nC₆H₅–OCH₃: Anisole (methyl phenyl ether), Methoxybenzene\nC₆H₅–CHO: Benzaldehyde, Benzenecarbaldehyde\nC₆H₅–COOH: Benzoic acid, Benzenecarboxylic acid\nC₆H₅–CO–CH₃: Acetophenone (methyl phenyl ketone), 1-Phenylethanone\nC₆H₅–CH=CH₂: Styrene, Ethenylbenzene (vinylbenzene)"
   },
   {
    "q": "Explain ortho, meta and para, using the xylenes and phthalic acids as examples.",
@@ -1019,5 +1230,5 @@
   "Draw phenyl, benzyl, benzal and benzoyl, and mark the free bonds.",
   "Score 80% or more in the quiz."
  ],
- "rev": 1
+ "rev": 2
 }
