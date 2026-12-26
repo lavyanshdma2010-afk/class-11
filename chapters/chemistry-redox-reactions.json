@@ -1,0 +1,595 @@
+{
+ "id": "chemistry-redox-reactions",
+ "subject": "chemistry",
+ "book": "Chemistry Part 2, Chapter 7",
+ "title": "Redox Reactions",
+ "added": "2026-12-26",
+ "summary": "The full chapter: concept questions from every section, all 10 solved problems and all 30 exercises with step by step answers.",
+ "parts": [
+  {
+   "title": "Part 1: Oxidation and reduction: the classical idea (7.1)",
+   "qa": [
+    {
+     "q": "What does the word redox mean?",
+     "a": "Reduction and oxidation together. The two always happen at the same time."
+    },
+    {
+     "q": "Give the four classical meanings of oxidation.",
+     "a": "Adding oxygen, removing hydrogen, adding an electronegative element, or removing an electropositive element."
+    },
+    {
+     "q": "Give the four classical meanings of reduction.",
+     "a": "Removing oxygen, adding hydrogen, removing an electronegative element, or adding an electropositive element."
+    },
+    {
+     "q": "Why is Mg + Cl₂ → MgCl₂ an oxidation of magnesium, although there is no oxygen?",
+     "a": "Chlorine is an electronegative element. Adding it to magnesium counts as oxidation."
+    },
+    {
+     "q": "In 2HgCl₂ + SnCl₂ → Hg₂Cl₂ + SnCl₄, what is reduced and what is oxidised?",
+     "a": "HgCl₂ is reduced, because mercury (electropositive) is added relative to chlorine. SnCl₂ is oxidised, because chlorine is added to it."
+    }
+   ]
+  },
+  {
+   "title": "Part 2: NCERT (National Council of Educational Research and Training) questions, Oxidation and reduction: the classical idea (7.1)",
+   "qa": [
+    {
+     "q": "NCERT Problem 7.1: Which substance is oxidised and which is reduced? (i) H₂S + Cl₂ → 2HCl + S  (ii) 3Fe₃O₄ + 8Al → 9Fe + 4Al₂O₃  (iii) 2Na + H₂ → 2NaH",
+     "a": "(i) H₂S is oxidised: it loses hydrogen. Cl₂ is reduced: it gains hydrogen. ◆ (ii) Al is oxidised: it gains oxygen. Fe₃O₄ is reduced: it loses oxygen. ◆ (iii) No oxygen here! Think about electronegativity. ◆ Na is oxidised, H₂ is reduced"
+    }
+   ]
+  },
+  {
+   "title": "Part 3: Electron transfer (7.2)",
+   "qa": [
+    {
+     "q": "Define oxidation and reduction using electrons.",
+     "a": "Oxidation is loss of electrons. Reduction is gain of electrons. Remember OIL RIG (Oxidation Is Loss, Reduction Is Gain)."
+    },
+    {
+     "q": "What is an oxidising agent?",
+     "a": "A substance that takes electrons from another substance. It is itself reduced."
+    },
+    {
+     "q": "What is a reducing agent?",
+     "a": "A substance that gives electrons to another substance. It is itself oxidised."
+    },
+    {
+     "q": "Write the two half reactions for 2Na + Cl₂ → 2NaCl.",
+     "a": "Oxidation: 2Na → 2Na⁺ + 2e⁻ ◆ Reduction: Cl₂ + 2e⁻ → 2Cl⁻"
+    },
+    {
+     "q": "What do you see when zinc is dipped in copper sulphate solution, and why?",
+     "a": "Reddish copper forms on the zinc and the blue colour fades. Zinc gives electrons to the copper ions: Zn + Cu²⁺ → Zn²⁺ + Cu."
+    },
+    {
+     "q": "What happens when copper is dipped in silver nitrate solution?",
+     "a": "The solution turns blue and silver forms on the copper: Cu + 2Ag⁺ → Cu²⁺ + 2Ag."
+    },
+    {
+     "q": "Put Zn, Cu and Ag in order of their power to give electrons.",
+     "a": "Zn > Cu > Ag"
+    }
+   ]
+  },
+  {
+   "title": "Part 4: NCERT (National Council of Educational Research and Training) questions, Electron transfer (7.2)",
+   "qa": [
+    {
+     "q": "NCERT Problem 7.2: Show that 2Na + H₂ → 2NaH is a redox change.",
+     "a": "Sodium hydride is ionic: Na⁺ and H⁻ ◆ 2Na → 2Na⁺ + 2e⁻ ◆ H₂ + 2e⁻ → 2H⁻ ◆ One loses, one gains, so it is a redox change"
+    },
+    {
+     "q": "NCERT Exercise 7.28: Put these metals in the order in which they displace each other from their salt solutions: Al, Cu, Fe, Mg, Zn",
+     "a": "The best electron giver displaces everyone below it ◆ Mg > Al > Zn > Fe > Cu"
+    }
+   ]
+  },
+  {
+   "title": "Part 5: Oxidation number (7.3)",
+   "qa": [
+    {
+     "q": "Define oxidation number.",
+     "a": "The charge an atom would have in a compound if the electron pair in every covalent bond belonged fully to the more electronegative atom."
+    },
+    {
+     "q": "What is the oxidation number of oxygen in most compounds, peroxides, superoxides, OF₂ and O₂F₂?",
+     "a": "Most compounds: −2 ◆ Peroxides: −1 ◆ Superoxides: −1/2 ◆ OF₂: +2 ◆ O₂F₂: +1"
+    },
+    {
+     "q": "When is hydrogen +1 and when is it −1?",
+     "a": "It is +1 with non-metals and −1 in metal hydrides such as NaH."
+    },
+    {
+     "q": "What must all the oxidation numbers add up to?",
+     "a": "Zero for a neutral molecule, and the charge on the ion for an ion."
+    },
+    {
+     "q": "Find the oxidation number of sulphur in H₂SO₄.",
+     "a": "2 + x − 8 = 0, so x = +6"
+    },
+    {
+     "q": "Find the oxidation number of manganese in MnO₄⁻.",
+     "a": "x − 8 = −1, so x = +7"
+    },
+    {
+     "q": "How do you find the highest oxidation number from the group number?",
+     "a": "Groups 1 and 2: the group number. Groups 13 to 17: the group number minus 10."
+    },
+    {
+     "q": "What is Stock notation?",
+     "a": "Showing the oxidation number of the metal as a Roman numeral in brackets, such as Fe(III)."
+    },
+    {
+     "q": "Define oxidation and reduction using oxidation number.",
+     "a": "Oxidation is an increase in oxidation number. Reduction is a decrease in oxidation number."
+    },
+    {
+     "q": "Why do some compounds give a fractional oxidation number? Use C₃O₂.",
+     "a": "The fraction is only an average. In C₃O₂ the average for carbon is +4/3, but the real values are +2, 0 and +2."
+    }
+   ]
+  },
+  {
+   "title": "Part 6: NCERT (National Council of Educational Research and Training) questions, Oxidation number (7.3)",
+   "qa": [
+    {
+     "q": "NCERT Exercise 7.1: Find the oxidation number of: P in NaH₂PO₄, S in NaHSO₄, P in H₄P₂O₇, Mn in K₂MnO₄, O in CaO₂, B in NaBH₄, S in H₂S₂O₇, S in KAl(SO₄)₂.12H₂O",
+     "a": "(a) NaH₂PO₄: 1 + 2 + x − 8 = 0, so P = +5 ◆ (b) NaHSO₄: 1 + 1 + x − 8 = 0, so S = +6 ◆ (c) H₄P₂O₇: 4 + 2x − 14 = 0, so P = +5 ◆ (d) K₂MnO₄: 2 + x − 8 = 0, so Mn = +6 ◆ (e) CaO₂: 2 + 2x = 0, so O = −1 ◆ (f) NaBH₄: 1 + x − 4 = 0, so B = +3 ◆ (g) H₂S₂O₇: 2 + 2x − 14 = 0, so S = +6 ◆ (h) KAl(SO₄)₂.12H₂O: 1 + 3 + 2x − 16 = 0, so S = +6"
+    },
+    {
+     "q": "NCERT Exercise 7.5: Find the oxidation number of S in H₂SO₅, Cr in Cr₂O₇²⁻, and N in NO₃⁻. Where does the simple method fail, and why?",
+     "a": "Simple method for H₂SO₅: 2 + x − 10 = 0, so S = +8. Impossible! ◆ The structure has a peroxide O-O bond ◆ 2 + x + 2(−1) + 3(−2) = 0, so S = +6 ◆ Cr₂O₇²⁻: 2x − 14 = −2, so Cr = +6 ◆ NO₃⁻: x − 6 = −1, so N = +5"
+    },
+    {
+     "q": "NCERT Problem 7.3: Write these in Stock notation: HAuCl₄, Tl₂O, FeO, Fe₂O₃, CuI, CuO, MnO, MnO₂",
+     "a": "HAuCl₄: 1 + x − 4 = 0, Au is +3: HAu(III)Cl₄ ◆ Tl₂O: Tl is +1: Tl₂(I)O ◆ FeO: Fe(II)O  Fe₂O₃: Fe₂(III)O₃ ◆ CuI: Cu(I)I  CuO: Cu(II)O ◆ MnO: Mn(II)O  MnO₂: Mn(IV)O₂"
+    },
+    {
+     "q": "NCERT Exercise 7.6: Write the formula: (a) Mercury(II) chloride (b) Nickel(II) sulphate (c) Tin(IV) oxide (d) Thallium(I) sulphate (e) Iron(III) sulphate (f) Chromium(III) oxide",
+     "a": "(a) Hg is +2, Cl is −1: HgCl₂ ◆ (b) Ni is +2, sulphate is 2−: NiSO₄ ◆ (c) Sn is +4, O is −2: SnO₂ ◆ (d) Tl is +1, sulphate is 2−: Tl₂SO₄ ◆ (e) Fe is +3, sulphate is 2−: Fe₂(SO₄)₃ ◆ (f) Cr is +3, O is −2: Cr₂O₃"
+    },
+    {
+     "q": "NCERT Problem 7.4: Show that 2Cu₂O + Cu₂S → 6Cu + SO₂ is redox. Name the species oxidised and reduced, the oxidant and the reductant.",
+     "a": "Copper: +1 to 0. It goes down, so it is reduced. ◆ Sulphur: −2 to +4. It goes up, so it is oxidised. ◆ Cu₂O helps S to go up: it is the oxidant ◆ The S of Cu₂S brings copper down: Cu₂S is the reductant"
+    },
+    {
+     "q": "NCERT Exercise 7.3: Justify that these are redox: (a) CuO + H₂ → Cu + H₂O  (b) Fe₂O₃ + 3CO → 2Fe + 3CO₂  (c) 4BCl₃ + 3LiAlH₄ → 2B₂H₆ + 3LiCl + 3AlCl₃  (d) 2K + F₂ → 2KF  (e) 4NH₃ + 5O₂ → 4NO + 6H₂O",
+     "a": "(a) Cu: +2 to 0, reduced. H: 0 to +1, oxidised. ◆ (b) Fe: +3 to 0, reduced. C: +2 to +4, oxidised. ◆ (c) B: +3 to −3, reduced. H: −1 to +1, oxidised. ◆ (d) K: 0 to +1, oxidised. F: 0 to −1, reduced. ◆ (e) N: −3 to +2, oxidised. O: 0 to −2, reduced. ◆ In each one, one number goes up and another comes down: all are redox"
+    },
+    {
+     "q": "NCERT Exercise 7.4: Fluorine reacts with ice: H₂O + F₂ → HF + HOF. Justify that this is a redox reaction.",
+     "a": "F: 0 in F₂, −1 in HF and in HOF. Reduced. ◆ In HOF: +1 + x − 1 = 0, so O is 0. It was −2. Oxidised. ◆ One element goes up and one comes down, so it is redox"
+    },
+    {
+     "q": "NCERT Exercise 7.13: For each reaction, name the substance oxidised, the substance reduced, the oxidising agent and the reducing agent: (a) 2AgBr + C₆H₆O₂ → 2Ag + 2HBr + C₆H₄O₂  (b) HCHO + 2[Ag(NH₃)₂]⁺ + 3OH⁻ → 2Ag + HCOO⁻ + 4NH₃ + 2H₂O  (c) HCHO + 2Cu²⁺ + 5OH⁻ → Cu₂O + HCOO⁻ + 3H₂O  (d) N₂H₄ + 2H₂O₂ → N₂ + 4H₂O  (e) Pb + PbO₂ + 2H₂SO₄ → 2PbSO₄ + 2H₂O",
+     "a": "(a) 2AgBr + C₆H₆O₂ → 2Ag + 2HBr + C₆H₄O₂ ◆ C₆H₆O₂ oxidised (reducing agent). AgBr reduced (oxidising agent). ◆ (b) HCHO + 2[Ag(NH₃)₂]⁺ + 3OH⁻ → 2Ag + HCOO⁻ + 4NH₃ + 2H₂O ◆ HCHO oxidised (reducing agent). [Ag(NH₃)₂]⁺ reduced (oxidising agent). ◆ (c) HCHO + 2Cu²⁺ + 5OH⁻ → Cu₂O + HCOO⁻ + 3H₂O ◆ HCHO oxidised (reducing agent). Cu²⁺ reduced to +1 (oxidising agent). ◆ (d) N₂H₄ + 2H₂O₂ → N₂ + 4H₂O ◆ N₂H₄ oxidised (reducing agent). H₂O₂ reduced (oxidising agent). ◆ (e) Pb + PbO₂ + 2H₂SO₄ → 2PbSO₄ + 2H₂O ◆ Pb oxidised 0 to +2 (reducing agent). PbO₂ reduced +4 to +2 (oxidising agent)."
+    },
+    {
+     "q": "NCERT Exercise 7.2: Find the oxidation number of: I in KI₃, S in H₂S₄O₆, Fe in Fe₃O₄, C in CH₃CH₂OH, C in CH₃COOH. Explain your results.",
+     "a": "(a) KI₃: average −1/3. Really I₂ joined to I⁻: values 0, 0, −1. ◆ (b) H₂S₄O₆: average +2.5. Real values +5, 0, 0, +5. ◆ (c) Fe₃O₄: average +8/3. It is FeO + Fe₂O₃: +2, +3, +3. ◆ (d) CH₃CH₂OH: average −2. CH₃ carbon is −3, CH₂OH carbon is −1. ◆ (e) CH₃COOH: average 0. CH₃ carbon is −3, COOH carbon is +3."
+    },
+    {
+     "q": "NCERT Exercise 7.7: List substances where carbon shows oxidation numbers from −4 to +4, and nitrogen from −3 to +5.",
+     "a": "More hydrogen pulls carbon down, more oxygen pushes it up ◆ Carbon: CH₄, C₂H₆, C₂H₄, C₂H₂, C, C₂H₂O₂, CO, H₂C₂O₄, CO₂ ◆ −4, −3, −2, −1, 0, +1, +2, +3, +4 ◆ Nitrogen: NH₃, N₂H₄, NH₂OH, N₂, N₂O, NO, HNO₂, NO₂, HNO₃"
+    },
+    {
+     "q": "NCERT Exercise 7.8: SO₂ and H₂O₂ can act as both oxidising and reducing agents. O₃ and HNO₃ act only as oxidising agents. Why?",
+     "a": "SO₂: S is +4. It can go up to +6 or down to −2. Both roles. ◆ H₂O₂: O is −1. It can go up to 0 or down to −2. Both roles. ◆ O₃: O is 0. It only goes down. Only an oxidant. ◆ HNO₃: N is +5, the highest. It can only go down. Only an oxidant."
+    },
+    {
+     "q": "NCERT Exercise 7.10: AgF₂ is unstable. But if it forms, it is a very strong oxidising agent. Why?",
+     "a": "In AgF₂ silver is +2, but silver likes +1 ◆ Ag²⁺ + e⁻ → Ag⁺ ◆ It pulls an electron from others strongly, so it is a strong oxidant"
+    },
+    {
+     "q": "NCERT Exercise 7.22: From Cs, Ne, I and F, which element shows: (a) only a negative number (b) only a positive number (c) both (d) neither?",
+     "a": "(a) F: the most electronegative element, always −1 ◆ (b) Cs: a very electropositive metal, always +1 ◆ (c) I: −1 in KI, up to +7 with oxygen ◆ (d) Ne: a noble gas, it does not react"
+    }
+   ]
+  },
+  {
+   "title": "Part 7: Types of redox reactions (7.3.1)",
+   "qa": [
+    {
+     "q": "Name the four types of redox reactions with one example each.",
+     "a": "Combination: C + O₂ → CO₂ ◆ Decomposition: 2H₂O → 2H₂ + O₂ ◆ Displacement: CuSO₄ + Zn → Cu + ZnSO₄ ◆ Disproportionation: 2H₂O₂ → 2H₂O + O₂"
+    },
+    {
+     "q": "Is CaCO₃ → CaO + CO₂ a redox reaction?",
+     "a": "No. No oxidation number changes: Ca is +2, C is +4 and O is −2 on both sides."
+    },
+    {
+     "q": "What does an element need in order to disproportionate?",
+     "a": "At least three oxidation states, and it must start from the middle one."
+    },
+    {
+     "q": "Why does fluorine not disproportionate?",
+     "a": "It has no positive oxidation state, so it cannot go up."
+    },
+    {
+     "q": "Give the order of oxidising power of the halogens.",
+     "a": "F₂ > Cl₂ > Br₂ > I₂"
+    },
+    {
+     "q": "Which metals push hydrogen out of cold water, and which need steam?",
+     "a": "Sodium and calcium react with cold water. Magnesium needs hot water and iron needs steam."
+    }
+   ]
+  },
+  {
+   "title": "Part 8: NCERT (National Council of Educational Research and Training) questions, Types of redox reactions (7.3.1)",
+   "qa": [
+    {
+     "q": "NCERT Problem 7.5: Which of these does not disproportionate, and why? ClO⁻, ClO₂⁻, ClO₃⁻, ClO₄⁻. Write the reaction for those that do.",
+     "a": "Cl is +1, +3, +5, +7 ◆ ClO₄⁻ cannot: chlorine is already at its highest, +7 ◆ 3ClO⁻ → 2Cl⁻ + ClO₃⁻ ◆ 6ClO₂⁻ → 4ClO₃⁻ + 2Cl⁻ ◆ 4ClO₃⁻ → Cl⁻ + 3ClO₄⁻"
+    },
+    {
+     "q": "NCERT Problem 7.6: Which type is each? (a) N₂ + O₂ → 2NO  (b) 2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂  (c) NaH + H₂O → NaOH + H₂  (d) 2NO₂ + 2OH⁻ → NO₂⁻ + NO₃⁻ + H₂O",
+     "a": "(a) Combination: two elements join ◆ (b) Decomposition: one compound breaks into three ◆ (c) Displacement: hydride pushes hydrogen out of water ◆ (d) Disproportionation: N goes from +4 to +3 and to +5"
+    },
+    {
+     "q": "NCERT Problem 7.7: Pb₃O₄ + 8HCl → 3PbCl₂ + Cl₂ + 4H₂O, but Pb₃O₄ + 4HNO₃ → 2Pb(NO₃)₂ + PbO₂ + 2H₂O. Why does red lead act so differently?",
+     "a": "Pb₃O₄ is a mixture: 2PbO + PbO₂ ◆ 2PbO + 4HCl → 2PbCl₂ + 2H₂O ◆ PbO₂ + 4HCl → PbCl₂ + Cl₂ + 2H₂O ◆ HNO₃ is itself an oxidant (N is +5), so PbO₂ cannot oxidise it"
+    },
+    {
+     "q": "NCERT Exercise 7.9: Why is it better to write (a) photosynthesis as 6CO₂ + 12H₂O → C₆H₁₂O₆ + 6H₂O + 6O₂, and (b) O₃ + H₂O₂ → H₂O + O₂ + O₂? How can we find the path?",
+     "a": "(a) Water is used in one step, and new water is made in another ◆ All the O₂ comes from the water, not from CO₂ ◆ O₃ → O₂ + O ◆ H₂O₂ + O → H₂O + O₂ ◆ Follow the path with heavy oxygen, O-18, as a tracer"
+    },
+    {
+     "q": "NCERT Exercise 7.11: The number an element reaches depends on which reactant is in excess. Excess reducing agent gives a lower state, excess oxidising agent gives a higher state. Give three examples.",
+     "a": "2C + O₂ → 2CO  (excess carbon, C is +2) ◆ C + O₂ → CO₂  (excess oxygen, C is +4) ◆ P₄ + 6Cl₂ → 4PCl₃  (excess phosphorus, P is +3) ◆ P₄ + 10Cl₂ → 4PCl₅  (excess chlorine, P is +5) ◆ 4Na + O₂ → 2Na₂O  (excess sodium, O is −2) ◆ 2Na + O₂ → Na₂O₂  (excess oxygen, O is −1)"
+    },
+    {
+     "q": "NCERT Exercise 7.14: Thiosulphate gives S₄O₆²⁻ with iodine, but SO₄²⁻ with bromine. Why does the same reductant act differently?",
+     "a": "2S₂O₃²⁻ + I₂ → S₄O₆²⁻ + 2I⁻ ◆ S₂O₃²⁻ + 4Br₂ + 5H₂O → 2SO₄²⁻ + 8Br⁻ + 10H⁺ ◆ Bromine is a stronger oxidant than iodine, so it pushes S higher ◆ Some prints show 2Br₂ and 4Br⁻. That is not balanced. The correct numbers are 4 and 8."
+    },
+    {
+     "q": "NCERT Exercise 7.15: Show with reactions that fluorine is the best oxidant among the halogens, and hydroiodic acid is the best reductant among the hydrohalic acids.",
+     "a": "F₂ + 2Cl⁻ → 2F⁻ + Cl₂ ◆ F₂ + 2Br⁻ → 2F⁻ + Br₂ ◆ F₂ + 2I⁻ → 2F⁻ + I₂ ◆ 2HI + H₂SO₄ → I₂ + SO₂ + 2H₂O ◆ 2Cu²⁺ + 4I⁻ → Cu₂I₂ + I₂ ◆ Reducing power: HF < HCl < HBr < HI"
+    },
+    {
+     "q": "NCERT Exercise 7.16: Why does XeO₆⁴⁻ + 2F⁻ + 6H⁺ → XeO₃ + F₂ + 3H₂O happen? What does it tell us about Na₄XeO₆?",
+     "a": "Xenon goes from +8 to +6: reduced ◆ Fluoride goes from −1 to 0: oxidised! ◆ Na₄XeO₆ is a stronger oxidising agent than fluorine"
+    },
+    {
+     "q": "NCERT Exercise 7.17: What do these reactions tell us about Ag⁺ and Cu²⁺? (a) H₃PO₂ with AgNO₃ gives Ag  (b) H₃PO₂ with CuSO₄ gives Cu  (c) C₆H₅CHO with [Ag(NH₃)₂]⁺ gives Ag  (d) C₆H₅CHO with Cu²⁺ in alkali gives no change",
+     "a": "(a) H₃PO₂ + 4AgNO₃ + 2H₂O → H₃PO₄ + 4Ag + 4HNO₃ ◆ (b) H₃PO₂ + 2CuSO₄ + 2H₂O → H₃PO₄ + 2Cu + 2H₂SO₄ ◆ (c) C₆H₅CHO + 2[Ag(NH₃)₂]⁺ + 3OH⁻ → C₆H₅COO⁻ + 2Ag + 4NH₃ + 2H₂O ◆ (d) C₆H₅CHO + Cu²⁺ in alkali: no change ◆ Ag⁺ is a stronger oxidising agent than Cu²⁺"
+    },
+    {
+     "q": "NCERT Exercise 7.20: What information can you get from this reaction? (CN)₂ + 2OH⁻ → CN⁻ + CNO⁻ + H₂O",
+     "a": "Take N as −3. In (CN)₂, C is +3. ◆ In CN⁻ carbon is +2. In CNO⁻ it is +4. ◆ It is a disproportionation reaction, in a basic medium ◆ Cyanogen behaves like a halogen: compare Cl₂ + 2OH⁻ → Cl⁻ + ClO⁻ + H₂O"
+    },
+    {
+     "q": "NCERT Exercise 7.21: Mn³⁺ is unstable in solution. It disproportionates to Mn²⁺, MnO₂ and H⁺. Write the balanced ionic equation.",
+     "a": "Mn³⁺ + e⁻ → Mn²⁺ ◆ Mn³⁺ + 2H₂O → MnO₂ + 4H⁺ + e⁻ ◆ 2Mn³⁺ + 2H₂O → Mn²⁺ + MnO₂ + 4H⁺"
+    },
+    {
+     "q": "NCERT Exercise 7.24: Using the periodic table, name (a) three non-metals that can disproportionate (b) three metals that can disproportionate.",
+     "a": "(a) P, S and Cl ◆ (b) Mn, Cu and Ga ◆ 2Cu⁺ → Cu²⁺ + Cu ◆ 3Ga⁺ → Ga³⁺ + 2Ga"
+    }
+   ]
+  },
+  {
+   "title": "Part 9: Balancing redox reactions (7.3.2)",
+   "qa": [
+    {
+     "q": "Which three things must be equal in a balanced redox equation?",
+     "a": "The atoms, the total charge, and the electrons lost and gained."
+    },
+    {
+     "q": "Write the steps of the oxidation number method.",
+     "a": "1. Write the correct formulas. ◆ 2. Mark the atoms whose oxidation number changes. ◆ 3. Multiply so that the total increase equals the total decrease. ◆ 4. Balance the charge with H⁺ in acid or OH⁻ in base. ◆ 5. Balance hydrogen with H₂O, then check oxygen."
+    },
+    {
+     "q": "Write the steps of the half reaction method.",
+     "a": "1. Split into two halves. ◆ 2. Balance atoms other than O and H. ◆ 3. Balance O with H₂O and H with H⁺. ◆ 4. Balance charge with electrons. ◆ 5. Make the electrons equal, add the halves and cancel."
+    },
+    {
+     "q": "How do you change the balancing from acidic to basic medium?",
+     "a": "For every H⁺ add one OH⁻ to both sides. H⁺ and OH⁻ on the same side make H₂O. Then cancel the extra water."
+    },
+    {
+     "q": "Balance Fe²⁺ + Cr₂O₇²⁻ → Fe³⁺ + Cr³⁺ in acid.",
+     "a": "6Fe²⁺ + Cr₂O₇²⁻ + 14H⁺ → 6Fe³⁺ + 2Cr³⁺ + 7H₂O"
+    }
+   ]
+  },
+  {
+   "title": "Part 10: NCERT (National Council of Educational Research and Training) questions, Balancing redox reactions (7.3.2)",
+   "qa": [
+    {
+     "q": "NCERT Problem 7.8: Potassium dichromate(VI) reacts with sodium sulphite in acid to give chromium(III) ion and sulphate ion. Write the balanced net ionic equation.",
+     "a": "Cr: +6 to +3. Two Cr atoms, so the total drop is 6 ◆ S: +4 to +6. Total rise is 2 ◆ Make them equal: multiply sulphite by 3 ◆ Cr₂O₇²⁻ + 3SO₃²⁻ → 2Cr³⁺ + 3SO₄²⁻ ◆ Charge: left −8, right 0. Acid, so add 8H⁺ on the left ◆ Hydrogen: 8 on the left, so add 4H₂O on the right ◆ Cr₂O₇²⁻ + 3SO₃²⁻ + 8H⁺ → 2Cr³⁺ + 3SO₄²⁻ + 4H₂O"
+    },
+    {
+     "q": "NCERT Problem 7.9: Permanganate ion reacts with bromide ion in a basic medium to give manganese dioxide and bromate ion. Balance the ionic equation.",
+     "a": "Mn: +7 to +4, a drop of 3 ◆ Br: −1 to +5, a rise of 6 ◆ Multiply permanganate by 2 ◆ 2MnO₄⁻ + Br⁻ → 2MnO₂ + BrO₃⁻ ◆ Charge: left −3, right −1. Base, so add 2OH⁻ on the right ◆ Hydrogen: 2 on the right, so add H₂O on the left ◆ 2MnO₄⁻ + Br⁻ + H₂O → 2MnO₂ + BrO₃⁻ + 2OH⁻"
+    },
+    {
+     "q": "NCERT Problem 7.10: Permanganate ion in basic solution oxidises iodide ion to iodine, and itself becomes manganese dioxide. Balance by the half reaction method.",
+     "a": "2I⁻ → I₂ + 2e⁻ ◆ MnO₄⁻ + 4H⁺ + 3e⁻ → MnO₂ + 2H₂O ◆ MnO₄⁻ + 2H₂O + 3e⁻ → MnO₂ + 4OH⁻ ◆ Electrons: 2 and 3. Make both 6. ◆ 6I⁻ + 2MnO₄⁻ + 4H₂O → 3I₂ + 2MnO₂ + 8OH⁻"
+    },
+    {
+     "q": "NCERT Exercise 7.18: Balance by the ion-electron method: (a) MnO₄⁻ + I⁻ (basic)  (b) MnO₄⁻ + SO₂ (acidic)  (c) H₂O₂ + Fe²⁺ (acidic)  (d) Cr₂O₇²⁻ + SO₂ (acidic)",
+     "a": "(a) 2MnO₄⁻ + 6I⁻ + 4H₂O → 2MnO₂ + 3I₂ + 8OH⁻ ◆ (b) MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O ◆ SO₂ + 2H₂O → HSO₄⁻ + 3H⁺ + 2e⁻ ◆ (b) 2MnO₄⁻ + 5SO₂ + 2H₂O + H⁺ → 2Mn²⁺ + 5HSO₄⁻ ◆ (c) H₂O₂ + 2H⁺ + 2e⁻ → 2H₂O ◆ Fe²⁺ → Fe³⁺ + e⁻ ◆ (c) H₂O₂ + 2Fe²⁺ + 2H⁺ → 2Fe³⁺ + 2H₂O ◆ (d) Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O ◆ SO₂ + 2H₂O → SO₄²⁻ + 4H⁺ + 2e⁻ ◆ (d) Cr₂O₇²⁻ + 3SO₂ + 2H⁺ → 2Cr³⁺ + 3SO₄²⁻ + H₂O"
+    },
+    {
+     "q": "NCERT Exercise 7.19 (a): Balance in basic medium by both methods, and name the oxidant and the reductant: P₄ + OH⁻ → PH₃ + H₂PO₂⁻",
+     "a": "Oxidation number method: P starts at 0 ◆ Going down to −3: drop of 3 for each P ◆ Going up to +1: rise of 1 for each P ◆ So for 1 P going down, 3 P go up. Total 4, exactly one P₄. ◆ P₄ → PH₃ + 3H₂PO₂⁻ ◆ P₄ + 3OH⁻ + 3H₂O → PH₃ + 3H₂PO₂⁻ ◆ P₄ + 8OH⁻ → 4H₂PO₂⁻ + 4e⁻ ◆ P₄ + 12H₂O + 12e⁻ → 4PH₃ + 12OH⁻ ◆ P₄ is both the oxidant and the reductant"
+    },
+    {
+     "q": "NCERT Exercise 7.19 (b): Balance in basic medium by both methods: N₂H₄ + ClO₃⁻ → NO + Cl⁻",
+     "a": "N: −2 to +2, up 4. Two N atoms, so 8 ◆ Cl: +5 to −1, down 6 ◆ Make both 24: 3 N₂H₄ and 4 ClO₃⁻ ◆ 3N₂H₄ + 4ClO₃⁻ → 6NO + 4Cl⁻ + 6H₂O ◆ N₂H₄ + 8OH⁻ → 2NO + 6H₂O + 8e⁻ ◆ ClO₃⁻ + 3H₂O + 6e⁻ → Cl⁻ + 6OH⁻ ◆ N₂H₄ is the reductant, ClO₃⁻ is the oxidant"
+    },
+    {
+     "q": "NCERT Exercise 7.19 (c): Balance in basic medium by both methods: Cl₂O₇ + H₂O₂ → ClO₂⁻ + O₂",
+     "a": "Cl: +7 to +3, down 4. Two Cl atoms, so 8 ◆ O: −1 to 0, up 1. Two O atoms, so 2 ◆ Multiply H₂O₂ by 4 ◆ Cl₂O₇ + 4H₂O₂ + 2OH⁻ → 2ClO₂⁻ + 4O₂ + 5H₂O ◆ Cl₂O₇ + 3H₂O + 8e⁻ → 2ClO₂⁻ + 6OH⁻ ◆ H₂O₂ + 2OH⁻ → O₂ + 2H₂O + 2e⁻ ◆ Cl₂O₇ is the oxidant, H₂O₂ is the reductant"
+    },
+    {
+     "q": "NCERT Exercise 7.23: Chlorine is used to clean drinking water. Too much is harmful, and the extra is removed with sulphur dioxide. Write the balanced equation.",
+     "a": "Cl₂ + 2e⁻ → 2Cl⁻ ◆ SO₂ + 2H₂O → SO₄²⁻ + 4H⁺ + 2e⁻ ◆ Cl₂ + SO₂ + 2H₂O → 2Cl⁻ + SO₄²⁻ + 4H⁺"
+    },
+    {
+     "q": "NCERT Exercise 7.12: (a) Alcoholic KMnO₄ is used to make benzoic acid from toluene, though acidic and alkaline KMnO₄ also oxidise. Why? Give the balanced equation. (b) Conc. H₂SO₄ gives HCl with a chloride, but red bromine vapour with a bromide. Why?",
+     "a": "(a) No acid or base has to be added: OH⁻ forms in the reaction itself ◆ Alcohol mixes with both toluene and KMnO₄, so they meet and react faster ◆ C₆H₅CH₃ + 2MnO₄⁻ → C₆H₅COO⁻ + 2MnO₂ + H₂O + OH⁻ ◆ (b) NaCl + H₂SO₄ → NaHSO₄ + HCl. HCl is a weak reductant, so it stops there. ◆ NaBr first gives HBr, a stronger reductant ◆ 2HBr + H₂SO₄ → Br₂ + SO₂ + 2H₂O"
+    },
+    {
+     "q": "NCERT Exercise 7.25: In Ostwald's process ammonia is oxidised to nitric oxide. What is the maximum mass of NO from 10.0 g of ammonia and 20.0 g of oxygen?",
+     "a": "4NH₃ + 5O₂ → 4NO + 6H₂O ◆ 10 g NH₃ needs 160/68 × 10 = 23.5 g of O₂ ◆ We have only 20 g, so oxygen is the limiting reagent ◆ NO = 120/160 × 20 = 15 g"
+    }
+   ]
+  },
+  {
+   "title": "Part 11: Titrations and limits of oxidation number (7.3.3 and 7.3.4)",
+   "qa": [
+    {
+     "q": "Why is permanganate called a self indicator?",
+     "a": "It is deep coloured itself. After all the reducing agent is used up, the next drop leaves a pink colour, which shows the end point."
+    },
+    {
+     "q": "Which indicator is used with dichromate, and what colour shows the end point?",
+     "a": "Diphenylamine. It turns deep blue just after the end point."
+    },
+    {
+     "q": "How is copper(II) estimated using iodine?",
+     "a": "2Cu²⁺ + 4I⁻ → Cu₂I₂ + I₂ ◆ The iodine is then titrated with thiosulphate: I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻ ◆ The blue colour with starch disappears at the end point."
+    },
+    {
+     "q": "What is the newest view of oxidation and reduction?",
+     "a": "Oxidation is a decrease in electron density around an atom. Reduction is an increase in electron density around an atom."
+    }
+   ]
+  },
+  {
+   "title": "Part 12: Electrode processes (7.4)",
+   "qa": [
+    {
+     "q": "What is a redox couple?",
+     "a": "The oxidised and reduced forms of a substance together at an electrode, such as Zn²⁺/Zn."
+    },
+    {
+     "q": "Give the reactions at both electrodes of the Daniell cell.",
+     "a": "Anode (oxidation): Zn → Zn²⁺ + 2e⁻ ◆ Cathode (reduction): Cu²⁺ + 2e⁻ → Cu"
+    },
+    {
+     "q": "What does the salt bridge do?",
+     "a": "It completes the circuit by letting ions pass, without letting the two solutions mix."
+    },
+    {
+     "q": "In which directions do electrons and current flow in the Daniell cell?",
+     "a": "Electrons flow from zinc to copper in the wire. Current is taken in the opposite direction, from copper to zinc."
+    },
+    {
+     "q": "What are standard conditions for an electrode potential?",
+     "a": "298 K (kelvin), each ion at 1 mol/L (mole per litre) and gases at 1 atm (atmosphere). The hydrogen electrode is taken as 0.00 V (volt)."
+    },
+    {
+     "q": "What does a negative standard electrode potential mean?",
+     "a": "The couple is a stronger reducing agent than the hydrogen couple."
+    },
+    {
+     "q": "How do you predict whether a redox reaction will happen?",
+     "a": "E°(cell) = E°(cathode) − E°(anode). If it is positive, the reaction can happen by itself."
+    }
+   ]
+  },
+  {
+   "title": "Part 13: NCERT (National Council of Educational Research and Training) questions, Electrode processes (7.4)",
+   "qa": [
+    {
+     "q": "NCERT Exercise 7.26: Can these react? (a) Fe³⁺ and I⁻  (b) Ag⁺ and Cu  (c) Fe³⁺ and Cu  (d) Ag and Fe³⁺  (e) Br₂ and Fe²⁺  Values in V (volt): Br₂ 1.09, Ag⁺ 0.80, Fe³⁺/Fe²⁺ 0.77, I₂ 0.54, Cu²⁺ 0.34",
+     "a": "(a) 0.77 − 0.54 = +0.23 V, it happens: 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂ ◆ (b) 0.80 − 0.34 = +0.46 V, it happens: 2Ag⁺ + Cu → 2Ag + Cu²⁺ ◆ (c) 0.77 − 0.34 = +0.43 V, it happens: 2Fe³⁺ + Cu → 2Fe²⁺ + Cu²⁺ ◆ (d) 0.77 − 0.80 = −0.03 V, it does not happen ◆ (e) 1.09 − 0.77 = +0.32 V, it happens: Br₂ + 2Fe²⁺ → 2Br⁻ + 2Fe³⁺"
+    },
+    {
+     "q": "NCERT Exercise 7.29: Arrange these metals in increasing order of reducing power: K (−2.93 V), Ag (0.80 V), Hg (0.79 V), Mg (−2.37 V), Cr (−0.74 V)",
+     "a": "More negative means a better reducing agent ◆ Ag < Hg < Cr < Mg < K"
+    },
+    {
+     "q": "NCERT Exercise 7.30: Draw the cell for Zn + 2Ag⁺ → Zn²⁺ + 2Ag. Show (i) which electrode is negative (ii) what carries the current (iii) the reaction at each electrode.",
+     "a": "Zn in zinc nitrate, Ag in silver nitrate, joined by a salt bridge ◆ (i) The zinc electrode is negative ◆ (ii) Electrons in the wire, ions in the solutions ◆ Anode: Zn → Zn²⁺ + 2e⁻ ◆ Cathode: 2Ag⁺ + 2e⁻ → 2Ag"
+    },
+    {
+     "q": "NCERT Exercise 7.27: Predict the products of electrolysis: (i) AgNO₃ solution, silver electrodes (ii) AgNO₃ solution, platinum electrodes (iii) dilute H₂SO₄, platinum electrodes (iv) CuCl₂ solution, platinum electrodes",
+     "a": "At the cathode, the best electron taker is reduced. At the anode, the best giver is oxidised. ◆ (i) Cathode: Ag deposits. Anode: the silver rod dissolves, Ag → Ag⁺ + e⁻ ◆ (ii) Cathode: Ag deposits. Anode: O₂ gas, 2H₂O → O₂ + 4H⁺ + 4e⁻ ◆ (iii) Cathode: H₂ gas, 2H⁺ + 2e⁻ → H₂. Anode: O₂ gas. ◆ (iv) Cathode: Cu deposits. Anode: Cl₂ gas, 2Cl⁻ → Cl₂ + 2e⁻"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Oxidation is:",
+   "options": [
+    "Loss of electrons",
+    "Gain of electrons",
+    "Gain of protons",
+    "Loss of neutrons"
+   ],
+   "answer": 0,
+   "explain": "Oxidation Is Loss, Reduction Is Gain."
+  },
+  {
+   "q": "The oxidising agent in a reaction is itself:",
+   "options": [
+    "Oxidised",
+    "Reduced",
+    "Unchanged",
+    "Always a metal"
+   ],
+   "answer": 1,
+   "explain": "It takes electrons, so it is reduced."
+  },
+  {
+   "q": "The oxidation number of oxygen in H₂O₂ is:",
+   "options": [
+    "−2",
+    "0",
+    "−1",
+    "+1"
+   ],
+   "answer": 2,
+   "explain": "H₂O₂ is a peroxide, so each oxygen is −1."
+  },
+  {
+   "q": "The oxidation number of chromium in Cr₂O₇²⁻ is:",
+   "options": [
+    "+3",
+    "+6",
+    "+7",
+    "+12"
+   ],
+   "answer": 1,
+   "explain": "2x − 14 = −2, so x = +6."
+  },
+  {
+   "q": "The oxidation number of hydrogen in NaH is:",
+   "options": [
+    "+1",
+    "0",
+    "−1",
+    "+2"
+   ],
+   "answer": 2,
+   "explain": "In metal hydrides hydrogen is −1."
+  },
+  {
+   "q": "Which ion cannot disproportionate?",
+   "options": [
+    "ClO⁻",
+    "ClO₂⁻",
+    "ClO₃⁻",
+    "ClO₄⁻"
+   ],
+   "answer": 3,
+   "explain": "Chlorine is already at its highest value, +7."
+  },
+  {
+   "q": "Which reaction is not redox?",
+   "options": [
+    "2H₂O → 2H₂ + O₂",
+    "CaCO₃ → CaO + CO₂",
+    "C + O₂ → CO₂",
+    "2NaH → 2Na + H₂"
+   ],
+   "answer": 1,
+   "explain": "No oxidation number changes when CaCO₃ breaks up."
+  },
+  {
+   "q": "The best oxidising agent among the halogens is:",
+   "options": [
+    "I₂",
+    "Br₂",
+    "Cl₂",
+    "F₂"
+   ],
+   "answer": 3,
+   "explain": "Fluorine takes electrons most strongly."
+  },
+  {
+   "q": "The real oxidation numbers of the three carbons in C₃O₂ are:",
+   "options": [
+    "+4/3 each",
+    "+2, 0, +2",
+    "+4, 0, 0",
+    "+1, +2, +1"
+   ],
+   "answer": 1,
+   "explain": "The middle carbon is joined only to carbon, so it is 0."
+  },
+  {
+   "q": "In basic medium, which species should not appear in the final equation?",
+   "options": [
+    "H₂O",
+    "OH⁻",
+    "H⁺",
+    "MnO₂"
+   ],
+   "answer": 2,
+   "explain": "Every H⁺ is changed into H₂O by adding OH⁻ to both sides."
+  },
+  {
+   "q": "MnO₄⁻ changing to Mn²⁺ gains how many electrons?",
+   "options": [
+    "2",
+    "3",
+    "5",
+    "7"
+   ],
+   "answer": 2,
+   "explain": "Manganese goes from +7 to +2."
+  },
+  {
+   "q": "Oxidation happens at the:",
+   "options": [
+    "Anode",
+    "Cathode",
+    "Salt bridge",
+    "Wire"
+   ],
+   "answer": 0,
+   "explain": "An Ox: Anode, Oxidation."
+  },
+  {
+   "q": "E°(cell) of the Daniell cell is (Cu +0.34 V (volt), Zn −0.76 V (volt)):",
+   "options": [
+    "0.42 V",
+    "−1.10 V",
+    "1.10 V",
+    "−0.42 V"
+   ],
+   "answer": 2,
+   "explain": "0.34 − (−0.76) = 1.10 V (volt)."
+  },
+  {
+   "q": "The indicator used with dichromate is:",
+   "options": [
+    "Starch",
+    "Diphenylamine",
+    "Litmus",
+    "None"
+   ],
+   "answer": 1,
+   "explain": "Diphenylamine turns deep blue."
+  },
+  {
+   "q": "10.0 g (grams) of NH₃ and 20.0 g (grams) of O₂ give at most how much NO?",
+   "options": [
+    "10 g",
+    "15 g",
+    "20 g",
+    "30 g"
+   ],
+   "answer": 1,
+   "explain": "Oxygen is the limiting reagent: 120/160 × 20 = 15 g (grams)."
+  }
+ ],
+ "homework": [
+  "Learn the six oxidation number rules and write them without looking.",
+  "Solve Exercise 7.1, all eight parts, without the answers.",
+  "Balance Exercise 7.18 by the half reaction method.",
+  "Balance Exercise 7.19 by both methods.",
+  "Predict all five pairs in Exercise 7.26 using electrode potentials.",
+  "Draw the Daniell cell and label the anode, cathode, salt bridge and electron flow."
+ ],
+ "rev": 1
+}

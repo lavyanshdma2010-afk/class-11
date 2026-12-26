@@ -1,6 +1,6 @@
 {
  "title": "Class 11th",
- "version": 10,
+ "version": 11,
  "subjects": [
   {
    "id": "physics",
@@ -31,7 +31,8 @@
   "chapters/english-grammar-clauses.json",
   "chapters/english-writing-advertisements.json",
   "chapters/chemistry-iupac-naming.json",
-  "chapters/chemistry-benzene-common-names.json"
+  "chapters/chemistry-benzene-common-names.json",
+  "chapters/chemistry-redox-reactions.json"
  ],
  "rev": {
   "chapters/english-the-adventure.json": 1,
@@ -41,6 +42,7 @@
   "chapters/english-grammar-clauses.json": 1,
   "chapters/english-writing-advertisements.json": 1,
   "chapters/chemistry-iupac-naming.json": 1,
-  "chapters/chemistry-benzene-common-names.json": 2
+  "chapters/chemistry-benzene-common-names.json": 2,
+  "chapters/chemistry-redox-reactions.json": 1
  }
 }
