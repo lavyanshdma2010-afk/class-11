@@ -1,6 +1,6 @@
 {
  "title": "Class 11th",
- "version": 12,
+ "version": 13,
  "subjects": [
   {
    "id": "physics",
@@ -47,7 +47,7 @@
   "chapters/chemistry-iupac-naming.json": 1,
   "chapters/chemistry-benzene-common-names.json": 2,
   "chapters/chemistry-redox-reactions.json": 2,
-  "chapters/physics-units.json": 1,
+  "chapters/physics-units.json": 2,
   "chapters/chemistry-equilibrium.json": 1,
   "chapters/chemistry-organic-basics.json": 1
  }
