@@ -1,6 +1,6 @@
 {
  "title": "Class 11th",
- "version": 13,
+ "version": 14,
  "subjects": [
   {
    "id": "physics",
@@ -34,6 +34,7 @@
   "chapters/chemistry-benzene-common-names.json",
   "chapters/chemistry-redox-reactions.json",
   "chapters/physics-units.json",
+  "chapters/physics-straight-line.json",
   "chapters/chemistry-equilibrium.json",
   "chapters/chemistry-organic-basics.json"
  ],
@@ -49,6 +50,7 @@
   "chapters/chemistry-redox-reactions.json": 2,
   "chapters/physics-units.json": 2,
   "chapters/chemistry-equilibrium.json": 1,
-  "chapters/chemistry-organic-basics.json": 1
+  "chapters/chemistry-organic-basics.json": 1,
+  "chapters/physics-straight-line.json": 1
  }
 }
