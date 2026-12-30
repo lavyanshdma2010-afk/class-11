@@ -1,6 +1,6 @@
 {
  "title": "Class 11th",
- "version": 14,
+ "version": 15,
  "subjects": [
   {
    "id": "physics",
@@ -35,6 +35,7 @@
   "chapters/chemistry-redox-reactions.json",
   "chapters/physics-units.json",
   "chapters/physics-straight-line.json",
+  "chapters/physics-plane.json",
   "chapters/chemistry-equilibrium.json",
   "chapters/chemistry-organic-basics.json"
  ],
@@ -51,6 +52,7 @@
   "chapters/physics-units.json": 2,
   "chapters/chemistry-equilibrium.json": 1,
   "chapters/chemistry-organic-basics.json": 1,
-  "chapters/physics-straight-line.json": 1
+  "chapters/physics-straight-line.json": 1,
+  "chapters/physics-plane.json": 1
  }
 }
