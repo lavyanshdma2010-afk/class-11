@@ -1,6 +1,6 @@
 {
  "title": "Class 11th",
- "version": 15,
+ "version": 16,
  "subjects": [
   {
    "id": "physics",
@@ -36,6 +36,7 @@
   "chapters/physics-units.json",
   "chapters/physics-straight-line.json",
   "chapters/physics-plane.json",
+  "chapters/physics-laws-of-motion.json",
   "chapters/chemistry-equilibrium.json",
   "chapters/chemistry-organic-basics.json"
  ],
@@ -53,6 +54,7 @@
   "chapters/chemistry-equilibrium.json": 1,
   "chapters/chemistry-organic-basics.json": 1,
   "chapters/physics-straight-line.json": 1,
-  "chapters/physics-plane.json": 1
+  "chapters/physics-plane.json": 1,
+  "chapters/physics-laws-of-motion.json": 1
  }
 }
