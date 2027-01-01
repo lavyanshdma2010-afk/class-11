@@ -1,6 +1,6 @@
 {
  "title": "Class 11th",
- "version": 20,
+ "version": 21,
  "subjects": [
   {
    "id": "physics",
@@ -41,6 +41,7 @@
   "chapters/physics-rotational-motion.json",
   "chapters/physics-gravitation.json",
   "chapters/physics-solids.json",
+  "chapters/physics-fluids.json",
   "chapters/chemistry-equilibrium.json",
   "chapters/chemistry-organic-basics.json"
  ],
@@ -63,6 +64,7 @@
   "chapters/physics-work-energy-power.json": 1,
   "chapters/physics-rotational-motion.json": 1,
   "chapters/physics-gravitation.json": 1,
-  "chapters/physics-solids.json": 1
+  "chapters/physics-solids.json": 1,
+  "chapters/physics-fluids.json": 1
  }
 }
