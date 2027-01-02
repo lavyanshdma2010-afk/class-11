@@ -1,6 +1,6 @@
 {
  "title": "Class 11th",
- "version": 23,
+ "version": 24,
  "subjects": [
   {
    "id": "physics",
@@ -44,6 +44,7 @@
   "chapters/physics-fluids.json",
   "chapters/physics-thermal-properties.json",
   "chapters/physics-thermodynamics.json",
+  "chapters/physics-kinetic-theory.json",
   "chapters/chemistry-equilibrium.json",
   "chapters/chemistry-organic-basics.json"
  ],
@@ -69,6 +70,7 @@
   "chapters/physics-solids.json": 1,
   "chapters/physics-fluids.json": 1,
   "chapters/physics-thermal-properties.json": 1,
-  "chapters/physics-thermodynamics.json": 1
+  "chapters/physics-thermodynamics.json": 1,
+  "chapters/physics-kinetic-theory.json": 1
  }
 }
